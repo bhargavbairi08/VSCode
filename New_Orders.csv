@@ -1,0 +1,8 @@
+order_id,customer_id,product_id,amount,order_date,name,city,age,product_name,category,cost
+1001,101,501,1200,10-01-2024,Alice,Hyderabad,25,Laptop,Electronics,55000
+1002,102,502,2500,15-01-2024,Bob,Bangalore,30,Phone,Electronics,30000
+1003,103,503,1783.333333,20-01-2024,Charlie,Chennai,29,Headphones,Electronics,2500
+1004,108,501,1800,25-01-2024,Unknown,Unknown,28,Laptop,Electronics,55000
+1005,104,505,3200,01-02-2024,David,Hyderabad,28,Desk,Furniture,7000
+1006,101,502,2500,05-02-2024,Alice,Hyderabad,25,Phone,Electronics,30000
+1007,106,504,-500,10-02-2024,Frank,Pune,30,Chair,Furniture,4000

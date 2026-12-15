@@ -1,0 +1,1016 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Email,Product,Category,Quantity,Unit_Price,Discount,Region,Payment_Method,Order_Status,Sales_Rep,Shipping_Cost,Internal_Notes,Temporary_Column
+ORD0001,2024-01-01,CUST0103,Kiran,customer0@gmail.com,Keyboard,Accessories,4.0,2500.0,0.05, north ,Debit Card,Completed,Ravi,74,Internal note 0,Remove this
+ORD0002,2024-01-02,CUST0180,Rahul,customer1@gmail.com,Headphones,Electronics,6.0,2000.0,0.0, north ,Cash,Pending,Arjun,192,Internal note 1,Remove this
+ORD0003,2024-01-03,CUST0093,Sneha,customer2@gmail.com,Monitor,Electronics,7.0,5000.0,0.05, north ,UPI,Pending,Ravi,282,Internal note 2,Remove this
+ORD0004,2024-01-04,CUST0015,Amit,customer3@gmail.com,Keyboard,Accessories,4.0,2000.0,0.15, north ,Cash,Pending,Arjun,198,Internal note 3,Remove this
+ORD0005,2024-01-05,CUST0107,Priya,customer4@gmail.com,Mouse,Accessories,6.0,1000.0,0.15, north ,Debit Card,Pending,Neha,49,Internal note 4,Remove this
+ORD0006,2024-01-06,CUST0072,Rahul,customer5@gmail.com,Headphones,Accessories,1.0,2500.0,, north ,UPI,Pending,Neha,268,Internal note 5,Remove this
+ORD0007,2024-01-07,CUST0189,John,customer6@gmail.com,Mouse,Accessories,8.0,2000.0,0.0, north ,UPI,Returned,Neha,299,Internal note 6,Remove this
+ORD0008,2024-01-08,CUST0021,David,customer7@gmail.com,Mobile,Electronics,7.0,2000.0,0.2, north ,Credit Card,Pending,Meena,60,Internal note 7,Remove this
+ORD0009,2024-01-09,CUST0103,Sneha,customer8@gmail.com,Laptop,Electronics,9.0,500.0,0.05, north ,Credit Card,Cancelled,Ravi,133,Internal note 8,Remove this
+ORD0010,2024-01-10,CUST0122,Priya,customer9@gmail.com,Headphones,Electronics,3.0,2000.0,0.15, north ,Debit Card,Completed,Meena,199,Internal note 9,Remove this
+ORD0011,2024-01-11,CUST0075,Kiran,customer10@gmail.com,Mobile,Electronics,2.0,500.0,0.05, north ,Cash,Returned,Arjun,215,Internal note 10,Remove this
+ORD0012,2024-01-12,CUST0088,Priya,customer11@gmail.com,Mobile,electronics,1.0,2500.0,0.0,West,Cash,Returned,Ravi,157,Internal note 11,Remove this
+ORD0013,2024-01-13,CUST0117,Amit,customer12@gmail.com,Headphones,electronics,3.0,5000.0,0.2,East,Debit Card,Pending,Neha,239,Internal note 12,Remove this
+ORD0014,2024-01-14,CUST0100,Kiran,customer13@gmail.com,Mouse,electronics,5.0,,0.0,North,UPI,Completed,Ravi,282,Internal note 13,Remove this
+ORD0015,2024-01-15,CUST0104,Amit,customer14@gmail.com,Monitor,electronics,2.0,2500.0,0.05,South,Debit Card,Cancelled,Neha,48,Internal note 14,Remove this
+ORD0016,2024-01-16,CUST0152,John,customer15@gmail.com,Mobile,electronics,3.0,2500.0,0.2,North,Debit Card,Pending,Meena,229,Internal note 15,Remove this
+ORD0017,2024-01-17,CUST0131,David,customer16@gmail.com,Keyboard,electronics,4.0,1500.0,0.2,North,UPI,Completed,Meena,249,Internal note 16,Remove this
+ORD0018,2024-01-18,CUST0150,John,customer17@gmail.com,Mobile,electronics,7.0,2500.0,0.0,West,Cash,Pending,Neha,165,Internal note 17,Remove this
+ORD0019,2024-01-19,CUST0053,Rahul,customer18@gmail.com,Monitor,electronics,3.0,2000.0,0.15,West,Debit Card,Pending,Neha,252,Internal note 18,Remove this
+ORD0020,2024-01-20,CUST0002,Rahul,customer19@gmail.com,Mouse,electronics,9.0,5000.0,0.05,South,Cash,Pending,Arjun,32,Internal note 19,Remove this
+ORD0021,2024-01-21,CUST0088,John,customer20@gmail.com,Mouse,electronics,8.0,1000.0,0.1,West,Debit Card,Pending,Meena,265,Internal note 20,Remove this
+ORD0022,2024-01-22,CUST0158,David,customer21@gmail.com,Keyboard,Electronics,4.0,5000.0,0.1,North,upi ,Pending,Meena,257,Internal note 21,Remove this
+ORD0023,2024-01-23,CUST0038,,customer22@gmail.com,Mobile,Accessories,1.0,500.0,0.0,,upi ,Pending,Arjun,171,Internal note 22,Remove this
+ORD0024,2024-01-24,CUST0130,David,customer23@gmail.com,Mouse,Electronics,1.0,5000.0,0.05,West,upi ,Pending,Meena,38,Internal note 23,Remove this
+ORD0025,2024-01-25,CUST0192,David,customer24@gmail.com,Monitor,Accessories,1.0,1500.0,0.05,North,upi ,Cancelled,Neha,219,Internal note 24,Remove this
+ORD0026,2024-01-26,CUST0188,Anita,customer25@gmail.com,Headphones,Electronics,1.0,2500.0,0.0,North,upi ,Returned,Ravi,194,Internal note 25,Remove this
+ORD0027,2024-01-27,CUST0021,Kiran,customer26@gmail.com,Laptop,Accessories,8.0,2500.0,0.05,South,upi ,Cancelled,Ravi,168,Internal note 26,Remove this
+ORD0028,2024-01-28,CUST0161,Sneha,customer27@gmail.com,Laptop,Accessories,3.0,5000.0,,West,upi ,Pending,Meena,82,Internal note 27,Remove this
+ORD0029,2024-01-29,CUST0058,David,customer28@gmail.com,Laptop,Electronics,6.0,1000.0,0.0,North,upi ,Pending,Arjun,204,Internal note 28,Remove this
+ORD0030,2024-01-30,CUST0022,Amit,customer29@gmail.com,Mobile,Electronics,3.0,1000.0,0.15,West,upi ,Cancelled,Neha,139,Internal note 29,Remove this
+ORD0031,2024-01-31,CUST0089,David,customer30@gmail.com,Keyboard,Accessories,5.0,1500.0,0.05,South,upi ,Cancelled,Ravi,232,Internal note 30,Remove this
+ORD0032,2024-02-01,CUST0049,David,customer31@gmail.com,Mouse,Accessories,-5.0,500.0,0.0,West,Debit Card,Returned,Neha,165,Internal note 31,Remove this
+ORD0033,2024-02-02,CUST0059,David,customer32@gmail.com,Headphones,Electronics,-5.0,5000.0,0.05,North,Credit Card,Cancelled,Meena,33,Internal note 32,Remove this
+ORD0034,2024-02-03,CUST0170,Anita,customer33@gmail.com,Monitor,Electronics,-5.0,2500.0,0.0,West,Debit Card,Returned,Meena,184,Internal note 33,Remove this
+ORD0035,2024-02-04,CUST0188,Kiran,customer34@gmail.com,Headphones,Electronics,-5.0,5000.0,0.05,North,Cash,Pending,Ravi,201,Internal note 34,Remove this
+ORD0036,2024-02-05,CUST0015,Anita,,Monitor,Accessories,-5.0,1500.0,0.15,North,Debit Card,Completed,Meena,76,Internal note 35,Remove this
+ORD0037,2024-02-06,CUST0190,Rahul,customer36@gmail.com,Mobile,Electronics,6.0,2000.0,1.5,North,Cash,Completed,Arjun,123,Internal note 36,Remove this
+ORD0038,2024-02-07,CUST0190,Anita,customer37@gmail.com,Laptop,Accessories,5.0,2000.0,1.5,South,UPI,Completed,Meena,77,Internal note 37,Remove this
+ORD0039,2024-02-08,CUST0175,Amit,customer38@gmail.com,Mobile,Electronics,2.0,1500.0,1.5,West,Cash,Completed,Meena,269,Internal note 38,Remove this
+ORD0040,2024-02-09,CUST0190,Amit,customer39@gmail.com,Keyboard,Electronics,9.0,2500.0,1.5,South,Cash,Pending,Meena,242,Internal note 39,Remove this
+ORD0041,2024-02-10,CUST0051,Anita,customer40@gmail.com,Keyboard,Accessories,8.0,1500.0,1.5,West,Credit Card,Completed,Neha,168,Internal note 40,Remove this
+ORD0042,2024-02-11,CUST0108,Kiran,customer41@gmail.com,Monitor,Electronics,3.0,-100.0,0.15,South,Cash,Cancelled,Neha,234,Internal note 41,Remove this
+ORD0043,2024-02-12,CUST0055,,customer42@gmail.com,Mouse,Electronics,8.0,-100.0,,East,Cash,Cancelled,Ravi,102,Internal note 42,Remove this
+ORD0044,2024-02-13,CUST0064,Sneha,customer43@gmail.com,Mouse,Electronics,9.0,-100.0,0.05,North,Debit Card,Completed,Ravi,33,Internal note 43,Remove this
+ORD0045,2024-02-14,CUST0131,Kiran,customer44@gmail.com,Monitor,Electronics,3.0,-100.0,0.0,North,UPI,Cancelled,Ravi,105,Internal note 44,Remove this
+ORD0046,2024-02-15,CUST0051,Anita,customer45@gmail.com,Keyboard,Accessories,3.0,-100.0,0.05,South,Debit Card,Returned,Meena,106,Internal note 45,Remove this
+ORD0047,invalid_date,CUST0135,David,customer46@gmail.com,Keyboard,Accessories,2.0,1500.0,0.2,East,Debit Card,Pending,Neha,285,Internal note 46,Remove this
+ORD0048,invalid_date,CUST0021,Priya,customer47@gmail.com,Keyboard,Electronics,8.0,2500.0,0.15,North,UPI,Completed,Arjun,131,Internal note 47,Remove this
+ORD0049,invalid_date,CUST0073,Sneha,customer48@gmail.com,Mobile,Accessories,1.0,2500.0,0.2,West,UPI,Completed,Meena,135,Internal note 48,Remove this
+,2024-02-19,CUST0167,Sneha,customer49@gmail.com,Keyboard,Accessories,8.0,500.0,0.15,South,Cash,Pending,Meena,68,Internal note 49,Remove this
+,2024-02-20,CUST0018,Amit,customer50@gmail.com,Headphones,Accessories,7.0,1500.0,0.15,North,Cash,Cancelled,Meena,117,Internal note 50,Remove this
+,2024-02-21,CUST0132,Sneha,customer51@gmail.com,Laptop,Electronics,7.0,2000.0,0.2,North,Credit Card,Pending,Arjun,240,Internal note 51,Remove this
+ORD0053,2024-02-22,CUST0089,Anita,customer52@gmail.com,Keyboard,Electronics,3.0,1500.0,0.2,South,Debit Card,Pending,Ravi,106,Internal note 52,Remove this
+ORD0054,2024-02-23,CUST0060,David,customer53@gmail.com,Monitor,Accessories,1.0,1500.0,,South,UPI,Cancelled,Arjun,106,Internal note 53,Remove this
+ORD0055,2024-02-24,CUST0014,David,customer54@gmail.com,Laptop,Electronics,4.0,2500.0,0.2,West,Cash,Pending,Ravi,57,Internal note 54,Remove this
+ORD0056,2024-02-25,CUST0009,Rahul,customer55@gmail.com,Mobile,Electronics,9.0,1500.0,0.05,West,UPI,Cancelled,Arjun,274,Internal note 55,Remove this
+ORD0057,2024-02-26,CUST0090,David,customer56@gmail.com,Monitor,Electronics,5.0,5000.0,0.05,North,Cash,Cancelled,Neha,95,Internal note 56,Remove this
+ORD0058,2024-02-27,CUST0053,Kiran,customer57@gmail.com,Laptop,Accessories,1.0,1500.0,0.05,North,Credit Card,Pending,Meena,295,Internal note 57,Remove this
+ORD0059,2024-02-28,CUST0130,David,customer58@gmail.com,Monitor,Accessories,5.0,5000.0,0.15,South,Credit Card,Returned,Meena,234,Internal note 58,Remove this
+ORD0060,2024-02-29,CUST0084,Amit,customer59@gmail.com,Mobile,Electronics,8.0,2000.0,0.15,North,UPI,Cancelled,Meena,87,Internal note 59,Remove this
+ORD0061,2024-03-01,CUST0092,David,customer60@gmail.com,Headphones,Electronics,8.0,2500.0,0.2,North,Credit Card,Pending,Ravi,230,Internal note 60,Remove this
+ORD0062,2024-03-02,CUST0111,Rahul,customer61@gmail.com,Mobile,Electronics,5.0,1500.0,0.15,South,UPI,Cancelled,Arjun,254,Internal note 61,Remove this
+ORD0063,2024-03-03,CUST0188,Priya,customer62@gmail.com,Mobile,Electronics,9.0,5000.0,0.2,North,Cash,Returned,Neha,171,Internal note 62,Remove this
+ORD0064,2024-03-04,CUST0199,Anita,customer63@gmail.com,Monitor,Electronics,1.0,5000.0,0.15,North,Debit Card,Returned,Arjun,113,Internal note 63,Remove this
+ORD0065,2024-03-05,CUST0172,Amit,customer64@gmail.com,Mouse,Accessories,4.0,5000.0,0.0,East,Credit Card,Completed,Meena,172,Internal note 64,Remove this
+ORD0066,2024-03-06,CUST0008,Kiran,,Keyboard,Electronics,3.0,1000.0,0.0,West,Cash,Cancelled,Neha,62,Internal note 65,Remove this
+ORD0067,2024-03-07,CUST0175,Priya,customer66@gmail.com,Keyboard,Electronics,,500.0,0.2,South,Debit Card,Cancelled,Neha,181,Internal note 66,Remove this
+ORD0068,2024-03-08,CUST0035,Amit,customer67@gmail.com,Headphones,Accessories,8.0,2000.0,0.15,East,Debit Card,Pending,Meena,187,Internal note 67,Remove this
+ORD0069,2024-03-09,CUST0081,John,customer68@gmail.com,Headphones,Electronics,7.0,1500.0,0.15,West,Debit Card,Cancelled,Arjun,170,Internal note 68,Remove this
+ORD0070,2024-03-10,CUST0164,Sneha,customer69@gmail.com,Keyboard,Accessories,9.0,1000.0,0.05,West,Cash,Completed,Meena,280,Internal note 69,Remove this
+ORD0071,2024-03-11,CUST0050,John,customer70@gmail.com,Mouse,Accessories,2.0,1500.0,0.1,West,Cash,Returned,Arjun,141,Internal note 70,Remove this
+ORD0072,2024-03-12,CUST0104,David,customer71@gmail.com,Keyboard,Accessories,4.0,1500.0,0.2,East,UPI,Returned,Neha,173,Internal note 71,Remove this
+ORD0073,2024-03-13,CUST0132,Priya,customer72@gmail.com,Mouse,Electronics,6.0,2500.0,0.1,East,Debit Card,Completed,Neha,238,Internal note 72,Remove this
+ORD0074,2024-03-14,CUST0002,David,customer73@gmail.com,Headphones,Electronics,3.0,2500.0,0.1,West,Debit Card,Cancelled,Meena,253,Internal note 73,Remove this
+ORD0075,2024-03-15,CUST0134,Sneha,,Laptop,Electronics,8.0,2500.0,0.2,North,Debit Card,Cancelled,Neha,72,Internal note 74,Remove this
+ORD0076,2024-03-16,CUST0054,Amit,customer75@gmail.com,Monitor,Accessories,3.0,1000.0,0.15,North,UPI,Completed,Ravi,293,Internal note 75,Remove this
+ORD0077,2024-03-17,CUST0106,Sneha,customer76@gmail.com,Headphones,Accessories,2.0,1500.0,0.2,East,Debit Card,Pending,Neha,273,Internal note 76,Remove this
+ORD0078,2024-03-18,CUST0004,Rahul,customer77@gmail.com,Headphones,Electronics,3.0,500.0,0.1,East,Cash,Returned,Ravi,32,Internal note 77,Remove this
+ORD0079,2024-03-19,CUST0054,Sneha,customer78@gmail.com,Mobile,Electronics,6.0,2000.0,0.15,East,Debit Card,Completed,Neha,154,Internal note 78,Remove this
+ORD0080,2024-03-20,CUST0191,Rahul,customer79@gmail.com,Mobile,Accessories,2.0,2500.0,0.0,West,Credit Card,Completed,Meena,297,Internal note 79,Remove this
+ORD0081,2024-03-21,CUST0146,Sneha,customer80@gmail.com,Mobile,Electronics,8.0,2500.0,0.2,North,Cash,Cancelled,Meena,113,Internal note 80,Remove this
+ORD0082,2024-03-22,CUST0044,Anita,customer81@gmail.com,Monitor,Electronics,1.0,1500.0,0.2,East,UPI,Returned,Ravi,45,Internal note 81,Remove this
+ORD0083,2024-03-23,CUST0162,Rahul,customer82@gmail.com,Mobile,Accessories,7.0,1500.0,0.15,East,Debit Card,Cancelled,Meena,88,Internal note 82,Remove this
+ORD0084,2024-03-24,CUST0190,Priya,customer83@gmail.com,Mouse,Accessories,2.0,1000.0,0.0,South,Credit Card,Completed,Neha,206,Internal note 83,Remove this
+ORD0085,2024-03-25,CUST0014,David,customer84@gmail.com,Keyboard,Electronics,6.0,,0.0,West,UPI,Pending,Neha,92,Internal note 84,Remove this
+ORD0086,2024-03-26,CUST0095,Kiran,customer85@gmail.com,Laptop,Electronics,2.0,2500.0,0.15,South,UPI,Returned,Meena,78,Internal note 85,Remove this
+ORD0087,2024-03-27,CUST0048,David,customer86@gmail.com,Headphones,Electronics,2.0,1500.0,0.05,North,Cash,Completed,Neha,275,Internal note 86,Remove this
+ORD0088,2024-03-28,CUST0015,John,customer87@gmail.com,Mouse,Electronics,8.0,500.0,0.2,South,UPI,Completed,Arjun,44,Internal note 87,Remove this
+ORD0089,2024-03-29,CUST0200,David,customer88@gmail.com,Laptop,Accessories,2.0,2000.0,0.2,South,UPI,Pending,Arjun,284,Internal note 88,Remove this
+ORD0090,2024-03-30,CUST0190,Amit,customer89@gmail.com,Mouse,Electronics,7.0,1500.0,0.1,South,UPI,Completed,Neha,121,Internal note 89,Remove this
+ORD0091,2024-03-31,CUST0040,Anita,customer90@gmail.com,Mouse,Electronics,3.0,1500.0,0.15,West,UPI,Completed,Meena,235,Internal note 90,Remove this
+ORD0092,2024-04-01,CUST0082,Sneha,customer91@gmail.com,Headphones,Electronics,8.0,5000.0,0.1,North,Debit Card,Returned,Ravi,123,Internal note 91,Remove this
+ORD0093,2024-04-02,CUST0111,John,customer92@gmail.com,Keyboard,Electronics,7.0,1000.0,0.1,South,Debit Card,Returned,Meena,254,Internal note 92,Remove this
+ORD0094,2024-04-03,CUST0053,Amit,customer93@gmail.com,Mobile,Electronics,8.0,2000.0,0.0,West,Debit Card,Returned,Ravi,228,Internal note 93,Remove this
+ORD0095,2024-04-04,CUST0024,Amit,customer94@gmail.com,Monitor,Accessories,7.0,2500.0,0.2,North,Debit Card,Cancelled,Meena,263,Internal note 94,Remove this
+ORD0096,2024-04-05,CUST0154,Rahul,customer95@gmail.com,Keyboard,Electronics,6.0,1500.0,0.1,East,Credit Card,Pending,Neha,75,Internal note 95,Remove this
+ORD0097,2024-04-06,CUST0188,David,customer96@gmail.com,Monitor,Electronics,7.0,2500.0,0.0,,Debit Card,Returned,Arjun,93,Internal note 96,Remove this
+ORD0098,2024-04-07,CUST0124,Priya,customer97@gmail.com,Headphones,Electronics,5.0,1500.0,0.15,North,UPI,Cancelled,Meena,259,Internal note 97,Remove this
+ORD0099,2024-04-08,CUST0041,Kiran,customer98@gmail.com,Headphones,Electronics,7.0,,0.1,South,Debit Card,Cancelled,Ravi,278,Internal note 98,Remove this
+ORD0100,2024-04-09,CUST0157,Priya,customer99@gmail.com,Headphones,Electronics,1.0,2000.0,0.2,East,Debit Card,Pending,Arjun,275,Internal note 99,Remove this
+ORD0101,2024-04-10,CUST0015,John,customer100@gmail.com,Laptop,Electronics,1.0,1000.0,0.1,North,Cash,Pending,Ravi,104,Internal note 100,Remove this
+ORD0102,2024-04-11,CUST0045,Anita,customer101@gmail.com,Monitor,Accessories,9.0,2000.0,0.15,West,UPI,Completed,Neha,186,Internal note 101,Remove this
+ORD0103,2024-04-12,CUST0065,Priya,customer102@gmail.com,Keyboard,Electronics,5.0,5000.0,0.1,North,Debit Card,Cancelled,Arjun,252,Internal note 102,Remove this
+ORD0104,2024-04-13,CUST0089,Sneha,customer103@gmail.com,Keyboard,Electronics,5.0,500.0,0.2,West,Debit Card,Returned,Ravi,219,Internal note 103,Remove this
+ORD0105,2024-04-14,CUST0071,Priya,customer104@gmail.com,Mouse,Electronics,3.0,1000.0,0.0,North,Debit Card,Pending,Meena,81,Internal note 104,Remove this
+ORD0106,2024-04-15,CUST0009,John,customer105@gmail.com,Mouse,Accessories,5.0,2000.0,0.2,West,Credit Card,Cancelled,Neha,117,Internal note 105,Remove this
+ORD0107,2024-04-16,CUST0088,Kiran,customer106@gmail.com,Mouse,Electronics,3.0,5000.0,0.0,East,Debit Card,Returned,Neha,95,Internal note 106,Remove this
+ORD0108,2024-04-17,CUST0129,Priya,customer107@gmail.com,Headphones,Electronics,9.0,500.0,0.05,East,Cash,Cancelled,Neha,179,Internal note 107,Remove this
+ORD0109,2024-04-18,CUST0136,Sneha,customer108@gmail.com,Keyboard,Electronics,9.0,5000.0,0.2,East,UPI,Pending,Meena,49,Internal note 108,Remove this
+ORD0110,2024-04-19,CUST0063,Rahul,customer109@gmail.com,Monitor,Electronics,6.0,1500.0,0.2,North,UPI,Completed,Meena,62,Internal note 109,Remove this
+ORD0111,2024-04-20,CUST0139,Anita,customer110@gmail.com,Headphones,Electronics,1.0,1500.0,0.15,East,Debit Card,Cancelled,Arjun,75,Internal note 110,Remove this
+ORD0112,2024-04-21,CUST0081,John,customer111@gmail.com,Laptop,Accessories,7.0,2500.0,0.1,South,Debit Card,Returned,Meena,102,Internal note 111,Remove this
+ORD0113,2024-04-22,CUST0136,Rahul,customer112@gmail.com,Mouse,Accessories,7.0,1000.0,0.0,East,Debit Card,Pending,Arjun,162,Internal note 112,Remove this
+ORD0114,2024-04-23,CUST0163,Rahul,customer113@gmail.com,Headphones,Electronics,4.0,1500.0,0.0,West,UPI,Completed,Neha,84,Internal note 113,Remove this
+ORD0115,2024-04-24,CUST0163,Rahul,customer114@gmail.com,Headphones,Electronics,8.0,5000.0,0.15,West,UPI,Returned,Arjun,90,Internal note 114,Remove this
+ORD0116,2024-04-25,CUST0033,Amit,customer115@gmail.com,Laptop,Electronics,6.0,1000.0,0.15,West,Credit Card,Returned,Ravi,37,Internal note 115,Remove this
+ORD0117,2024-04-26,CUST0123,Anita,customer116@gmail.com,Mobile,Electronics,4.0,1500.0,0.1,North,Cash,Returned,Neha,275,Internal note 116,Remove this
+ORD0118,2024-04-27,CUST0005,Kiran,customer117@gmail.com,Keyboard,Electronics,4.0,2500.0,0.1,South,Credit Card,Cancelled,Neha,205,Internal note 117,Remove this
+ORD0119,2024-04-28,CUST0041,David,customer118@gmail.com,Monitor,Accessories,2.0,2000.0,0.2,East,Cash,Pending,Arjun,145,Internal note 118,Remove this
+ORD0120,2024-04-29,CUST0028,Anita,customer119@gmail.com,Mobile,Accessories,2.0,2500.0,0.05,South,Credit Card,Returned,Neha,222,Internal note 119,Remove this
+ORD0121,2024-04-30,CUST0135,Amit,customer120@gmail.com,Mouse,Electronics,4.0,500.0,0.1,South,UPI,Cancelled,Meena,179,Internal note 120,Remove this
+ORD0122,2024-05-01,CUST0072,David,customer121@gmail.com,Headphones,Electronics,5.0,1500.0,0.15,West,Credit Card,Pending,Ravi,160,Internal note 121,Remove this
+ORD0123,2024-05-02,CUST0012,Anita,customer122@gmail.com,Laptop,Accessories,8.0,500.0,0.1,West,Cash,Pending,Arjun,131,Internal note 122,Remove this
+ORD0124,2024-05-03,CUST0162,Rahul,customer123@gmail.com,Laptop,Electronics,6.0,,0.0,West,Debit Card,Cancelled,Arjun,299,Internal note 123,Remove this
+ORD0125,2024-05-04,CUST0033,John,customer124@gmail.com,Keyboard,Accessories,4.0,5000.0,0.05,North,Cash,Cancelled,Neha,239,Internal note 124,Remove this
+ORD0126,2024-05-05,CUST0048,David,customer125@gmail.com,Mobile,Electronics,7.0,1000.0,0.2,South,Debit Card,Returned,Meena,96,Internal note 125,Remove this
+ORD0127,2024-05-06,CUST0151,Sneha,customer126@gmail.com,Keyboard,Electronics,8.0,5000.0,0.0,South,UPI,Pending,Neha,39,Internal note 126,Remove this
+ORD0128,2024-05-07,CUST0062,Sneha,customer127@gmail.com,Headphones,Electronics,2.0,1500.0,0.0,North,Cash,Completed,Neha,78,Internal note 127,Remove this
+ORD0129,2024-05-08,CUST0037,Priya,customer128@gmail.com,Keyboard,Accessories,7.0,500.0,0.05,North,Credit Card,Cancelled,Arjun,140,Internal note 128,Remove this
+ORD0130,2024-05-09,CUST0099,,customer129@gmail.com,Monitor,Electronics,2.0,2000.0,0.2,North,Cash,Pending,Neha,248,Internal note 129,Remove this
+ORD0131,2024-05-10,CUST0172,John,customer130@gmail.com,Laptop,Electronics,2.0,500.0,0.15,South,Debit Card,Pending,Ravi,86,Internal note 130,Remove this
+ORD0132,2024-05-11,CUST0104,Kiran,customer131@gmail.com,Laptop,Electronics,8.0,2000.0,0.2,South,UPI,Returned,Neha,142,Internal note 131,Remove this
+ORD0133,2024-05-12,CUST0035,Amit,customer132@gmail.com,Mouse,Accessories,2.0,5000.0,0.1,West,Credit Card,Completed,Neha,162,Internal note 132,Remove this
+ORD0134,2024-05-13,CUST0193,Rahul,customer133@gmail.com,Mouse,Accessories,9.0,5000.0,0.0,West,Cash,Returned,Arjun,100,Internal note 133,Remove this
+ORD0135,2024-05-14,CUST0101,Priya,customer134@gmail.com,Headphones,Accessories,1.0,1000.0,0.1,South,Debit Card,Completed,Neha,112,Internal note 134,Remove this
+ORD0136,2024-05-15,CUST0175,Sneha,customer135@gmail.com,Monitor,Accessories,9.0,,0.15,West,Credit Card,Completed,Meena,86,Internal note 135,Remove this
+ORD0137,2024-05-16,CUST0131,Amit,customer136@gmail.com,Mobile,Accessories,1.0,2500.0,0.1,North,UPI,Cancelled,Arjun,140,Internal note 136,Remove this
+ORD0138,2024-05-17,CUST0001,Amit,customer137@gmail.com,Keyboard,Electronics,2.0,5000.0,0.2,East,Credit Card,Pending,Neha,105,Internal note 137,Remove this
+ORD0139,2024-05-18,CUST0005,Rahul,customer138@gmail.com,Headphones,Accessories,6.0,5000.0,0.1,West,UPI,Pending,Ravi,187,Internal note 138,Remove this
+ORD0140,2024-05-19,CUST0142,Kiran,customer139@gmail.com,Mouse,Accessories,6.0,1000.0,0.15,South,Credit Card,Pending,Ravi,49,Internal note 139,Remove this
+ORD0141,2024-05-20,CUST0103,Kiran,customer140@gmail.com,Keyboard,Electronics,1.0,2000.0,0.15,West,Cash,Completed,Arjun,160,Internal note 140,Remove this
+ORD0142,2024-05-21,CUST0027,David,customer141@gmail.com,Mouse,Accessories,7.0,1000.0,0.15,West,Debit Card,Pending,Arjun,151,Internal note 141,Remove this
+ORD0143,2024-05-22,CUST0137,Sneha,customer142@gmail.com,Keyboard,Electronics,8.0,500.0,0.2,West,Cash,Cancelled,Neha,70,Internal note 142,Remove this
+ORD0144,2024-05-23,CUST0015,Kiran,customer143@gmail.com,Mobile,Electronics,2.0,1500.0,0.15,East,Cash,Completed,Meena,196,Internal note 143,Remove this
+ORD0145,2024-05-24,CUST0090,John,customer144@gmail.com,Headphones,Electronics,8.0,1500.0,0.0,North,UPI,Completed,Neha,159,Internal note 144,Remove this
+ORD0146,2024-05-25,CUST0042,Kiran,customer145@gmail.com,Keyboard,Electronics,9.0,2000.0,0.15,South,UPI,Completed,Ravi,52,Internal note 145,Remove this
+ORD0147,2024-05-26,CUST0124,Amit,customer146@gmail.com,Monitor,Electronics,6.0,5000.0,0.1,East,UPI,Completed,Meena,280,Internal note 146,Remove this
+ORD0148,2024-05-27,CUST0179,Rahul,,Laptop,Electronics,5.0,2000.0,0.1,South,Cash,Cancelled,Meena,38,Internal note 147,Remove this
+ORD0149,2024-05-28,CUST0063,John,customer148@gmail.com,Monitor,Accessories,9.0,5000.0,0.1,South,Credit Card,Pending,Meena,42,Internal note 148,Remove this
+ORD0150,2024-05-29,CUST0096,David,customer149@gmail.com,Monitor,Electronics,9.0,5000.0,0.2,South,Credit Card,Cancelled,Neha,81,Internal note 149,Remove this
+ORD0151,2024-05-30,CUST0052,Sneha,customer150@gmail.com,Laptop,Electronics,1.0,1500.0,0.1,East,Cash,Pending,Ravi,238,Internal note 150,Remove this
+ORD0152,2024-05-31,CUST0096,David,customer151@gmail.com,Monitor,Accessories,3.0,2000.0,0.2,North,Cash,Cancelled,Arjun,67,Internal note 151,Remove this
+ORD0153,2024-06-01,CUST0132,Amit,customer152@gmail.com,Keyboard,Electronics,9.0,1000.0,0.2,South,Debit Card,Returned,Neha,129,Internal note 152,Remove this
+ORD0154,2024-06-02,CUST0151,John,customer153@gmail.com,Keyboard,Electronics,2.0,5000.0,0.15,North,UPI,Returned,Arjun,222,Internal note 153,Remove this
+ORD0155,2024-06-03,CUST0143,John,customer154@gmail.com,Keyboard,Accessories,4.0,2500.0,0.0,North,UPI,Returned,Meena,220,Internal note 154,Remove this
+ORD0156,2024-06-04,CUST0171,John,customer155@gmail.com,Laptop,Accessories,4.0,2500.0,0.15,West,Cash,Returned,Meena,80,Internal note 155,Remove this
+ORD0157,2024-06-05,CUST0029,Amit,customer156@gmail.com,Monitor,Electronics,2.0,1000.0,0.15,East,Cash,Completed,Neha,170,Internal note 156,Remove this
+ORD0158,2024-06-06,CUST0036,Amit,customer157@gmail.com,Laptop,Accessories,3.0,2500.0,0.2,East,Credit Card,Completed,Ravi,197,Internal note 157,Remove this
+ORD0159,2024-06-07,CUST0013,David,customer158@gmail.com,Keyboard,Electronics,3.0,500.0,0.2,West,Cash,Cancelled,Meena,138,Internal note 158,Remove this
+ORD0160,2024-06-08,CUST0160,Priya,customer159@gmail.com,Monitor,Accessories,1.0,5000.0,0.1,West,Credit Card,Cancelled,Arjun,236,Internal note 159,Remove this
+ORD0161,2024-06-09,CUST0071,David,customer160@gmail.com,Monitor,Electronics,6.0,1000.0,0.1,North,Cash,Returned,Arjun,139,Internal note 160,Remove this
+ORD0162,2024-06-10,CUST0187,Sneha,customer161@gmail.com,Mouse,Accessories,8.0,2000.0,0.15,,Debit Card,Pending,Neha,225,Internal note 161,Remove this
+ORD0163,2024-06-11,CUST0086,Rahul,customer162@gmail.com,Mouse,Electronics,3.0,5000.0,0.05,East,Debit Card,Returned,Arjun,181,Internal note 162,Remove this
+ORD0164,2024-06-12,CUST0028,John,,Mobile,Electronics,5.0,1000.0,0.05,South,Credit Card,Cancelled,Ravi,272,Internal note 163,Remove this
+ORD0165,2024-06-13,CUST0066,Priya,customer164@gmail.com,Headphones,Accessories,1.0,1500.0,0.1,South,UPI,Returned,Meena,157,Internal note 164,Remove this
+ORD0166,2024-06-14,CUST0170,Rahul,customer165@gmail.com,Mouse,Accessories,7.0,2000.0,0.05,West,Debit Card,Cancelled,Arjun,134,Internal note 165,Remove this
+ORD0167,2024-06-15,CUST0045,Priya,customer166@gmail.com,Laptop,Accessories,1.0,1500.0,0.1,South,Credit Card,Returned,Arjun,39,Internal note 166,Remove this
+ORD0168,2024-06-16,CUST0062,Kiran,customer167@gmail.com,Mouse,Electronics,9.0,5000.0,0.2,North,Cash,Pending,Meena,177,Internal note 167,Remove this
+ORD0169,2024-06-17,CUST0185,Kiran,customer168@gmail.com,Mobile,Electronics,8.0,2000.0,0.15,,Cash,Returned,Neha,169,Internal note 168,Remove this
+ORD0170,2024-06-18,CUST0134,Anita,customer169@gmail.com,Monitor,Electronics,7.0,2500.0,0.0,South,Credit Card,Pending,Arjun,219,Internal note 169,Remove this
+ORD0171,2024-06-19,CUST0028,Kiran,customer170@gmail.com,Mobile,Electronics,7.0,1000.0,0.15,West,UPI,Pending,Neha,123,Internal note 170,Remove this
+ORD0172,2024-06-20,CUST0028,David,customer171@gmail.com,Monitor,Electronics,5.0,5000.0,0.1,North,Credit Card,Cancelled,Neha,258,Internal note 171,Remove this
+ORD0173,2024-06-21,CUST0108,Kiran,customer172@gmail.com,Monitor,Electronics,5.0,500.0,0.1,North,Credit Card,Pending,Arjun,92,Internal note 172,Remove this
+ORD0174,2024-06-22,CUST0044,Amit,customer173@gmail.com,Headphones,Accessories,5.0,2000.0,0.15,South,Debit Card,Completed,Ravi,54,Internal note 173,Remove this
+ORD0175,2024-06-23,CUST0084,John,customer174@gmail.com,Mouse,Electronics,1.0,2000.0,0.1,West,Credit Card,Completed,Neha,297,Internal note 174,Remove this
+ORD0176,2024-06-24,CUST0030,David,customer175@gmail.com,Laptop,Electronics,8.0,5000.0,0.05,South,Credit Card,Completed,Arjun,40,Internal note 175,Remove this
+ORD0177,2024-06-25,CUST0190,Rahul,customer176@gmail.com,Laptop,Accessories,1.0,5000.0,,South,Cash,Cancelled,Neha,230,Internal note 176,Remove this
+ORD0178,2024-06-26,CUST0075,Anita,customer177@gmail.com,Keyboard,Electronics,4.0,1500.0,0.1,West,Debit Card,Completed,Meena,155,Internal note 177,Remove this
+ORD0179,2024-06-27,CUST0128,Anita,customer178@gmail.com,Monitor,Accessories,9.0,2500.0,0.1,South,Cash,Cancelled,Ravi,219,Internal note 178,Remove this
+ORD0180,2024-06-28,CUST0092,Anita,customer179@gmail.com,Laptop,Accessories,9.0,1500.0,0.05,North,Cash,Cancelled,Ravi,118,Internal note 179,Remove this
+ORD0181,2024-06-29,CUST0190,Rahul,customer180@gmail.com,Headphones,Accessories,5.0,1500.0,0.1,West,UPI,Completed,Meena,145,Internal note 180,Remove this
+ORD0182,2024-06-30,CUST0129,Rahul,customer181@gmail.com,Monitor,Accessories,,2500.0,0.1,West,UPI,Pending,Meena,206,Internal note 181,Remove this
+ORD0183,2024-07-01,CUST0121,Rahul,customer182@gmail.com,Headphones,Electronics,3.0,500.0,0.15,West,Debit Card,Returned,Neha,43,Internal note 182,Remove this
+ORD0184,2024-07-02,CUST0027,Rahul,customer183@gmail.com,Laptop,Electronics,3.0,1500.0,0.0,West,Debit Card,Cancelled,Meena,286,Internal note 183,Remove this
+ORD0185,2024-07-03,CUST0190,Anita,customer184@gmail.com,Laptop,Electronics,5.0,1500.0,0.05,South,UPI,Completed,Ravi,238,Internal note 184,Remove this
+ORD0186,2024-07-04,CUST0121,Anita,customer185@gmail.com,Keyboard,Electronics,1.0,2000.0,0.15,South,UPI,Cancelled,Meena,134,Internal note 185,Remove this
+ORD0187,2024-07-05,CUST0116,Priya,customer186@gmail.com,Laptop,Electronics,5.0,2500.0,0.0,North,UPI,Pending,Arjun,176,Internal note 186,Remove this
+ORD0188,2024-07-06,CUST0003,David,customer187@gmail.com,Monitor,Accessories,6.0,1000.0,0.1,East,UPI,Pending,Arjun,38,Internal note 187,Remove this
+ORD0189,2024-07-07,CUST0103,John,customer188@gmail.com,Monitor,Electronics,7.0,500.0,0.1,,UPI,Completed,Neha,147,Internal note 188,Remove this
+ORD0190,2024-07-08,CUST0198,Kiran,customer189@gmail.com,Monitor,Accessories,9.0,500.0,0.15,North,Cash,Cancelled,Ravi,123,Internal note 189,Remove this
+ORD0191,2024-07-09,CUST0200,Kiran,customer190@gmail.com,Keyboard,Electronics,3.0,2500.0,0.1,East,Debit Card,Returned,Arjun,173,Internal note 190,Remove this
+ORD0192,2024-07-10,CUST0155,Amit,customer191@gmail.com,Keyboard,Accessories,2.0,5000.0,0.2,North,Cash,Returned,Meena,43,Internal note 191,Remove this
+ORD0193,2024-07-11,CUST0137,Anita,customer192@gmail.com,Laptop,Accessories,3.0,5000.0,0.15,South,Cash,Cancelled,Arjun,286,Internal note 192,Remove this
+ORD0194,2024-07-12,CUST0062,Amit,customer193@gmail.com,Mobile,Accessories,9.0,2000.0,0.0,West,Credit Card,Cancelled,Arjun,215,Internal note 193,Remove this
+ORD0195,2024-07-13,CUST0165,David,customer194@gmail.com,Mobile,Electronics,7.0,2000.0,0.15,West,Cash,Cancelled,Neha,236,Internal note 194,Remove this
+ORD0196,2024-07-14,CUST0051,David,customer195@gmail.com,Keyboard,Electronics,9.0,2500.0,0.05,South,UPI,Completed,Meena,201,Internal note 195,Remove this
+ORD0197,2024-07-15,CUST0172,Amit,customer196@gmail.com,Laptop,Electronics,2.0,2000.0,0.15,West,UPI,Pending,Meena,299,Internal note 196,Remove this
+ORD0198,2024-07-16,CUST0152,Anita,customer197@gmail.com,Mobile,Electronics,5.0,500.0,0.1,West,Credit Card,Returned,Meena,250,Internal note 197,Remove this
+ORD0199,2024-07-17,CUST0059,Amit,customer198@gmail.com,Laptop,Accessories,4.0,500.0,0.1,East,Credit Card,Completed,Neha,181,Internal note 198,Remove this
+ORD0200,2024-07-18,CUST0118,Kiran,customer199@gmail.com,Laptop,Electronics,2.0,1000.0,0.2,South,Credit Card,Cancelled,Meena,140,Internal note 199,Remove this
+ORD0201,2024-07-19,CUST0160,Priya,customer200@gmail.com,Laptop,Electronics,9.0,5000.0,0.2,,Credit Card,Cancelled,Meena,212,Internal note 200,Remove this
+ORD0202,2024-07-20,CUST0096,Kiran,customer201@gmail.com,Mouse,Electronics,9.0,2500.0,0.2,East,Credit Card,Pending,Arjun,101,Internal note 201,Remove this
+ORD0203,2024-07-21,CUST0180,Sneha,customer202@gmail.com,Monitor,Electronics,6.0,1500.0,0.0,West,Cash,Cancelled,Arjun,103,Internal note 202,Remove this
+ORD0204,2024-07-22,CUST0113,Anita,customer203@gmail.com,Laptop,Accessories,,5000.0,0.2,West,Credit Card,Completed,Meena,244,Internal note 203,Remove this
+ORD0205,2024-07-23,CUST0062,Anita,customer204@gmail.com,Mouse,Electronics,8.0,1500.0,0.0,South,Cash,Completed,Ravi,52,Internal note 204,Remove this
+ORD0206,2024-07-24,CUST0186,John,customer205@gmail.com,Keyboard,Electronics,6.0,1000.0,0.2,West,Debit Card,Pending,Ravi,97,Internal note 205,Remove this
+ORD0207,2024-07-25,CUST0052,Rahul,customer206@gmail.com,Mobile,Electronics,1.0,1000.0,0.0,West,Credit Card,Completed,Meena,122,Internal note 206,Remove this
+ORD0208,2024-07-26,CUST0012,Sneha,customer207@gmail.com,Monitor,Electronics,4.0,2000.0,0.15,South,Credit Card,Returned,Ravi,92,Internal note 207,Remove this
+ORD0209,2024-07-27,CUST0039,David,customer208@gmail.com,Mobile,Electronics,7.0,1000.0,0.15,West,Cash,Completed,Neha,253,Internal note 208,Remove this
+ORD0210,2024-07-28,CUST0130,Anita,customer209@gmail.com,Monitor,Electronics,2.0,1000.0,0.1,East,Debit Card,Completed,Arjun,254,Internal note 209,Remove this
+ORD0211,2024-07-29,CUST0131,Amit,customer210@gmail.com,Mobile,Electronics,9.0,1500.0,0.0,South,Cash,Completed,Neha,132,Internal note 210,Remove this
+ORD0212,2024-07-30,CUST0113,Sneha,customer211@gmail.com,Monitor,Accessories,,2000.0,0.05,West,Cash,Returned,Arjun,244,Internal note 211,Remove this
+ORD0213,2024-07-31,CUST0101,John,customer212@gmail.com,Mobile,Electronics,8.0,1000.0,0.1,North,Credit Card,Cancelled,Ravi,221,Internal note 212,Remove this
+ORD0214,2024-08-01,CUST0113,,customer213@gmail.com,Mobile,Electronics,7.0,5000.0,0.15,South,UPI,Completed,Ravi,189,Internal note 213,Remove this
+ORD0215,2024-08-02,CUST0184,Rahul,customer214@gmail.com,Mobile,Electronics,4.0,1000.0,0.0,South,UPI,Pending,Meena,236,Internal note 214,Remove this
+ORD0216,2024-08-03,CUST0081,Rahul,customer215@gmail.com,Mobile,Accessories,2.0,2000.0,0.2,North,Cash,Returned,Ravi,298,Internal note 215,Remove this
+ORD0217,2024-08-04,CUST0187,John,customer216@gmail.com,Keyboard,Electronics,3.0,2500.0,0.05,West,Credit Card,Pending,Ravi,223,Internal note 216,Remove this
+ORD0218,2024-08-05,CUST0113,John,customer217@gmail.com,Laptop,Electronics,6.0,2000.0,0.15,West,Debit Card,Completed,Meena,181,Internal note 217,Remove this
+ORD0219,2024-08-06,CUST0002,Amit,customer218@gmail.com,Headphones,Electronics,5.0,1500.0,0.1,South,UPI,Pending,Meena,266,Internal note 218,Remove this
+ORD0220,2024-08-07,CUST0130,,customer219@gmail.com,Mouse,Accessories,8.0,2500.0,0.0,South,Debit Card,Completed,Arjun,117,Internal note 219,Remove this
+ORD0221,2024-08-08,CUST0054,Rahul,customer220@gmail.com,Headphones,Electronics,6.0,5000.0,0.05,West,UPI,Returned,Ravi,40,Internal note 220,Remove this
+ORD0222,2024-08-09,CUST0087,David,customer221@gmail.com,Headphones,Accessories,6.0,500.0,0.0,West,Credit Card,Pending,Arjun,216,Internal note 221,Remove this
+ORD0223,2024-08-10,CUST0129,Sneha,customer222@gmail.com,Monitor,Electronics,1.0,2000.0,0.2,East,Cash,Pending,Arjun,243,Internal note 222,Remove this
+ORD0224,2024-08-11,CUST0147,David,customer223@gmail.com,Laptop,Electronics,4.0,1500.0,0.1,South,Debit Card,Completed,Neha,44,Internal note 223,Remove this
+ORD0225,2024-08-12,CUST0126,,customer224@gmail.com,Monitor,Electronics,5.0,5000.0,0.0,,Debit Card,Completed,Ravi,295,Internal note 224,Remove this
+ORD0226,2024-08-13,CUST0130,Priya,customer225@gmail.com,Laptop,Accessories,3.0,2500.0,0.15,North,Cash,Cancelled,Ravi,102,Internal note 225,Remove this
+ORD0227,2024-08-14,CUST0053,John,customer226@gmail.com,Laptop,Electronics,9.0,5000.0,0.1,East,Debit Card,Completed,Neha,81,Internal note 226,Remove this
+ORD0228,2024-08-15,CUST0172,Amit,customer227@gmail.com,Mobile,Electronics,1.0,2000.0,0.15,West,UPI,Completed,Arjun,157,Internal note 227,Remove this
+ORD0229,2024-08-16,CUST0160,Priya,customer228@gmail.com,Keyboard,Electronics,6.0,,0.0,East,Cash,Cancelled,Ravi,57,Internal note 228,Remove this
+ORD0230,2024-08-17,CUST0198,Rahul,customer229@gmail.com,Mobile,Accessories,6.0,2000.0,0.1,West,UPI,Completed,Arjun,94,Internal note 229,Remove this
+ORD0231,2024-08-18,CUST0160,David,customer230@gmail.com,Keyboard,Accessories,5.0,500.0,0.15,West,UPI,Completed,Neha,46,Internal note 230,Remove this
+ORD0232,2024-08-19,CUST0068,David,customer231@gmail.com,Monitor,Electronics,5.0,2000.0,0.2,East,Credit Card,Cancelled,Meena,167,Internal note 231,Remove this
+ORD0233,2024-08-20,CUST0183,John,customer232@gmail.com,Keyboard,Electronics,5.0,,0.2,South,UPI,Returned,Arjun,258,Internal note 232,Remove this
+ORD0234,2024-08-21,CUST0184,Anita,customer233@gmail.com,Monitor,Electronics,6.0,2500.0,0.0,West,Credit Card,Returned,Ravi,283,Internal note 233,Remove this
+ORD0235,2024-08-22,CUST0123,Anita,customer234@gmail.com,Headphones,Electronics,8.0,2000.0,0.1,East,Debit Card,Completed,Meena,239,Internal note 234,Remove this
+ORD0236,2024-08-23,CUST0145,Sneha,customer235@gmail.com,Headphones,Accessories,2.0,2500.0,0.05,North,Debit Card,Completed,Arjun,260,Internal note 235,Remove this
+ORD0237,2024-08-24,CUST0038,John,customer236@gmail.com,Keyboard,Accessories,6.0,1000.0,0.1,East,Credit Card,Cancelled,Arjun,270,Internal note 236,Remove this
+ORD0238,2024-08-25,CUST0024,Kiran,customer237@gmail.com,Keyboard,Accessories,1.0,,0.2,North,UPI,Cancelled,Meena,99,Internal note 237,Remove this
+ORD0239,2024-08-26,CUST0069,Sneha,customer238@gmail.com,Monitor,Electronics,4.0,2000.0,0.15,West,Cash,Returned,Meena,133,Internal note 238,Remove this
+ORD0240,2024-08-27,CUST0116,Kiran,customer239@gmail.com,Mobile,Accessories,3.0,1000.0,0.05,East,Cash,Pending,Meena,233,Internal note 239,Remove this
+ORD0241,2024-08-28,CUST0098,Anita,customer240@gmail.com,Monitor,Electronics,9.0,5000.0,0.0,East,Credit Card,Completed,Ravi,82,Internal note 240,Remove this
+ORD0242,2024-08-29,CUST0198,John,customer241@gmail.com,Mobile,Electronics,3.0,5000.0,0.05,North,Debit Card,Pending,Ravi,83,Internal note 241,Remove this
+ORD0243,2024-08-30,CUST0139,Kiran,customer242@gmail.com,Headphones,Electronics,6.0,1000.0,0.0,East,Debit Card,Pending,Arjun,60,Internal note 242,Remove this
+ORD0244,2024-08-31,CUST0144,John,customer243@gmail.com,Laptop,Electronics,1.0,1500.0,0.05,,Cash,Cancelled,Arjun,164,Internal note 243,Remove this
+ORD0245,2024-09-01,CUST0097,John,customer244@gmail.com,Keyboard,Electronics,6.0,2000.0,0.0,West,Credit Card,Completed,Neha,87,Internal note 244,Remove this
+ORD0246,2024-09-02,CUST0124,Anita,customer245@gmail.com,Mobile,Electronics,4.0,5000.0,0.0,East,Cash,Completed,Ravi,134,Internal note 245,Remove this
+ORD0247,2024-09-03,CUST0187,Sneha,customer246@gmail.com,Monitor,Accessories,8.0,5000.0,0.05,,UPI,Cancelled,Arjun,295,Internal note 246,Remove this
+ORD0248,2024-09-04,CUST0070,Sneha,customer247@gmail.com,Headphones,Electronics,9.0,2500.0,0.05,North,UPI,Pending,Meena,39,Internal note 247,Remove this
+ORD0249,2024-09-05,CUST0093,John,customer248@gmail.com,Mobile,Accessories,4.0,5000.0,0.0,East,Credit Card,Cancelled,Meena,282,Internal note 248,Remove this
+ORD0250,2024-09-06,CUST0003,Priya,customer249@gmail.com,Monitor,Accessories,6.0,1000.0,0.2,North,Credit Card,Returned,Ravi,185,Internal note 249,Remove this
+ORD0251,2024-09-07,CUST0148,Amit,customer250@gmail.com,Keyboard,Electronics,1.0,5000.0,0.05,North,UPI,Completed,Meena,187,Internal note 250,Remove this
+ORD0252,2024-09-08,CUST0187,Anita,customer251@gmail.com,Keyboard,Electronics,4.0,1500.0,0.1,North,Debit Card,Returned,Neha,66,Internal note 251,Remove this
+ORD0253,2024-09-09,CUST0164,Amit,customer252@gmail.com,Mouse,Electronics,7.0,2000.0,0.15,East,Credit Card,Cancelled,Arjun,148,Internal note 252,Remove this
+ORD0254,2024-09-10,CUST0147,Amit,customer253@gmail.com,Laptop,Electronics,,2000.0,0.0,East,UPI,Completed,Arjun,96,Internal note 253,Remove this
+ORD0255,2024-09-11,CUST0090,Sneha,customer254@gmail.com,Mouse,Electronics,8.0,5000.0,0.0,North,UPI,Returned,Arjun,271,Internal note 254,Remove this
+ORD0256,2024-09-12,CUST0195,Sneha,customer255@gmail.com,Headphones,Electronics,6.0,500.0,0.15,South,Debit Card,Returned,Ravi,242,Internal note 255,Remove this
+ORD0257,2024-09-13,CUST0147,Priya,customer256@gmail.com,Mobile,Accessories,5.0,500.0,0.2,North,Debit Card,Pending,Meena,130,Internal note 256,Remove this
+ORD0258,2024-09-14,CUST0148,Amit,customer257@gmail.com,Headphones,Electronics,9.0,1000.0,0.15,South,Debit Card,Completed,Neha,85,Internal note 257,Remove this
+ORD0259,2024-09-15,CUST0096,Amit,customer258@gmail.com,Monitor,Accessories,2.0,500.0,0.05,North,Debit Card,Returned,Ravi,268,Internal note 258,Remove this
+ORD0260,2024-09-16,CUST0199,John,customer259@gmail.com,Keyboard,Accessories,5.0,1000.0,0.15,West,Cash,Returned,Arjun,260,Internal note 259,Remove this
+ORD0261,2024-09-17,CUST0052,Sneha,customer260@gmail.com,Mouse,Accessories,6.0,2500.0,0.0,North,Debit Card,Pending,Neha,121,Internal note 260,Remove this
+ORD0262,2024-09-18,CUST0161,Amit,customer261@gmail.com,Mouse,Electronics,7.0,1000.0,0.15,North,Cash,Returned,Arjun,138,Internal note 261,Remove this
+ORD0263,2024-09-19,CUST0168,David,customer262@gmail.com,Mouse,Electronics,5.0,500.0,0.1,East,Credit Card,Returned,Arjun,197,Internal note 262,Remove this
+ORD0264,2024-09-20,CUST0128,Priya,customer263@gmail.com,Headphones,Accessories,9.0,5000.0,0.05,South,UPI,Returned,Ravi,247,Internal note 263,Remove this
+ORD0265,2024-09-21,CUST0039,Kiran,customer264@gmail.com,Keyboard,Electronics,1.0,2500.0,,West,Cash,Pending,Arjun,251,Internal note 264,Remove this
+ORD0266,2024-09-22,CUST0082,David,customer265@gmail.com,Mobile,Electronics,7.0,500.0,0.0,South,Credit Card,Returned,Neha,190,Internal note 265,Remove this
+ORD0267,2024-09-23,CUST0104,David,customer266@gmail.com,Monitor,Electronics,7.0,1000.0,0.05,West,Credit Card,Returned,Arjun,45,Internal note 266,Remove this
+ORD0268,2024-09-24,CUST0129,Kiran,customer267@gmail.com,Mobile,Accessories,4.0,1500.0,0.0,North,Cash,Completed,Meena,86,Internal note 267,Remove this
+ORD0269,2024-09-25,CUST0011,Anita,customer268@gmail.com,Headphones,Electronics,9.0,2000.0,0.2,East,Credit Card,Completed,Arjun,91,Internal note 268,Remove this
+ORD0270,2024-09-26,CUST0185,Anita,customer269@gmail.com,Monitor,Accessories,5.0,500.0,0.1,East,Credit Card,Pending,Ravi,271,Internal note 269,Remove this
+ORD0271,2024-09-27,CUST0178,Priya,customer270@gmail.com,Mouse,Accessories,4.0,1000.0,0.2,South,Cash,Cancelled,Neha,119,Internal note 270,Remove this
+ORD0272,2024-09-28,CUST0151,David,customer271@gmail.com,Laptop,Electronics,7.0,2500.0,0.1,East,Credit Card,Completed,Ravi,101,Internal note 271,Remove this
+ORD0273,2024-09-29,CUST0159,Amit,customer272@gmail.com,Headphones,Electronics,4.0,500.0,0.15,South,Debit Card,Pending,Meena,59,Internal note 272,Remove this
+ORD0274,2024-09-30,CUST0042,Sneha,customer273@gmail.com,Headphones,Electronics,3.0,500.0,0.05,South,Debit Card,Returned,Arjun,115,Internal note 273,Remove this
+ORD0275,2024-10-01,CUST0099,Priya,customer274@gmail.com,Keyboard,Electronics,9.0,2000.0,0.15,West,UPI,Returned,Ravi,263,Internal note 274,Remove this
+ORD0276,2024-10-02,CUST0007,John,customer275@gmail.com,Mobile,Accessories,8.0,1000.0,0.1,South,Credit Card,Pending,Ravi,264,Internal note 275,Remove this
+ORD0277,2024-10-03,CUST0144,Kiran,customer276@gmail.com,Headphones,Accessories,1.0,1500.0,,West,UPI,Returned,Ravi,294,Internal note 276,Remove this
+ORD0278,2024-10-04,CUST0090,David,customer277@gmail.com,Headphones,Accessories,7.0,2500.0,0.1,East,Debit Card,Returned,Ravi,298,Internal note 277,Remove this
+ORD0279,2024-10-05,CUST0112,Priya,customer278@gmail.com,Mouse,Accessories,9.0,1000.0,0.0,South,Debit Card,Cancelled,Meena,215,Internal note 278,Remove this
+ORD0280,2024-10-06,CUST0060,Rahul,customer279@gmail.com,Mouse,Electronics,8.0,2500.0,0.05,South,Debit Card,Returned,Meena,160,Internal note 279,Remove this
+ORD0281,2024-10-07,CUST0113,Rahul,customer280@gmail.com,Monitor,Electronics,8.0,500.0,0.15,North,Credit Card,Completed,Arjun,209,Internal note 280,Remove this
+ORD0282,2024-10-08,CUST0002,Anita,customer281@gmail.com,Laptop,Electronics,6.0,2000.0,0.15,South,Credit Card,Returned,Arjun,192,Internal note 281,Remove this
+ORD0283,2024-10-09,CUST0129,Kiran,customer282@gmail.com,Keyboard,Accessories,4.0,2000.0,0.2,South,Debit Card,Pending,Neha,125,Internal note 282,Remove this
+ORD0284,2024-10-10,CUST0048,Sneha,customer283@gmail.com,Laptop,Accessories,8.0,5000.0,0.1,North,UPI,Cancelled,Meena,291,Internal note 283,Remove this
+ORD0285,2024-10-11,CUST0140,Amit,customer284@gmail.com,Monitor,Accessories,3.0,1500.0,0.1,North,UPI,Returned,Ravi,112,Internal note 284,Remove this
+ORD0286,2024-10-12,CUST0197,Sneha,customer285@gmail.com,Mouse,Electronics,9.0,2000.0,0.1,East,Cash,Pending,Ravi,254,Internal note 285,Remove this
+ORD0287,2024-10-13,CUST0037,Sneha,customer286@gmail.com,Mobile,Accessories,2.0,500.0,0.15,South,Debit Card,Completed,Neha,252,Internal note 286,Remove this
+ORD0288,2024-10-14,CUST0160,Sneha,customer287@gmail.com,Mouse,Electronics,2.0,1500.0,0.2,East,UPI,Returned,Ravi,147,Internal note 287,Remove this
+ORD0289,2024-10-15,CUST0009,Kiran,customer288@gmail.com,Keyboard,Electronics,7.0,1000.0,0.0,East,Debit Card,Cancelled,Neha,221,Internal note 288,Remove this
+ORD0290,2024-10-16,CUST0099,,customer289@gmail.com,Mouse,Accessories,4.0,2000.0,0.05,North,UPI,Returned,Arjun,108,Internal note 289,Remove this
+ORD0291,2024-10-17,CUST0147,John,,Keyboard,Electronics,8.0,1500.0,0.0,West,Cash,Pending,Meena,107,Internal note 290,Remove this
+ORD0292,2024-10-18,CUST0048,Kiran,customer291@gmail.com,Keyboard,Electronics,9.0,,0.15,East,Cash,Cancelled,Neha,176,Internal note 291,Remove this
+ORD0293,2024-10-19,CUST0131,John,customer292@gmail.com,Keyboard,Electronics,7.0,5000.0,0.1,West,Debit Card,Returned,Ravi,136,Internal note 292,Remove this
+ORD0294,2024-10-20,CUST0148,Kiran,customer293@gmail.com,Monitor,Accessories,5.0,2500.0,0.05,South,UPI,Completed,Neha,273,Internal note 293,Remove this
+ORD0295,2024-10-21,CUST0152,Anita,customer294@gmail.com,Keyboard,Accessories,8.0,2500.0,0.15,North,Credit Card,Cancelled,Arjun,102,Internal note 294,Remove this
+ORD0296,2024-10-22,CUST0054,Priya,customer295@gmail.com,Keyboard,Electronics,4.0,500.0,0.15,South,Cash,Completed,Ravi,55,Internal note 295,Remove this
+ORD0297,2024-10-23,CUST0120,Rahul,customer296@gmail.com,Mobile,Electronics,2.0,500.0,0.15,South,Debit Card,Pending,Arjun,239,Internal note 296,Remove this
+ORD0298,2024-10-24,CUST0161,Sneha,customer297@gmail.com,Laptop,Electronics,6.0,2500.0,0.05,North,Debit Card,Returned,Arjun,121,Internal note 297,Remove this
+ORD0299,2024-10-25,CUST0152,Anita,customer298@gmail.com,Headphones,Accessories,9.0,,0.05,,UPI,Completed,Neha,154,Internal note 298,Remove this
+ORD0300,2024-10-26,CUST0116,Priya,customer299@gmail.com,Laptop,Electronics,1.0,1500.0,0.2,North,Debit Card,Pending,Arjun,102,Internal note 299,Remove this
+ORD0301,2024-10-27,CUST0075,Rahul,customer300@gmail.com,Keyboard,Electronics,7.0,2500.0,0.2,West,Cash,Returned,Ravi,152,Internal note 300,Remove this
+ORD0302,2024-10-28,CUST0113,David,customer301@gmail.com,Mobile,Electronics,9.0,500.0,0.0,South,Debit Card,Pending,Arjun,213,Internal note 301,Remove this
+ORD0303,2024-10-29,CUST0200,Amit,customer302@gmail.com,Mouse,Accessories,9.0,2000.0,0.05,North,Debit Card,Completed,Arjun,216,Internal note 302,Remove this
+ORD0304,2024-10-30,CUST0164,John,customer303@gmail.com,Mobile,Electronics,3.0,1000.0,0.05,East,Credit Card,Pending,Neha,227,Internal note 303,Remove this
+ORD0305,2024-10-31,CUST0166,David,customer304@gmail.com,Keyboard,Electronics,5.0,5000.0,0.05,South,Credit Card,Cancelled,Arjun,107,Internal note 304,Remove this
+ORD0306,2024-11-01,CUST0104,Kiran,customer305@gmail.com,Mobile,Accessories,8.0,5000.0,0.2,West,Cash,Returned,Meena,215,Internal note 305,Remove this
+ORD0307,2024-11-02,CUST0084,Rahul,,Mobile,Electronics,8.0,2000.0,0.15,North,UPI,Pending,Neha,282,Internal note 306,Remove this
+ORD0308,2024-11-03,CUST0112,David,customer307@gmail.com,Keyboard,Electronics,4.0,2000.0,0.1,South,Credit Card,Completed,Neha,42,Internal note 307,Remove this
+ORD0309,2024-11-04,CUST0099,Amit,customer308@gmail.com,Monitor,Electronics,1.0,500.0,0.2,South,UPI,Returned,Ravi,105,Internal note 308,Remove this
+ORD0310,2024-11-05,CUST0153,Anita,customer309@gmail.com,Mobile,Electronics,1.0,2500.0,0.05,South,Cash,Cancelled,Ravi,80,Internal note 309,Remove this
+ORD0311,2024-11-06,CUST0093,Rahul,customer310@gmail.com,Headphones,Accessories,4.0,1500.0,0.2,West,Credit Card,Returned,Ravi,178,Internal note 310,Remove this
+ORD0312,2024-11-07,CUST0146,David,customer311@gmail.com,Headphones,Accessories,6.0,5000.0,0.0,North,UPI,Cancelled,Ravi,248,Internal note 311,Remove this
+ORD0313,2024-11-08,CUST0128,John,customer312@gmail.com,Mobile,Accessories,8.0,5000.0,0.05,East,Credit Card,Returned,Meena,151,Internal note 312,Remove this
+ORD0314,2024-11-09,CUST0110,John,customer313@gmail.com,Monitor,Electronics,6.0,2000.0,0.0,East,Cash,Pending,Neha,240,Internal note 313,Remove this
+ORD0315,2024-11-10,CUST0082,Priya,customer314@gmail.com,Mouse,Electronics,9.0,2500.0,0.05,East,Cash,Pending,Arjun,55,Internal note 314,Remove this
+ORD0316,2024-11-11,CUST0194,David,customer315@gmail.com,Keyboard,Accessories,9.0,5000.0,0.2,North,Credit Card,Completed,Ravi,202,Internal note 315,Remove this
+ORD0317,2024-11-12,CUST0054,Sneha,customer316@gmail.com,Headphones,Electronics,2.0,1500.0,0.15,East,UPI,Cancelled,Ravi,185,Internal note 316,Remove this
+ORD0318,2024-11-13,CUST0163,David,customer317@gmail.com,Mouse,Accessories,,2000.0,0.1,West,Debit Card,Completed,Ravi,267,Internal note 317,Remove this
+ORD0319,2024-11-14,CUST0189,Anita,customer318@gmail.com,Mobile,Electronics,2.0,1500.0,0.0,North,Debit Card,Pending,Arjun,111,Internal note 318,Remove this
+ORD0320,2024-11-15,CUST0169,Rahul,customer319@gmail.com,Mouse,Electronics,5.0,2500.0,0.2,South,Credit Card,Cancelled,Ravi,97,Internal note 319,Remove this
+ORD0321,2024-11-16,CUST0161,Rahul,customer320@gmail.com,Laptop,Electronics,4.0,5000.0,0.15,West,UPI,Completed,Arjun,73,Internal note 320,Remove this
+ORD0322,2024-11-17,CUST0068,Anita,customer321@gmail.com,Headphones,Accessories,4.0,1000.0,0.2,South,Debit Card,Completed,Neha,90,Internal note 321,Remove this
+ORD0323,2024-11-18,CUST0033,David,customer322@gmail.com,Mobile,Electronics,9.0,5000.0,0.0,East,Cash,Completed,Neha,152,Internal note 322,Remove this
+ORD0324,2024-11-19,CUST0142,Anita,customer323@gmail.com,Keyboard,Electronics,8.0,2500.0,0.1,West,UPI,Completed,Neha,225,Internal note 323,Remove this
+ORD0325,2024-11-20,CUST0021,Amit,customer324@gmail.com,Monitor,Electronics,6.0,5000.0,0.2,North,Debit Card,Completed,Meena,140,Internal note 324,Remove this
+ORD0326,2024-11-21,CUST0048,Kiran,customer325@gmail.com,Mobile,Electronics,1.0,5000.0,0.05,West,UPI,Cancelled,Arjun,287,Internal note 325,Remove this
+ORD0327,2024-11-22,CUST0148,Anita,,Keyboard,Electronics,2.0,500.0,0.15,South,Credit Card,Completed,Ravi,118,Internal note 326,Remove this
+ORD0328,2024-11-23,CUST0128,John,customer327@gmail.com,Monitor,Electronics,6.0,5000.0,0.2,North,UPI,Cancelled,Ravi,227,Internal note 327,Remove this
+ORD0329,2024-11-24,CUST0136,Anita,customer328@gmail.com,Monitor,Electronics,2.0,5000.0,0.15,West,Debit Card,Completed,Ravi,229,Internal note 328,Remove this
+ORD0330,2024-11-25,CUST0135,Rahul,customer329@gmail.com,Mobile,Electronics,5.0,1500.0,0.05,West,Credit Card,Pending,Ravi,128,Internal note 329,Remove this
+ORD0331,2024-11-26,CUST0195,John,customer330@gmail.com,Mouse,Electronics,5.0,1000.0,0.1,West,UPI,Pending,Meena,56,Internal note 330,Remove this
+ORD0332,2024-11-27,CUST0145,Rahul,customer331@gmail.com,Mouse,Electronics,6.0,1500.0,0.1,West,Cash,Completed,Ravi,118,Internal note 331,Remove this
+ORD0333,2024-11-28,CUST0128,Priya,customer332@gmail.com,Monitor,Accessories,6.0,1500.0,0.05,North,Debit Card,Returned,Meena,175,Internal note 332,Remove this
+ORD0334,2024-11-29,CUST0033,Sneha,customer333@gmail.com,Mouse,Electronics,6.0,2000.0,0.15,South,Credit Card,Pending,Arjun,211,Internal note 333,Remove this
+ORD0335,2024-11-30,CUST0176,Rahul,customer334@gmail.com,Laptop,Electronics,2.0,500.0,0.2,West,UPI,Cancelled,Neha,286,Internal note 334,Remove this
+ORD0336,2024-12-01,CUST0187,John,customer335@gmail.com,Monitor,Accessories,3.0,1500.0,0.05,North,Cash,Completed,Ravi,218,Internal note 335,Remove this
+ORD0337,2024-12-02,CUST0115,Priya,customer336@gmail.com,Monitor,Electronics,6.0,2500.0,0.0,South,Debit Card,Cancelled,Neha,269,Internal note 336,Remove this
+ORD0338,2024-12-03,CUST0119,Rahul,customer337@gmail.com,Keyboard,Electronics,8.0,2500.0,0.15,West,Cash,Returned,Arjun,225,Internal note 337,Remove this
+ORD0339,2024-12-04,CUST0022,Amit,customer338@gmail.com,Mouse,Accessories,1.0,5000.0,0.1,South,UPI,Completed,Arjun,194,Internal note 338,Remove this
+ORD0340,2024-12-05,CUST0158,Anita,customer339@gmail.com,Monitor,Electronics,1.0,2000.0,0.05,South,UPI,Pending,Ravi,37,Internal note 339,Remove this
+ORD0341,2024-12-06,CUST0038,Sneha,,Laptop,Electronics,2.0,500.0,0.1,North,Credit Card,Cancelled,Arjun,67,Internal note 340,Remove this
+ORD0342,2024-12-07,CUST0109,Rahul,customer341@gmail.com,Keyboard,Electronics,6.0,500.0,0.15,South,Cash,Pending,Neha,143,Internal note 341,Remove this
+ORD0343,2024-12-08,CUST0051,Priya,customer342@gmail.com,Mobile,Electronics,9.0,5000.0,,North,Credit Card,Pending,Ravi,85,Internal note 342,Remove this
+ORD0344,2024-12-09,CUST0182,Amit,customer343@gmail.com,Monitor,Electronics,4.0,2500.0,0.05,West,Debit Card,Completed,Meena,167,Internal note 343,Remove this
+ORD0345,2024-12-10,CUST0008,David,customer344@gmail.com,Laptop,Accessories,3.0,1000.0,0.15,South,Credit Card,Cancelled,Ravi,131,Internal note 344,Remove this
+ORD0346,2024-12-11,CUST0027,Priya,customer345@gmail.com,Headphones,Accessories,8.0,2000.0,0.0,South,Debit Card,Returned,Neha,206,Internal note 345,Remove this
+ORD0347,2024-12-12,CUST0027,Anita,customer346@gmail.com,Laptop,Electronics,9.0,5000.0,0.05,East,UPI,Pending,Ravi,198,Internal note 346,Remove this
+ORD0348,2024-12-13,CUST0021,Priya,customer347@gmail.com,Laptop,Electronics,5.0,2000.0,0.2,West,UPI,Completed,Ravi,290,Internal note 347,Remove this
+ORD0349,2024-12-14,CUST0030,Amit,customer348@gmail.com,Keyboard,Electronics,9.0,2500.0,0.05,West,Cash,Completed,Neha,252,Internal note 348,Remove this
+ORD0350,2024-12-15,CUST0097,Priya,customer349@gmail.com,Mobile,Accessories,2.0,2500.0,0.15,East,Debit Card,Returned,Ravi,228,Internal note 349,Remove this
+ORD0351,2024-12-16,CUST0028,Amit,customer350@gmail.com,Headphones,Electronics,3.0,1000.0,0.05,East,UPI,Completed,Ravi,240,Internal note 350,Remove this
+ORD0352,2024-12-17,CUST0111,Rahul,customer351@gmail.com,Mouse,Electronics,7.0,1000.0,0.0,North,Cash,Pending,Neha,209,Internal note 351,Remove this
+ORD0353,2024-12-18,CUST0192,Kiran,customer352@gmail.com,Mouse,Accessories,,500.0,0.0,North,Cash,Completed,Arjun,279,Internal note 352,Remove this
+ORD0354,2024-12-19,CUST0197,Amit,customer353@gmail.com,Laptop,Accessories,6.0,2000.0,0.2,South,Credit Card,Cancelled,Neha,260,Internal note 353,Remove this
+ORD0355,2024-12-20,CUST0061,Amit,customer354@gmail.com,Keyboard,Accessories,6.0,2000.0,0.1,South,Cash,Cancelled,Ravi,52,Internal note 354,Remove this
+ORD0356,2024-12-21,CUST0048,Sneha,customer355@gmail.com,Keyboard,Accessories,2.0,2500.0,0.15,South,UPI,Pending,Meena,77,Internal note 355,Remove this
+ORD0357,2024-12-22,CUST0147,Amit,customer356@gmail.com,Mouse,Accessories,6.0,500.0,0.15,South,Credit Card,Cancelled,Meena,138,Internal note 356,Remove this
+ORD0358,2024-12-23,CUST0004,Amit,,Headphones,Electronics,4.0,5000.0,0.1,North,Debit Card,Returned,Neha,35,Internal note 357,Remove this
+ORD0359,2024-12-24,CUST0035,David,customer358@gmail.com,Mobile,Accessories,3.0,2000.0,0.0,West,Debit Card,Completed,Meena,67,Internal note 358,Remove this
+ORD0360,2024-12-25,CUST0192,Kiran,customer359@gmail.com,Headphones,Electronics,2.0,500.0,0.0,South,UPI,Pending,Ravi,198,Internal note 359,Remove this
+ORD0361,2024-12-26,CUST0049,Rahul,customer360@gmail.com,Monitor,Electronics,1.0,500.0,0.05,West,UPI,Returned,Ravi,232,Internal note 360,Remove this
+ORD0362,2024-12-27,CUST0017,Anita,customer361@gmail.com,Monitor,Accessories,5.0,2500.0,0.2,South,Credit Card,Completed,Neha,273,Internal note 361,Remove this
+ORD0363,2024-12-28,CUST0172,Sneha,customer362@gmail.com,Mobile,Accessories,2.0,500.0,0.2,East,Credit Card,Returned,Ravi,76,Internal note 362,Remove this
+ORD0364,2024-12-29,CUST0158,David,customer363@gmail.com,Mouse,Electronics,2.0,1000.0,0.2,South,UPI,Pending,Arjun,278,Internal note 363,Remove this
+ORD0365,2024-12-30,CUST0046,John,customer364@gmail.com,Mobile,Accessories,7.0,1000.0,0.05,South,UPI,Pending,Ravi,108,Internal note 364,Remove this
+ORD0366,2024-12-31,CUST0117,Kiran,customer365@gmail.com,Keyboard,Accessories,8.0,1500.0,0.2,South,Debit Card,Returned,Neha,139,Internal note 365,Remove this
+ORD0367,2025-01-01,CUST0006,Rahul,customer366@gmail.com,Monitor,Accessories,8.0,2500.0,0.1,North,Debit Card,Completed,Arjun,42,Internal note 366,Remove this
+ORD0368,2025-01-02,CUST0099,Rahul,customer367@gmail.com,Laptop,Electronics,4.0,5000.0,0.05,East,Debit Card,Cancelled,Arjun,119,Internal note 367,Remove this
+ORD0369,2025-01-03,CUST0124,John,customer368@gmail.com,Laptop,Electronics,1.0,1500.0,0.1,South,UPI,Cancelled,Meena,250,Internal note 368,Remove this
+ORD0370,2025-01-04,CUST0037,Anita,customer369@gmail.com,Mouse,Electronics,7.0,1000.0,0.05,South,Cash,Returned,Ravi,102,Internal note 369,Remove this
+ORD0371,2025-01-05,CUST0024,Amit,customer370@gmail.com,Keyboard,Accessories,1.0,1500.0,,West,UPI,Pending,Neha,263,Internal note 370,Remove this
+ORD0372,2025-01-06,CUST0093,,customer371@gmail.com,Headphones,Electronics,4.0,2500.0,0.1,East,UPI,Completed,Meena,289,Internal note 371,Remove this
+ORD0373,2025-01-07,CUST0046,Priya,customer372@gmail.com,Keyboard,Accessories,8.0,2500.0,0.1,South,Debit Card,Completed,Meena,142,Internal note 372,Remove this
+ORD0374,2025-01-08,CUST0181,Sneha,customer373@gmail.com,Laptop,Electronics,2.0,500.0,0.1,West,UPI,Pending,Ravi,75,Internal note 373,Remove this
+ORD0375,2025-01-09,CUST0095,Priya,customer374@gmail.com,Laptop,Accessories,6.0,2000.0,0.05,West,Credit Card,Cancelled,Ravi,72,Internal note 374,Remove this
+ORD0376,2025-01-10,CUST0099,John,customer375@gmail.com,Monitor,Electronics,6.0,500.0,0.15,North,UPI,Completed,Neha,237,Internal note 375,Remove this
+ORD0377,2025-01-11,CUST0188,Rahul,customer376@gmail.com,Keyboard,Electronics,9.0,2500.0,0.2,West,UPI,Returned,Meena,132,Internal note 376,Remove this
+ORD0378,2025-01-12,CUST0116,Anita,customer377@gmail.com,Keyboard,Electronics,5.0,1000.0,0.1,South,UPI,Cancelled,Neha,153,Internal note 377,Remove this
+ORD0379,2025-01-13,CUST0191,Rahul,customer378@gmail.com,Laptop,Electronics,4.0,5000.0,0.15,North,UPI,Returned,Meena,39,Internal note 378,Remove this
+ORD0380,2025-01-14,CUST0160,Sneha,customer379@gmail.com,Headphones,Electronics,5.0,1000.0,0.2,North,Cash,Cancelled,Meena,216,Internal note 379,Remove this
+ORD0381,2025-01-15,CUST0161,Rahul,customer380@gmail.com,Mouse,Electronics,5.0,500.0,0.2,South,UPI,Pending,Meena,60,Internal note 380,Remove this
+ORD0382,2025-01-16,CUST0067,Rahul,customer381@gmail.com,Mouse,Accessories,8.0,5000.0,0.1,East,Credit Card,Returned,Ravi,185,Internal note 381,Remove this
+ORD0383,2025-01-17,CUST0128,Sneha,customer382@gmail.com,Keyboard,Electronics,8.0,2500.0,0.1,West,Credit Card,Returned,Meena,89,Internal note 382,Remove this
+ORD0384,2025-01-18,CUST0018,David,customer383@gmail.com,Mouse,Accessories,2.0,1000.0,0.05,North,UPI,Pending,Meena,278,Internal note 383,Remove this
+ORD0385,2025-01-19,CUST0025,David,customer384@gmail.com,Laptop,Accessories,7.0,2500.0,0.15,East,Debit Card,Returned,Meena,299,Internal note 384,Remove this
+ORD0386,2025-01-20,CUST0054,Sneha,customer385@gmail.com,Laptop,Electronics,8.0,5000.0,0.15,South,Cash,Cancelled,Arjun,246,Internal note 385,Remove this
+ORD0387,2025-01-21,CUST0058,Anita,customer386@gmail.com,Keyboard,Electronics,6.0,5000.0,0.1,West,UPI,Completed,Ravi,31,Internal note 386,Remove this
+ORD0388,2025-01-22,CUST0067,,customer387@gmail.com,Keyboard,Electronics,5.0,1000.0,0.2,West,UPI,Completed,Arjun,53,Internal note 387,Remove this
+ORD0389,2025-01-23,CUST0104,Kiran,customer388@gmail.com,Monitor,Accessories,9.0,2500.0,0.1,North,UPI,Pending,Ravi,235,Internal note 388,Remove this
+ORD0390,2025-01-24,CUST0174,Rahul,customer389@gmail.com,Keyboard,Accessories,3.0,1500.0,0.2,West,Debit Card,Cancelled,Neha,228,Internal note 389,Remove this
+ORD0391,2025-01-25,CUST0024,Anita,customer390@gmail.com,Headphones,Electronics,4.0,,0.2,West,Debit Card,Returned,Arjun,143,Internal note 390,Remove this
+ORD0392,2025-01-26,CUST0114,Rahul,customer391@gmail.com,Mouse,Electronics,9.0,5000.0,0.1,West,Debit Card,Returned,Neha,184,Internal note 391,Remove this
+ORD0393,2025-01-27,CUST0032,Kiran,customer392@gmail.com,Keyboard,Electronics,6.0,2500.0,0.0,West,Cash,Completed,Meena,194,Internal note 392,Remove this
+ORD0394,2025-01-28,CUST0175,John,customer393@gmail.com,Mobile,Accessories,8.0,500.0,0.15,South,Credit Card,Returned,Neha,251,Internal note 393,Remove this
+ORD0395,2025-01-29,CUST0086,David,customer394@gmail.com,Monitor,Accessories,7.0,1500.0,0.2,East,Cash,Completed,Neha,120,Internal note 394,Remove this
+ORD0396,2025-01-30,CUST0151,Anita,customer395@gmail.com,Mobile,Electronics,2.0,2000.0,0.2,South,Debit Card,Pending,Neha,196,Internal note 395,Remove this
+ORD0397,2025-01-31,CUST0194,Amit,customer396@gmail.com,Laptop,Electronics,3.0,500.0,0.0,South,Credit Card,Returned,Neha,236,Internal note 396,Remove this
+ORD0398,2025-02-01,CUST0127,Amit,customer397@gmail.com,Mouse,Accessories,1.0,2000.0,0.05,North,Credit Card,Cancelled,Ravi,94,Internal note 397,Remove this
+ORD0399,2025-02-02,CUST0155,Kiran,customer398@gmail.com,Keyboard,Electronics,9.0,1000.0,0.0,West,Debit Card,Returned,Arjun,33,Internal note 398,Remove this
+ORD0400,2025-02-03,CUST0130,Amit,customer399@gmail.com,Mobile,Accessories,7.0,2000.0,0.0,South,Debit Card,Completed,Ravi,186,Internal note 399,Remove this
+ORD0401,2025-02-04,CUST0017,David,customer400@gmail.com,Mouse,Electronics,1.0,2500.0,0.2,West,Cash,Pending,Ravi,278,Internal note 400,Remove this
+ORD0402,2025-02-05,CUST0104,Kiran,customer401@gmail.com,Laptop,Electronics,3.0,2000.0,0.15,South,Debit Card,Completed,Ravi,286,Internal note 401,Remove this
+ORD0403,2025-02-06,CUST0161,David,customer402@gmail.com,Headphones,Accessories,4.0,5000.0,0.0,South,Credit Card,Returned,Neha,264,Internal note 402,Remove this
+ORD0404,2025-02-07,CUST0137,John,customer403@gmail.com,Monitor,Electronics,4.0,500.0,0.05,North,UPI,Completed,Ravi,103,Internal note 403,Remove this
+ORD0405,2025-02-08,CUST0043,Rahul,customer404@gmail.com,Mouse,Accessories,5.0,500.0,0.1,East,Debit Card,Completed,Arjun,216,Internal note 404,Remove this
+ORD0406,2025-02-09,CUST0176,John,customer405@gmail.com,Mouse,Electronics,3.0,2000.0,0.0,East,Debit Card,Pending,Ravi,91,Internal note 405,Remove this
+ORD0407,2025-02-10,CUST0039,John,customer406@gmail.com,Headphones,Electronics,3.0,500.0,0.0,South,Cash,Cancelled,Meena,193,Internal note 406,Remove this
+ORD0408,2025-02-11,CUST0170,David,customer407@gmail.com,Mouse,Electronics,1.0,5000.0,0.05,North,Cash,Returned,Neha,85,Internal note 407,Remove this
+ORD0409,2025-02-12,CUST0026,Kiran,customer408@gmail.com,Laptop,Electronics,7.0,500.0,0.15,West,Debit Card,Pending,Meena,140,Internal note 408,Remove this
+ORD0410,2025-02-13,CUST0099,Kiran,customer409@gmail.com,Laptop,Accessories,1.0,2000.0,0.0,West,Credit Card,Cancelled,Arjun,247,Internal note 409,Remove this
+ORD0411,2025-02-14,CUST0050,Amit,customer410@gmail.com,Headphones,Electronics,2.0,1500.0,0.0,South,Credit Card,Completed,Arjun,269,Internal note 410,Remove this
+ORD0412,2025-02-15,CUST0153,Priya,customer411@gmail.com,Monitor,Electronics,4.0,1500.0,0.15,East,UPI,Cancelled,Arjun,50,Internal note 411,Remove this
+ORD0413,2025-02-16,CUST0152,Rahul,customer412@gmail.com,Keyboard,Electronics,4.0,1000.0,0.05,North,Debit Card,Completed,Arjun,170,Internal note 412,Remove this
+ORD0414,2025-02-17,CUST0013,David,customer413@gmail.com,Mobile,Electronics,5.0,500.0,0.0,East,Cash,Completed,Ravi,294,Internal note 413,Remove this
+ORD0415,2025-02-18,CUST0060,Amit,customer414@gmail.com,Keyboard,Electronics,2.0,2000.0,0.15,West,Credit Card,Pending,Neha,168,Internal note 414,Remove this
+ORD0416,2025-02-19,CUST0135,Anita,customer415@gmail.com,Mouse,Accessories,4.0,500.0,0.0,East,UPI,Completed,Arjun,99,Internal note 415,Remove this
+ORD0417,2025-02-20,CUST0057,Priya,customer416@gmail.com,Mobile,Electronics,1.0,2500.0,0.1,West,Debit Card,Pending,Meena,147,Internal note 416,Remove this
+ORD0418,2025-02-21,CUST0036,Priya,customer417@gmail.com,Headphones,Electronics,2.0,5000.0,0.2,North,Credit Card,Cancelled,Arjun,227,Internal note 417,Remove this
+ORD0419,2025-02-22,CUST0173,David,customer418@gmail.com,Headphones,Electronics,1.0,500.0,,North,Debit Card,Cancelled,Neha,234,Internal note 418,Remove this
+ORD0420,2025-02-23,CUST0020,Sneha,customer419@gmail.com,Monitor,Electronics,4.0,500.0,0.0,South,Debit Card,Completed,Meena,243,Internal note 419,Remove this
+ORD0421,2025-02-24,CUST0065,Rahul,customer420@gmail.com,Mobile,Electronics,4.0,1500.0,0.05,South,Credit Card,Pending,Meena,85,Internal note 420,Remove this
+ORD0422,2025-02-25,CUST0008,Priya,customer421@gmail.com,Laptop,Electronics,7.0,5000.0,0.2,East,Credit Card,Completed,Meena,204,Internal note 421,Remove this
+ORD0423,2025-02-26,CUST0144,David,customer422@gmail.com,Mobile,Electronics,9.0,2000.0,0.1,North,Credit Card,Pending,Ravi,157,Internal note 422,Remove this
+ORD0424,2025-02-27,CUST0142,David,customer423@gmail.com,Mouse,Accessories,9.0,500.0,0.15,North,Debit Card,Pending,Arjun,255,Internal note 423,Remove this
+ORD0425,2025-02-28,CUST0115,Amit,customer424@gmail.com,Laptop,Accessories,5.0,1500.0,0.05,South,Debit Card,Pending,Ravi,93,Internal note 424,Remove this
+ORD0426,2025-03-01,CUST0143,Anita,customer425@gmail.com,Headphones,Accessories,1.0,1000.0,0.1,West,UPI,Cancelled,Meena,77,Internal note 425,Remove this
+ORD0427,2025-03-02,CUST0092,Sneha,customer426@gmail.com,Mobile,Accessories,1.0,5000.0,0.15,East,Cash,Pending,Ravi,231,Internal note 426,Remove this
+ORD0428,2025-03-03,CUST0098,Rahul,customer427@gmail.com,Keyboard,Accessories,6.0,1500.0,0.0,East,Debit Card,Cancelled,Ravi,89,Internal note 427,Remove this
+ORD0429,2025-03-04,CUST0066,Kiran,customer428@gmail.com,Monitor,Electronics,2.0,1500.0,0.15,,Cash,Pending,Ravi,286,Internal note 428,Remove this
+ORD0430,2025-03-05,CUST0032,John,customer429@gmail.com,Keyboard,Electronics,8.0,1500.0,0.1,North,Credit Card,Cancelled,Arjun,94,Internal note 429,Remove this
+ORD0431,2025-03-06,CUST0191,Anita,customer430@gmail.com,Monitor,Electronics,9.0,500.0,0.1,South,Debit Card,Returned,Meena,268,Internal note 430,Remove this
+ORD0432,2025-03-07,CUST0086,Anita,customer431@gmail.com,Mouse,Electronics,4.0,500.0,0.0,South,UPI,Cancelled,Meena,67,Internal note 431,Remove this
+ORD0433,2025-03-08,CUST0051,Amit,customer432@gmail.com,Keyboard,Electronics,5.0,1000.0,0.15,South,UPI,Cancelled,Arjun,54,Internal note 432,Remove this
+ORD0434,2025-03-09,CUST0153,Kiran,customer433@gmail.com,Mobile,Accessories,8.0,2500.0,0.15,South,Cash,Completed,Ravi,88,Internal note 433,Remove this
+ORD0435,2025-03-10,CUST0186,Priya,customer434@gmail.com,Mobile,Electronics,3.0,2500.0,0.0,West,Credit Card,Pending,Ravi,187,Internal note 434,Remove this
+ORD0436,2025-03-11,CUST0063,Priya,customer435@gmail.com,Keyboard,Accessories,5.0,2500.0,0.15,West,Cash,Returned,Neha,86,Internal note 435,Remove this
+ORD0437,2025-03-12,CUST0190,Amit,customer436@gmail.com,Mobile,Electronics,3.0,5000.0,0.0,North,Credit Card,Completed,Neha,77,Internal note 436,Remove this
+ORD0438,2025-03-13,CUST0125,David,customer437@gmail.com,Mouse,Electronics,3.0,5000.0,0.05,South,UPI,Pending,Neha,85,Internal note 437,Remove this
+ORD0439,2025-03-14,CUST0150,Priya,customer438@gmail.com,Laptop,Electronics,3.0,1000.0,0.1,West,Cash,Returned,Arjun,94,Internal note 438,Remove this
+ORD0440,2025-03-15,CUST0058,Sneha,customer439@gmail.com,Mouse,Electronics,7.0,5000.0,0.05,North,UPI,Returned,Meena,297,Internal note 439,Remove this
+ORD0441,2025-03-16,CUST0058,Rahul,customer440@gmail.com,Monitor,Electronics,7.0,2500.0,0.2,South,UPI,Returned,Neha,98,Internal note 440,Remove this
+ORD0442,2025-03-17,CUST0086,Anita,customer441@gmail.com,Mouse,Electronics,7.0,2500.0,0.2,East,Credit Card,Pending,Meena,245,Internal note 441,Remove this
+ORD0443,2025-03-18,CUST0049,Anita,customer442@gmail.com,Monitor,Accessories,8.0,1500.0,0.2,West,Cash,Returned,Meena,118,Internal note 442,Remove this
+ORD0444,2025-03-19,CUST0180,Sneha,customer443@gmail.com,Mobile,Accessories,5.0,5000.0,0.0,North,Cash,Returned,Meena,286,Internal note 443,Remove this
+ORD0445,2025-03-20,CUST0170,Kiran,,Laptop,Accessories,5.0,500.0,0.15,East,UPI,Completed,Arjun,189,Internal note 444,Remove this
+ORD0446,2025-03-21,CUST0070,Priya,customer445@gmail.com,Mobile,Accessories,4.0,500.0,0.05,South,UPI,Cancelled,Arjun,263,Internal note 445,Remove this
+ORD0447,2025-03-22,CUST0015,Anita,customer446@gmail.com,Headphones,Electronics,7.0,1500.0,0.05,South,Credit Card,Pending,Arjun,160,Internal note 446,Remove this
+ORD0448,2025-03-23,CUST0054,John,customer447@gmail.com,Mobile,Electronics,4.0,1500.0,0.05,South,Debit Card,Cancelled,Arjun,78,Internal note 447,Remove this
+ORD0449,2025-03-24,CUST0188,Kiran,customer448@gmail.com,Monitor,Electronics,2.0,1500.0,0.05,West,Debit Card,Completed,Neha,176,Internal note 448,Remove this
+ORD0450,2025-03-25,CUST0101,Rahul,customer449@gmail.com,Mobile,Accessories,4.0,500.0,0.2,North,UPI,Cancelled,Ravi,31,Internal note 449,Remove this
+ORD0451,2025-03-26,CUST0008,Rahul,customer450@gmail.com,Mobile,Electronics,8.0,2500.0,0.05,East,Debit Card,Returned,Ravi,174,Internal note 450,Remove this
+ORD0452,2025-03-27,CUST0053,Anita,customer451@gmail.com,Laptop,Electronics,9.0,1500.0,0.15,North,Debit Card,Returned,Ravi,90,Internal note 451,Remove this
+ORD0453,2025-03-28,CUST0060,Amit,customer452@gmail.com,Mobile,Electronics,3.0,1000.0,0.2,West,Debit Card,Pending,Neha,78,Internal note 452,Remove this
+ORD0454,2025-03-29,CUST0108,Kiran,customer453@gmail.com,Laptop,Electronics,7.0,1500.0,0.05,North,Debit Card,Pending,Ravi,160,Internal note 453,Remove this
+ORD0455,2025-03-30,CUST0005,Anita,customer454@gmail.com,Keyboard,Electronics,9.0,2000.0,0.0,West,UPI,Pending,Neha,72,Internal note 454,Remove this
+ORD0456,2025-03-31,CUST0103,Amit,customer455@gmail.com,Headphones,Electronics,4.0,1500.0,0.1,South,Debit Card,Completed,Neha,86,Internal note 455,Remove this
+ORD0457,2025-04-01,CUST0196,Anita,customer456@gmail.com,Laptop,Electronics,3.0,500.0,0.1,East,Debit Card,Pending,Neha,79,Internal note 456,Remove this
+ORD0458,2025-04-02,CUST0006,John,customer457@gmail.com,Monitor,Accessories,5.0,5000.0,0.1,South,Credit Card,Completed,Ravi,207,Internal note 457,Remove this
+ORD0459,2025-04-03,CUST0109,Kiran,customer458@gmail.com,Keyboard,Electronics,1.0,1500.0,0.2,North,UPI,Returned,Meena,75,Internal note 458,Remove this
+ORD0460,2025-04-04,CUST0116,David,customer459@gmail.com,Laptop,Accessories,3.0,5000.0,0.05,South,Cash,Cancelled,Ravi,199,Internal note 459,Remove this
+ORD0461,2025-04-05,CUST0094,Rahul,customer460@gmail.com,Laptop,Accessories,8.0,2000.0,0.2,East,Cash,Returned,Ravi,168,Internal note 460,Remove this
+ORD0462,2025-04-06,CUST0047,,customer461@gmail.com,Headphones,Accessories,8.0,1000.0,0.15,South,Credit Card,Returned,Arjun,276,Internal note 461,Remove this
+ORD0463,2025-04-07,CUST0099,John,customer462@gmail.com,Monitor,Electronics,4.0,5000.0,0.0,East,Credit Card,Returned,Neha,177,Internal note 462,Remove this
+ORD0464,2025-04-08,CUST0055,Amit,customer463@gmail.com,Mouse,Electronics,2.0,2500.0,0.0,East,UPI,Pending,Meena,259,Internal note 463,Remove this
+ORD0465,2025-04-09,CUST0168,Amit,customer464@gmail.com,Mouse,Electronics,8.0,1500.0,0.1,South,Cash,Pending,Arjun,154,Internal note 464,Remove this
+ORD0466,2025-04-10,CUST0052,Rahul,customer465@gmail.com,Laptop,Electronics,8.0,2000.0,0.1,West,Debit Card,Pending,Meena,221,Internal note 465,Remove this
+ORD0467,2025-04-11,CUST0144,Sneha,customer466@gmail.com,Mobile,Electronics,4.0,2000.0,,North,Credit Card,Cancelled,Meena,109,Internal note 466,Remove this
+ORD0468,2025-04-12,CUST0013,Anita,customer467@gmail.com,Monitor,Electronics,3.0,5000.0,0.05,West,Cash,Pending,Neha,123,Internal note 467,Remove this
+ORD0469,2025-04-13,CUST0114,Kiran,customer468@gmail.com,Keyboard,Electronics,2.0,1000.0,0.15,West,UPI,Completed,Ravi,255,Internal note 468,Remove this
+ORD0470,2025-04-14,CUST0124,Priya,customer469@gmail.com,Mobile,Electronics,,500.0,,South,Debit Card,Returned,Neha,94,Internal note 469,Remove this
+ORD0471,2025-04-15,CUST0106,Amit,customer470@gmail.com,Mobile,Electronics,1.0,1500.0,0.15,North,UPI,Cancelled,Neha,117,Internal note 470,Remove this
+ORD0472,2025-04-16,CUST0158,Kiran,customer471@gmail.com,Monitor,Accessories,7.0,2000.0,0.15,North,Credit Card,Cancelled,Arjun,117,Internal note 471,Remove this
+ORD0473,2025-04-17,CUST0147,Kiran,customer472@gmail.com,Laptop,Accessories,5.0,1000.0,0.1,West,Cash,Cancelled,Neha,230,Internal note 472,Remove this
+ORD0474,2025-04-18,CUST0145,David,customer473@gmail.com,Laptop,Accessories,8.0,2500.0,0.0,South,Cash,Cancelled,Ravi,243,Internal note 473,Remove this
+ORD0475,2025-04-19,CUST0120,Kiran,customer474@gmail.com,Laptop,Accessories,4.0,2000.0,0.1,North,Cash,Cancelled,Meena,233,Internal note 474,Remove this
+ORD0476,2025-04-20,CUST0063,Kiran,customer475@gmail.com,Laptop,Electronics,7.0,1000.0,0.15,West,Cash,Completed,Neha,118,Internal note 475,Remove this
+ORD0477,2025-04-21,CUST0019,David,customer476@gmail.com,Mouse,Electronics,5.0,500.0,0.1,North,Debit Card,Returned,Meena,90,Internal note 476,Remove this
+ORD0478,2025-04-22,CUST0092,Amit,customer477@gmail.com,Laptop,Electronics,5.0,500.0,0.15,South,Debit Card,Cancelled,Neha,123,Internal note 477,Remove this
+ORD0479,2025-04-23,CUST0058,Kiran,customer478@gmail.com,Mouse,Electronics,9.0,2000.0,0.2,South,UPI,Returned,Meena,56,Internal note 478,Remove this
+ORD0480,2025-04-24,CUST0183,Sneha,customer479@gmail.com,Mouse,Electronics,,2000.0,0.0,South,Debit Card,Pending,Neha,243,Internal note 479,Remove this
+ORD0481,2025-04-25,CUST0090,Sneha,customer480@gmail.com,Laptop,Accessories,9.0,5000.0,0.2,North,Credit Card,Cancelled,Arjun,103,Internal note 480,Remove this
+ORD0482,2025-04-26,CUST0117,John,customer481@gmail.com,Headphones,Accessories,6.0,1500.0,0.05,East,Credit Card,Cancelled,Meena,90,Internal note 481,Remove this
+ORD0483,2025-04-27,CUST0062,David,customer482@gmail.com,Keyboard,Accessories,6.0,1000.0,0.1,North,Cash,Returned,Neha,215,Internal note 482,Remove this
+ORD0484,2025-04-28,CUST0023,John,customer483@gmail.com,Mobile,Electronics,5.0,2000.0,0.05,East,Credit Card,Cancelled,Neha,60,Internal note 483,Remove this
+ORD0485,2025-04-29,CUST0127,David,customer484@gmail.com,Mouse,Electronics,9.0,1500.0,0.1,South,UPI,Cancelled,Arjun,248,Internal note 484,Remove this
+ORD0486,2025-04-30,CUST0137,Anita,customer485@gmail.com,Monitor,Electronics,8.0,5000.0,0.2,West,Debit Card,Cancelled,Arjun,41,Internal note 485,Remove this
+ORD0487,2025-05-01,CUST0140,Anita,customer486@gmail.com,Monitor,Accessories,7.0,1500.0,0.15,East,Debit Card,Completed,Arjun,61,Internal note 486,Remove this
+ORD0488,2025-05-02,CUST0129,Kiran,customer487@gmail.com,Keyboard,Electronics,7.0,2000.0,0.15,South,Debit Card,Completed,Meena,189,Internal note 487,Remove this
+ORD0489,2025-05-03,CUST0058,Priya,customer488@gmail.com,Monitor,Electronics,6.0,500.0,0.1,South,Credit Card,Cancelled,Meena,266,Internal note 488,Remove this
+ORD0490,2025-05-04,CUST0122,Anita,customer489@gmail.com,Headphones,Electronics,5.0,1000.0,0.15,East,Debit Card,Completed,Arjun,256,Internal note 489,Remove this
+ORD0491,2025-05-05,CUST0001,Priya,customer490@gmail.com,Monitor,Accessories,4.0,1000.0,0.2,West,Cash,Pending,Ravi,210,Internal note 490,Remove this
+ORD0492,2025-05-06,CUST0034,Anita,customer491@gmail.com,Mobile,Accessories,3.0,500.0,0.15,South,Cash,Cancelled,Ravi,75,Internal note 491,Remove this
+ORD0493,2025-05-07,CUST0096,Rahul,customer492@gmail.com,Mobile,Electronics,3.0,2000.0,0.2,East,Cash,Pending,Neha,109,Internal note 492,Remove this
+ORD0494,2025-05-08,CUST0126,Anita,customer493@gmail.com,Mouse,Accessories,6.0,1000.0,0.05,West,Credit Card,Returned,Ravi,164,Internal note 493,Remove this
+ORD0495,2025-05-09,CUST0118,John,customer494@gmail.com,Laptop,Accessories,4.0,2000.0,0.2,West,Debit Card,Pending,Neha,289,Internal note 494,Remove this
+ORD0496,2025-05-10,CUST0048,Amit,customer495@gmail.com,Headphones,Electronics,6.0,5000.0,0.0,South,Credit Card,Returned,Meena,276,Internal note 495,Remove this
+ORD0497,2025-05-11,CUST0089,Kiran,customer496@gmail.com,Mouse,Accessories,3.0,2000.0,0.0,North,Debit Card,Cancelled,Meena,188,Internal note 496,Remove this
+ORD0498,2025-05-12,CUST0117,John,customer497@gmail.com,Headphones,Accessories,4.0,1500.0,0.0,North,UPI,Returned,Ravi,232,Internal note 497,Remove this
+ORD0499,2025-05-13,CUST0129,Amit,customer498@gmail.com,Laptop,Electronics,9.0,500.0,0.1,South,UPI,Returned,Meena,141,Internal note 498,Remove this
+ORD0500,2025-05-14,CUST0016,Sneha,customer499@gmail.com,Monitor,Electronics,5.0,2000.0,0.1,West,Credit Card,Pending,Arjun,148,Internal note 499,Remove this
+ORD0501,2025-05-15,CUST0189,John,customer500@gmail.com,Monitor,Electronics,7.0,5000.0,0.1,South,Cash,Pending,Arjun,46,Internal note 500,Remove this
+ORD0502,2025-05-16,CUST0192,Sneha,customer501@gmail.com,Laptop,Accessories,2.0,2500.0,0.2,East,Credit Card,Pending,Ravi,256,Internal note 501,Remove this
+ORD0503,2025-05-17,CUST0191,Priya,customer502@gmail.com,Mouse,Electronics,5.0,500.0,0.1,North,Cash,Cancelled,Ravi,146,Internal note 502,Remove this
+ORD0504,2025-05-18,CUST0069,Priya,customer503@gmail.com,Laptop,Electronics,9.0,1000.0,0.05,East,Debit Card,Cancelled,Neha,72,Internal note 503,Remove this
+ORD0505,2025-05-19,CUST0022,Rahul,customer504@gmail.com,Keyboard,Electronics,3.0,1500.0,0.0,South,Cash,Pending,Meena,144,Internal note 504,Remove this
+ORD0506,2025-05-20,CUST0093,Anita,customer505@gmail.com,Mobile,Accessories,9.0,1000.0,0.2,South,Cash,Cancelled,Neha,66,Internal note 505,Remove this
+ORD0507,2025-05-21,CUST0195,John,customer506@gmail.com,Mouse,Accessories,6.0,5000.0,0.0,West,Debit Card,Cancelled,Neha,142,Internal note 506,Remove this
+ORD0508,2025-05-22,CUST0076,Sneha,customer507@gmail.com,Headphones,Electronics,4.0,5000.0,0.1,West,UPI,Returned,Arjun,64,Internal note 507,Remove this
+ORD0509,2025-05-23,CUST0154,,customer508@gmail.com,Keyboard,Electronics,7.0,1000.0,0.2,West,Debit Card,Returned,Arjun,161,Internal note 508,Remove this
+ORD0510,2025-05-24,CUST0144,Priya,customer509@gmail.com,Mouse,Electronics,8.0,500.0,0.15,East,Credit Card,Pending,Arjun,257,Internal note 509,Remove this
+ORD0511,2025-05-25,CUST0179,Anita,customer510@gmail.com,Laptop,Accessories,6.0,1000.0,0.05,West,Credit Card,Cancelled,Arjun,176,Internal note 510,Remove this
+ORD0512,2025-05-26,CUST0086,Priya,customer511@gmail.com,Laptop,Electronics,5.0,2000.0,0.1,South,Credit Card,Returned,Neha,151,Internal note 511,Remove this
+ORD0513,2025-05-27,CUST0185,Amit,customer512@gmail.com,Laptop,Electronics,6.0,1000.0,0.1,West,Credit Card,Completed,Arjun,110,Internal note 512,Remove this
+ORD0514,2025-05-28,CUST0029,Anita,customer513@gmail.com,Laptop,Electronics,5.0,1500.0,0.05,North,Credit Card,Cancelled,Meena,202,Internal note 513,Remove this
+ORD0515,2025-05-29,CUST0069,Anita,customer514@gmail.com,Headphones,Accessories,8.0,1500.0,0.05,West,UPI,Completed,Arjun,183,Internal note 514,Remove this
+ORD0516,2025-05-30,CUST0047,Sneha,customer515@gmail.com,Keyboard,Electronics,1.0,2500.0,0.15,East,UPI,Pending,Arjun,179,Internal note 515,Remove this
+ORD0517,2025-05-31,CUST0094,Sneha,customer516@gmail.com,Monitor,Electronics,7.0,1500.0,0.1,,Cash,Cancelled,Arjun,87,Internal note 516,Remove this
+ORD0518,2025-06-01,CUST0190,John,customer517@gmail.com,Mobile,Electronics,2.0,1000.0,0.1,North,Credit Card,Pending,Ravi,92,Internal note 517,Remove this
+ORD0519,2025-06-02,CUST0197,John,customer518@gmail.com,Headphones,Electronics,9.0,1500.0,0.0,North,Debit Card,Pending,Meena,185,Internal note 518,Remove this
+ORD0520,2025-06-03,CUST0144,David,customer519@gmail.com,Headphones,Electronics,1.0,500.0,0.2,East,Credit Card,Pending,Meena,197,Internal note 519,Remove this
+ORD0521,2025-06-04,CUST0176,Kiran,customer520@gmail.com,Monitor,Accessories,,1500.0,0.2,South,UPI,Pending,Neha,195,Internal note 520,Remove this
+ORD0522,2025-06-05,CUST0085,David,customer521@gmail.com,Monitor,Accessories,9.0,2000.0,0.0,West,Credit Card,Pending,Neha,114,Internal note 521,Remove this
+ORD0523,2025-06-06,CUST0039,Rahul,customer522@gmail.com,Mobile,Electronics,1.0,500.0,0.2,North,UPI,Cancelled,Arjun,166,Internal note 522,Remove this
+ORD0524,2025-06-07,CUST0100,Priya,customer523@gmail.com,Mobile,Electronics,4.0,2500.0,0.05,North,Cash,Completed,Ravi,218,Internal note 523,Remove this
+ORD0525,2025-06-08,CUST0033,John,customer524@gmail.com,Monitor,Electronics,4.0,2000.0,0.2,North,Cash,Cancelled,Neha,31,Internal note 524,Remove this
+ORD0526,2025-06-09,CUST0101,Sneha,customer525@gmail.com,Laptop,Accessories,9.0,1000.0,0.2,South,Cash,Cancelled,Neha,135,Internal note 525,Remove this
+ORD0527,2025-06-10,CUST0023,Amit,customer526@gmail.com,Headphones,Electronics,5.0,1000.0,0.0,South,UPI,Cancelled,Arjun,101,Internal note 526,Remove this
+ORD0528,2025-06-11,CUST0010,Sneha,customer527@gmail.com,Mouse,Electronics,5.0,1000.0,0.15,East,Credit Card,Returned,Arjun,155,Internal note 527,Remove this
+ORD0529,2025-06-12,CUST0069,Priya,customer528@gmail.com,Mobile,Electronics,6.0,2000.0,0.2,South,Credit Card,Returned,Neha,199,Internal note 528,Remove this
+ORD0530,2025-06-13,CUST0100,David,customer529@gmail.com,Mobile,Electronics,1.0,2000.0,0.2,West,Debit Card,Cancelled,Neha,234,Internal note 529,Remove this
+ORD0531,2025-06-14,CUST0034,Sneha,customer530@gmail.com,Monitor,Electronics,1.0,2000.0,0.15,East,UPI,Completed,Meena,224,Internal note 530,Remove this
+ORD0532,2025-06-15,CUST0180,Kiran,customer531@gmail.com,Keyboard,Electronics,9.0,500.0,0.0,East,Debit Card,Cancelled,Ravi,187,Internal note 531,Remove this
+ORD0533,2025-06-16,CUST0138,Rahul,customer532@gmail.com,Mouse,Accessories,3.0,5000.0,0.15,West,Cash,Pending,Meena,170,Internal note 532,Remove this
+ORD0534,2025-06-17,CUST0147,,customer533@gmail.com,Mouse,Electronics,4.0,500.0,0.0,West,Credit Card,Returned,Neha,36,Internal note 533,Remove this
+ORD0535,2025-06-18,CUST0186,David,customer534@gmail.com,Mobile,Electronics,1.0,1000.0,0.05,West,UPI,Returned,Meena,83,Internal note 534,Remove this
+ORD0536,2025-06-19,CUST0096,Kiran,customer535@gmail.com,Laptop,Accessories,9.0,5000.0,0.0,East,Debit Card,Cancelled,Meena,133,Internal note 535,Remove this
+ORD0537,2025-06-20,CUST0001,Amit,customer536@gmail.com,Keyboard,Electronics,8.0,1500.0,0.05,East,Debit Card,Cancelled,Neha,90,Internal note 536,Remove this
+ORD0538,2025-06-21,CUST0069,David,customer537@gmail.com,Mouse,Electronics,2.0,1000.0,0.05,East,Debit Card,Completed,Arjun,116,Internal note 537,Remove this
+ORD0539,2025-06-22,CUST0004,Anita,customer538@gmail.com,Mobile,Electronics,8.0,2500.0,0.0,West,Credit Card,Completed,Neha,287,Internal note 538,Remove this
+ORD0540,2025-06-23,CUST0016,Kiran,customer539@gmail.com,Mouse,Electronics,7.0,,0.1,West,Credit Card,Pending,Arjun,207,Internal note 539,Remove this
+ORD0541,2025-06-24,CUST0024,Kiran,customer540@gmail.com,Keyboard,Electronics,6.0,2000.0,0.0,North,Credit Card,Cancelled,Neha,271,Internal note 540,Remove this
+ORD0542,2025-06-25,CUST0080,Rahul,customer541@gmail.com,Keyboard,Electronics,1.0,500.0,0.2,South,UPI,Cancelled,Neha,232,Internal note 541,Remove this
+ORD0543,2025-06-26,CUST0002,Priya,customer542@gmail.com,Headphones,Electronics,7.0,2000.0,0.2,North,Credit Card,Cancelled,Neha,60,Internal note 542,Remove this
+ORD0544,2025-06-27,CUST0128,Amit,,Monitor,Accessories,7.0,5000.0,0.1,West,UPI,Returned,Ravi,109,Internal note 543,Remove this
+ORD0545,2025-06-28,CUST0160,Rahul,customer544@gmail.com,Monitor,Accessories,9.0,2500.0,0.05,East,Debit Card,Pending,Arjun,40,Internal note 544,Remove this
+ORD0546,2025-06-29,CUST0084,David,customer545@gmail.com,Mobile,Electronics,1.0,5000.0,0.1,West,Debit Card,Completed,Ravi,283,Internal note 545,Remove this
+ORD0547,2025-06-30,CUST0152,Rahul,customer546@gmail.com,Keyboard,Electronics,2.0,2500.0,0.2,South,Cash,Returned,Neha,205,Internal note 546,Remove this
+ORD0548,2025-07-01,CUST0140,Kiran,customer547@gmail.com,Headphones,Electronics,9.0,500.0,0.1,North,Credit Card,Returned,Meena,155,Internal note 547,Remove this
+ORD0549,2025-07-02,CUST0178,Priya,customer548@gmail.com,Headphones,Electronics,9.0,2000.0,0.0,North,Debit Card,Returned,Ravi,76,Internal note 548,Remove this
+ORD0550,2025-07-03,CUST0163,John,customer549@gmail.com,Mouse,Electronics,6.0,5000.0,0.1,East,Credit Card,Returned,Arjun,235,Internal note 549,Remove this
+ORD0551,2025-07-04,CUST0124,Rahul,customer550@gmail.com,Mouse,Electronics,6.0,2500.0,0.05,North,UPI,Pending,Neha,136,Internal note 550,Remove this
+ORD0552,2025-07-05,CUST0033,Anita,customer551@gmail.com,Headphones,Accessories,4.0,1000.0,0.0,North,Debit Card,Cancelled,Ravi,152,Internal note 551,Remove this
+ORD0553,2025-07-06,CUST0161,Rahul,customer552@gmail.com,Mouse,Electronics,4.0,1000.0,0.15,West,Credit Card,Completed,Meena,163,Internal note 552,Remove this
+ORD0554,2025-07-07,CUST0189,David,customer553@gmail.com,Keyboard,Electronics,5.0,,0.2,North,Debit Card,Completed,Ravi,136,Internal note 553,Remove this
+ORD0555,2025-07-08,CUST0179,David,customer554@gmail.com,Laptop,Accessories,3.0,2000.0,0.2,North,Debit Card,Returned,Arjun,79,Internal note 554,Remove this
+ORD0556,2025-07-09,CUST0171,Amit,customer555@gmail.com,Keyboard,Electronics,1.0,5000.0,0.1,North,Credit Card,Returned,Ravi,124,Internal note 555,Remove this
+ORD0557,2025-07-10,CUST0101,David,customer556@gmail.com,Headphones,Electronics,1.0,500.0,0.0,East,Debit Card,Pending,Meena,297,Internal note 556,Remove this
+ORD0558,2025-07-11,CUST0012,Sneha,customer557@gmail.com,Headphones,Electronics,7.0,2500.0,0.15,East,Debit Card,Returned,Meena,52,Internal note 557,Remove this
+ORD0559,2025-07-12,CUST0067,Priya,customer558@gmail.com,Keyboard,Electronics,1.0,500.0,0.0,West,Debit Card,Completed,Arjun,83,Internal note 558,Remove this
+ORD0560,2025-07-13,CUST0065,Priya,customer559@gmail.com,Mouse,Electronics,1.0,1000.0,0.2,North,Debit Card,Completed,Meena,283,Internal note 559,Remove this
+ORD0561,2025-07-14,CUST0161,John,customer560@gmail.com,Mouse,Accessories,3.0,2500.0,0.0,East,UPI,Cancelled,Neha,264,Internal note 560,Remove this
+ORD0562,2025-07-15,CUST0168,John,customer561@gmail.com,Monitor,Accessories,4.0,5000.0,0.15,East,Debit Card,Cancelled,Meena,88,Internal note 561,Remove this
+ORD0563,2025-07-16,CUST0074,Priya,customer562@gmail.com,Headphones,Accessories,4.0,500.0,0.1,West,Cash,Completed,Neha,193,Internal note 562,Remove this
+ORD0564,2025-07-17,CUST0043,Anita,customer563@gmail.com,Mobile,Accessories,2.0,1500.0,0.05,South,Debit Card,Completed,Ravi,288,Internal note 563,Remove this
+ORD0565,2025-07-18,CUST0044,John,customer564@gmail.com,Monitor,Electronics,1.0,2000.0,0.0,North,Credit Card,Pending,Neha,245,Internal note 564,Remove this
+ORD0566,2025-07-19,CUST0029,Amit,customer565@gmail.com,Mouse,Accessories,3.0,2000.0,0.05,East,Cash,Pending,Neha,212,Internal note 565,Remove this
+ORD0567,2025-07-20,CUST0141,David,customer566@gmail.com,Keyboard,Electronics,4.0,1500.0,0.2,West,UPI,Completed,Ravi,86,Internal note 566,Remove this
+ORD0568,2025-07-21,CUST0012,Priya,customer567@gmail.com,Mouse,Electronics,3.0,1000.0,0.1,West,Cash,Returned,Meena,174,Internal note 567,Remove this
+ORD0569,2025-07-22,CUST0095,Kiran,customer568@gmail.com,Keyboard,Accessories,8.0,2500.0,,West,Cash,Cancelled,Neha,119,Internal note 568,Remove this
+ORD0570,2025-07-23,CUST0046,John,customer569@gmail.com,Monitor,Electronics,1.0,2000.0,0.0,East,Cash,Completed,Meena,74,Internal note 569,Remove this
+ORD0571,2025-07-24,CUST0130,Priya,customer570@gmail.com,Headphones,Accessories,2.0,1500.0,0.1,North,Credit Card,Returned,Ravi,286,Internal note 570,Remove this
+ORD0572,2025-07-25,CUST0035,Sneha,customer571@gmail.com,Mouse,Electronics,7.0,5000.0,0.0,South,Credit Card,Completed,Arjun,50,Internal note 571,Remove this
+ORD0573,2025-07-26,CUST0081,Rahul,customer572@gmail.com,Keyboard,Electronics,4.0,1500.0,0.0,North,Credit Card,Cancelled,Meena,50,Internal note 572,Remove this
+ORD0574,2025-07-27,CUST0090,David,customer573@gmail.com,Headphones,Electronics,8.0,1000.0,0.05,West,UPI,Cancelled,Meena,81,Internal note 573,Remove this
+ORD0575,2025-07-28,CUST0008,Priya,customer574@gmail.com,Mobile,Accessories,3.0,1000.0,0.1,West,Credit Card,Pending,Arjun,200,Internal note 574,Remove this
+ORD0576,2025-07-29,CUST0093,Rahul,customer575@gmail.com,Keyboard,Accessories,6.0,500.0,0.0,South,Credit Card,Pending,Arjun,96,Internal note 575,Remove this
+ORD0577,2025-07-30,CUST0154,John,customer576@gmail.com,Monitor,Accessories,9.0,2000.0,0.05,North,Cash,Pending,Ravi,142,Internal note 576,Remove this
+ORD0578,2025-07-31,CUST0090,Rahul,customer577@gmail.com,Mobile,Electronics,1.0,500.0,0.15,West,Credit Card,Pending,Meena,189,Internal note 577,Remove this
+ORD0579,2025-08-01,CUST0162,David,customer578@gmail.com,Mobile,Accessories,1.0,1500.0,0.05,West,Debit Card,Cancelled,Meena,295,Internal note 578,Remove this
+ORD0580,2025-08-02,CUST0115,Priya,customer579@gmail.com,Laptop,Electronics,8.0,2500.0,0.05,North,Credit Card,Returned,Ravi,261,Internal note 579,Remove this
+ORD0581,2025-08-03,CUST0105,Sneha,customer580@gmail.com,Mouse,Electronics,3.0,2500.0,0.0,West,UPI,Returned,Meena,97,Internal note 580,Remove this
+ORD0582,2025-08-04,CUST0135,Anita,customer581@gmail.com,Keyboard,Accessories,5.0,1000.0,0.2,North,UPI,Returned,Neha,57,Internal note 581,Remove this
+ORD0583,2025-08-05,CUST0196,John,customer582@gmail.com,Mobile,Electronics,1.0,2500.0,0.2,West,Debit Card,Completed,Neha,145,Internal note 582,Remove this
+ORD0584,2025-08-06,CUST0058,Priya,customer583@gmail.com,Laptop,Electronics,5.0,2500.0,0.2,North,UPI,Pending,Neha,80,Internal note 583,Remove this
+ORD0585,2025-08-07,CUST0114,David,customer584@gmail.com,Monitor,Accessories,6.0,2500.0,0.05,South,UPI,Pending,Meena,210,Internal note 584,Remove this
+ORD0586,2025-08-08,CUST0075,John,customer585@gmail.com,Headphones,Electronics,8.0,1500.0,0.0,West,Cash,Cancelled,Neha,289,Internal note 585,Remove this
+ORD0587,2025-08-09,CUST0157,Amit,customer586@gmail.com,Keyboard,Electronics,3.0,2500.0,0.1,South,Debit Card,Cancelled,Neha,108,Internal note 586,Remove this
+ORD0588,2025-08-10,CUST0120,Rahul,customer587@gmail.com,Mobile,Electronics,3.0,5000.0,0.05,West,Cash,Completed,Ravi,137,Internal note 587,Remove this
+ORD0589,2025-08-11,CUST0164,Anita,customer588@gmail.com,Mouse,Electronics,,2500.0,0.05,West,Cash,Completed,Ravi,103,Internal note 588,Remove this
+ORD0590,2025-08-12,CUST0021,David,customer589@gmail.com,Laptop,Accessories,4.0,2500.0,0.0,East,Credit Card,Returned,Arjun,204,Internal note 589,Remove this
+ORD0591,2025-08-13,CUST0164,Amit,customer590@gmail.com,Mobile,Electronics,4.0,500.0,0.15,North,Debit Card,Cancelled,Arjun,213,Internal note 590,Remove this
+ORD0592,2025-08-14,CUST0138,Kiran,customer591@gmail.com,Mouse,Electronics,,1500.0,0.05,South,Credit Card,Pending,Arjun,52,Internal note 591,Remove this
+ORD0593,2025-08-15,CUST0101,Priya,customer592@gmail.com,Mobile,Electronics,2.0,1000.0,0.15,South,Credit Card,Returned,Arjun,158,Internal note 592,Remove this
+ORD0594,2025-08-16,CUST0152,Sneha,customer593@gmail.com,Keyboard,Electronics,8.0,500.0,0.15,South,Cash,Pending,Ravi,215,Internal note 593,Remove this
+ORD0595,2025-08-17,CUST0192,John,customer594@gmail.com,Keyboard,Electronics,6.0,2000.0,0.2,North,UPI,Returned,Ravi,88,Internal note 594,Remove this
+ORD0596,2025-08-18,CUST0177,Rahul,customer595@gmail.com,Keyboard,Electronics,3.0,1500.0,0.0,East,Debit Card,Pending,Ravi,30,Internal note 595,Remove this
+ORD0597,2025-08-19,CUST0099,John,customer596@gmail.com,Monitor,Electronics,9.0,5000.0,0.15,South,UPI,Completed,Neha,160,Internal note 596,Remove this
+ORD0598,2025-08-20,CUST0036,Anita,customer597@gmail.com,Monitor,Accessories,5.0,1500.0,0.0,North,Cash,Returned,Neha,96,Internal note 597,Remove this
+ORD0599,2025-08-21,CUST0096,Priya,customer598@gmail.com,Laptop,Accessories,8.0,2000.0,0.2,West,Cash,Pending,Arjun,118,Internal note 598,Remove this
+ORD0600,2025-08-22,CUST0152,John,customer599@gmail.com,Keyboard,Electronics,7.0,2000.0,0.0,South,Cash,Pending,Neha,129,Internal note 599,Remove this
+ORD0601,2025-08-23,CUST0151,Rahul,customer600@gmail.com,Mouse,Electronics,8.0,2000.0,0.05,South,Cash,Cancelled,Meena,218,Internal note 600,Remove this
+ORD0602,2025-08-24,CUST0190,Priya,customer601@gmail.com,Mobile,Electronics,7.0,1000.0,0.15,East,Cash,Returned,Ravi,270,Internal note 601,Remove this
+ORD0603,2025-08-25,CUST0037,John,customer602@gmail.com,Headphones,Accessories,3.0,2500.0,0.0,South,Cash,Pending,Arjun,299,Internal note 602,Remove this
+ORD0604,2025-08-26,CUST0012,Sneha,customer603@gmail.com,Mouse,Electronics,2.0,1500.0,0.1,South,UPI,Cancelled,Arjun,248,Internal note 603,Remove this
+ORD0605,2025-08-27,CUST0113,David,customer604@gmail.com,Monitor,Electronics,7.0,2500.0,0.0,West,Credit Card,Pending,Meena,205,Internal note 604,Remove this
+ORD0606,2025-08-28,CUST0183,Priya,customer605@gmail.com,Monitor,Electronics,3.0,2500.0,0.15,North,UPI,Returned,Neha,262,Internal note 605,Remove this
+ORD0607,2025-08-29,CUST0013,David,customer606@gmail.com,Mouse,Accessories,3.0,5000.0,0.2,North,Debit Card,Completed,Arjun,180,Internal note 606,Remove this
+ORD0608,2025-08-30,CUST0023,Kiran,customer607@gmail.com,Monitor,Electronics,2.0,2000.0,0.2,East,UPI,Returned,Neha,258,Internal note 607,Remove this
+ORD0609,2025-08-31,CUST0099,Priya,customer608@gmail.com,Keyboard,Electronics,4.0,1000.0,0.15,West,Cash,Returned,Neha,200,Internal note 608,Remove this
+ORD0610,2025-09-01,CUST0105,Sneha,customer609@gmail.com,Laptop,Electronics,8.0,5000.0,0.05,North,UPI,Pending,Meena,252,Internal note 609,Remove this
+ORD0611,2025-09-02,CUST0030,David,customer610@gmail.com,Mobile,Electronics,1.0,500.0,0.05,West,Credit Card,Pending,Arjun,242,Internal note 610,Remove this
+ORD0612,2025-09-03,CUST0017,Amit,customer611@gmail.com,Laptop,Electronics,1.0,1000.0,0.2,North,Debit Card,Returned,Neha,70,Internal note 611,Remove this
+ORD0613,2025-09-04,CUST0113,Rahul,customer612@gmail.com,Mobile,Accessories,5.0,2500.0,0.2,West,UPI,Cancelled,Neha,151,Internal note 612,Remove this
+ORD0614,2025-09-05,CUST0062,Amit,customer613@gmail.com,Mobile,Accessories,5.0,1000.0,0.15,East,Credit Card,Cancelled,Meena,256,Internal note 613,Remove this
+ORD0615,2025-09-06,CUST0084,John,customer614@gmail.com,Laptop,Electronics,1.0,2000.0,0.05,South,UPI,Cancelled,Meena,117,Internal note 614,Remove this
+ORD0616,2025-09-07,CUST0112,Sneha,customer615@gmail.com,Mouse,Electronics,6.0,500.0,0.2,East,Debit Card,Pending,Neha,296,Internal note 615,Remove this
+ORD0617,2025-09-08,CUST0086,Amit,customer616@gmail.com,Mobile,Accessories,1.0,2000.0,0.05,North,UPI,Pending,Meena,58,Internal note 616,Remove this
+ORD0618,2025-09-09,CUST0141,Priya,customer617@gmail.com,Laptop,Electronics,5.0,500.0,0.2,East,Cash,Returned,Neha,276,Internal note 617,Remove this
+ORD0619,2025-09-10,CUST0187,John,customer618@gmail.com,Mobile,Electronics,9.0,5000.0,0.0,South,UPI,Completed,Arjun,273,Internal note 618,Remove this
+ORD0620,2025-09-11,CUST0019,John,customer619@gmail.com,Headphones,Accessories,5.0,2500.0,0.1,East,Credit Card,Pending,Ravi,90,Internal note 619,Remove this
+ORD0621,2025-09-12,CUST0177,Amit,customer620@gmail.com,Mouse,Accessories,6.0,500.0,0.0,North,UPI,Returned,Meena,176,Internal note 620,Remove this
+ORD0622,2025-09-13,CUST0100,Kiran,customer621@gmail.com,Keyboard,Electronics,8.0,500.0,0.2,North,Credit Card,Returned,Ravi,203,Internal note 621,Remove this
+ORD0623,2025-09-14,CUST0140,Amit,customer622@gmail.com,Mobile,Electronics,1.0,500.0,0.1,East,Debit Card,Completed,Neha,171,Internal note 622,Remove this
+ORD0624,2025-09-15,CUST0189,Kiran,customer623@gmail.com,Headphones,Electronics,2.0,1000.0,0.1,South,UPI,Cancelled,Neha,73,Internal note 623,Remove this
+ORD0625,2025-09-16,CUST0147,Sneha,customer624@gmail.com,Keyboard,Electronics,9.0,5000.0,0.2,East,Debit Card,Returned,Neha,173,Internal note 624,Remove this
+ORD0626,2025-09-17,CUST0076,Rahul,customer625@gmail.com,Keyboard,Electronics,3.0,1000.0,0.2,South,Debit Card,Returned,Ravi,84,Internal note 625,Remove this
+ORD0627,2025-09-18,CUST0009,Amit,customer626@gmail.com,Mobile,Accessories,6.0,2500.0,0.05,West,UPI,Returned,Neha,190,Internal note 626,Remove this
+ORD0628,2025-09-19,CUST0199,Anita,customer627@gmail.com,Laptop,Electronics,5.0,500.0,0.2,South,Credit Card,Cancelled,Meena,227,Internal note 627,Remove this
+ORD0629,2025-09-20,CUST0028,Kiran,customer628@gmail.com,Mobile,Accessories,2.0,5000.0,0.15,West,Debit Card,Cancelled,Arjun,188,Internal note 628,Remove this
+ORD0630,2025-09-21,CUST0128,Amit,customer629@gmail.com,Headphones,Electronics,,5000.0,0.2,East,Debit Card,Completed,Arjun,109,Internal note 629,Remove this
+ORD0631,2025-09-22,CUST0052,David,customer630@gmail.com,Keyboard,Electronics,4.0,1500.0,0.15,South,UPI,Pending,Meena,60,Internal note 630,Remove this
+ORD0632,2025-09-23,CUST0083,Priya,,Mobile,Accessories,1.0,2500.0,0.2,West,UPI,Cancelled,Arjun,141,Internal note 631,Remove this
+ORD0633,2025-09-24,CUST0111,Anita,customer632@gmail.com,Laptop,Accessories,4.0,5000.0,0.05,West,UPI,Pending,Ravi,75,Internal note 632,Remove this
+ORD0634,2025-09-25,CUST0144,Anita,customer633@gmail.com,Mobile,Electronics,6.0,500.0,0.15,West,UPI,Pending,Neha,234,Internal note 633,Remove this
+ORD0635,2025-09-26,CUST0117,Kiran,customer634@gmail.com,Mouse,Electronics,7.0,500.0,0.0,North,UPI,Cancelled,Neha,81,Internal note 634,Remove this
+ORD0636,2025-09-27,CUST0069,David,customer635@gmail.com,Laptop,Electronics,7.0,5000.0,0.15,East,Cash,Returned,Neha,167,Internal note 635,Remove this
+ORD0637,2025-09-28,CUST0099,,customer636@gmail.com,Headphones,Electronics,7.0,1000.0,0.05,West,UPI,Completed,Ravi,103,Internal note 636,Remove this
+ORD0638,2025-09-29,CUST0140,John,customer637@gmail.com,Keyboard,Electronics,3.0,2500.0,0.15,South,Credit Card,Pending,Ravi,70,Internal note 637,Remove this
+ORD0639,2025-09-30,CUST0025,Kiran,customer638@gmail.com,Mobile,Electronics,6.0,500.0,0.2,West,Debit Card,Returned,Ravi,106,Internal note 638,Remove this
+ORD0640,2025-10-01,CUST0180,Rahul,customer639@gmail.com,Laptop,Electronics,8.0,5000.0,,North,Credit Card,Cancelled,Meena,216,Internal note 639,Remove this
+ORD0641,2025-10-02,CUST0123,Priya,customer640@gmail.com,Mouse,Electronics,4.0,500.0,0.05,East,Credit Card,Pending,Ravi,81,Internal note 640,Remove this
+ORD0642,2025-10-03,CUST0053,Sneha,customer641@gmail.com,Laptop,Electronics,8.0,5000.0,0.1,North,Cash,Pending,Arjun,116,Internal note 641,Remove this
+ORD0643,2025-10-04,CUST0151,Anita,customer642@gmail.com,Monitor,Electronics,2.0,2500.0,0.2,North,UPI,Pending,Meena,138,Internal note 642,Remove this
+ORD0644,2025-10-05,CUST0144,Sneha,customer643@gmail.com,Mouse,Electronics,9.0,5000.0,0.0,North,Debit Card,Returned,Meena,254,Internal note 643,Remove this
+ORD0645,2025-10-06,CUST0057,Amit,customer644@gmail.com,Headphones,Electronics,9.0,1500.0,0.05,South,Credit Card,Returned,Meena,277,Internal note 644,Remove this
+ORD0646,2025-10-07,CUST0039,Amit,customer645@gmail.com,Keyboard,Electronics,8.0,5000.0,0.15,East,UPI,Returned,Ravi,98,Internal note 645,Remove this
+ORD0647,2025-10-08,CUST0109,Sneha,customer646@gmail.com,Headphones,Electronics,1.0,5000.0,0.15,,UPI,Pending,Meena,149,Internal note 646,Remove this
+ORD0648,2025-10-09,CUST0181,Amit,customer647@gmail.com,Mobile,Accessories,2.0,2500.0,0.0,South,Cash,Pending,Ravi,96,Internal note 647,Remove this
+ORD0649,2025-10-10,CUST0042,,customer648@gmail.com,Laptop,Electronics,6.0,5000.0,0.2,East,Cash,Completed,Ravi,90,Internal note 648,Remove this
+ORD0650,2025-10-11,CUST0186,David,customer649@gmail.com,Monitor,Electronics,5.0,2500.0,0.05,North,Cash,Completed,Meena,220,Internal note 649,Remove this
+ORD0651,2025-10-12,CUST0167,Amit,customer650@gmail.com,Mouse,Electronics,9.0,1500.0,0.0,East,Debit Card,Returned,Neha,218,Internal note 650,Remove this
+ORD0652,2025-10-13,CUST0142,John,customer651@gmail.com,Mouse,Electronics,5.0,2500.0,0.2,South,Credit Card,Returned,Neha,180,Internal note 651,Remove this
+ORD0653,2025-10-14,CUST0122,Amit,customer652@gmail.com,Laptop,Accessories,2.0,500.0,0.05,North,Cash,Cancelled,Meena,125,Internal note 652,Remove this
+ORD0654,2025-10-15,CUST0133,Priya,customer653@gmail.com,Monitor,Accessories,4.0,2500.0,0.15,South,Cash,Returned,Neha,292,Internal note 653,Remove this
+ORD0655,2025-10-16,CUST0163,Rahul,customer654@gmail.com,Laptop,Electronics,9.0,1500.0,0.05,West,Cash,Completed,Arjun,126,Internal note 654,Remove this
+ORD0656,2025-10-17,CUST0075,Priya,customer655@gmail.com,Mobile,Electronics,1.0,2000.0,0.1,North,Credit Card,Completed,Arjun,142,Internal note 655,Remove this
+ORD0657,2025-10-18,CUST0146,Priya,customer656@gmail.com,Headphones,Electronics,1.0,5000.0,0.05,North,Credit Card,Completed,Ravi,154,Internal note 656,Remove this
+ORD0658,2025-10-19,CUST0076,John,customer657@gmail.com,Mouse,Electronics,7.0,2500.0,0.1,East,Cash,Pending,Neha,161,Internal note 657,Remove this
+ORD0659,2025-10-20,CUST0009,Rahul,customer658@gmail.com,Mobile,Accessories,3.0,5000.0,0.05,North,Cash,Pending,Arjun,150,Internal note 658,Remove this
+ORD0660,2025-10-21,CUST0074,Rahul,customer659@gmail.com,Headphones,Electronics,2.0,1000.0,0.1,South,UPI,Returned,Meena,226,Internal note 659,Remove this
+ORD0661,2025-10-22,CUST0186,Kiran,customer660@gmail.com,Mobile,Accessories,9.0,500.0,0.15,East,Cash,Cancelled,Neha,151,Internal note 660,Remove this
+ORD0662,2025-10-23,CUST0145,Rahul,customer661@gmail.com,Monitor,Electronics,3.0,,0.2,West,Debit Card,Cancelled,Arjun,289,Internal note 661,Remove this
+ORD0663,2025-10-24,CUST0007,Rahul,customer662@gmail.com,Mouse,Electronics,,1000.0,0.1,South,Debit Card,Cancelled,Arjun,68,Internal note 662,Remove this
+ORD0664,2025-10-25,CUST0174,Rahul,,Laptop,Accessories,8.0,,0.1,West,Cash,Pending,Meena,83,Internal note 663,Remove this
+ORD0665,2025-10-26,CUST0141,John,customer664@gmail.com,Laptop,Electronics,6.0,2500.0,0.15,West,Credit Card,Completed,Ravi,190,Internal note 664,Remove this
+ORD0666,2025-10-27,CUST0168,Amit,customer665@gmail.com,Headphones,Electronics,6.0,1000.0,0.1,West,UPI,Completed,Meena,229,Internal note 665,Remove this
+ORD0667,2025-10-28,CUST0170,Kiran,customer666@gmail.com,Keyboard,Electronics,7.0,2000.0,0.0,North,Credit Card,Pending,Ravi,45,Internal note 666,Remove this
+ORD0668,2025-10-29,CUST0137,Priya,customer667@gmail.com,Monitor,Electronics,7.0,5000.0,0.15,,Cash,Cancelled,Arjun,202,Internal note 667,Remove this
+ORD0669,2025-10-30,CUST0178,Rahul,customer668@gmail.com,Headphones,Electronics,6.0,5000.0,0.0,South,Debit Card,Cancelled,Ravi,277,Internal note 668,Remove this
+ORD0670,2025-10-31,CUST0027,Anita,customer669@gmail.com,Keyboard,Accessories,4.0,1500.0,0.15,North,UPI,Returned,Arjun,247,Internal note 669,Remove this
+ORD0671,2025-11-01,CUST0122,,customer670@gmail.com,Mobile,Electronics,9.0,1000.0,0.1,East,Credit Card,Returned,Arjun,116,Internal note 670,Remove this
+ORD0672,2025-11-02,CUST0194,Amit,customer671@gmail.com,Monitor,Electronics,6.0,1000.0,0.0,West,Credit Card,Cancelled,Neha,111,Internal note 671,Remove this
+ORD0673,2025-11-03,CUST0005,Priya,customer672@gmail.com,Mobile,Accessories,4.0,2000.0,0.1,South,Cash,Pending,Ravi,91,Internal note 672,Remove this
+ORD0674,2025-11-04,CUST0029,John,customer673@gmail.com,Mouse,Accessories,3.0,500.0,0.15,North,UPI,Cancelled,Ravi,71,Internal note 673,Remove this
+ORD0675,2025-11-05,CUST0165,Sneha,customer674@gmail.com,Monitor,Accessories,4.0,500.0,0.1,West,Debit Card,Returned,Ravi,41,Internal note 674,Remove this
+ORD0676,2025-11-06,CUST0166,Sneha,customer675@gmail.com,Keyboard,Electronics,3.0,5000.0,0.0,East,Cash,Cancelled,Meena,263,Internal note 675,Remove this
+ORD0677,2025-11-07,CUST0083,Amit,customer676@gmail.com,Mouse,Electronics,2.0,5000.0,0.0,East,UPI,Pending,Neha,160,Internal note 676,Remove this
+ORD0678,2025-11-08,CUST0136,David,customer677@gmail.com,Laptop,Electronics,5.0,2500.0,0.1,West,Credit Card,Completed,Neha,144,Internal note 677,Remove this
+ORD0679,2025-11-09,CUST0109,David,customer678@gmail.com,Keyboard,Electronics,2.0,2000.0,0.05,East,Cash,Pending,Neha,247,Internal note 678,Remove this
+ORD0680,2025-11-10,CUST0065,Priya,customer679@gmail.com,Headphones,Electronics,6.0,1500.0,0.15,South,Credit Card,Pending,Meena,166,Internal note 679,Remove this
+ORD0681,2025-11-11,CUST0086,Sneha,customer680@gmail.com,Laptop,Accessories,3.0,1500.0,0.15,South,Credit Card,Returned,Ravi,135,Internal note 680,Remove this
+ORD0682,2025-11-12,CUST0145,Amit,customer681@gmail.com,Laptop,Accessories,6.0,2000.0,0.1,South,Cash,Pending,Ravi,208,Internal note 681,Remove this
+ORD0683,2025-11-13,CUST0071,John,customer682@gmail.com,Headphones,Accessories,9.0,1500.0,0.05,East,Cash,Pending,Ravi,45,Internal note 682,Remove this
+ORD0684,2025-11-14,CUST0045,Sneha,customer683@gmail.com,Monitor,Electronics,1.0,500.0,0.0,South,Cash,Returned,Neha,271,Internal note 683,Remove this
+ORD0685,2025-11-15,CUST0132,Amit,customer684@gmail.com,Laptop,Accessories,6.0,1500.0,0.2,,Cash,Returned,Neha,255,Internal note 684,Remove this
+ORD0686,2025-11-16,CUST0036,Amit,customer685@gmail.com,Keyboard,Electronics,9.0,1500.0,0.2,South,Cash,Completed,Arjun,271,Internal note 685,Remove this
+ORD0687,2025-11-17,CUST0070,Rahul,customer686@gmail.com,Mouse,Electronics,4.0,2000.0,0.1,South,Credit Card,Cancelled,Meena,170,Internal note 686,Remove this
+ORD0688,2025-11-18,CUST0159,John,customer687@gmail.com,Laptop,Accessories,2.0,2000.0,0.05,East,Debit Card,Pending,Meena,228,Internal note 687,Remove this
+ORD0689,2025-11-19,CUST0019,Rahul,customer688@gmail.com,Keyboard,Accessories,4.0,1500.0,0.05,South,Debit Card,Returned,Neha,141,Internal note 688,Remove this
+ORD0690,2025-11-20,CUST0189,Priya,customer689@gmail.com,Mobile,Electronics,1.0,1000.0,0.15,West,Cash,Completed,Arjun,156,Internal note 689,Remove this
+ORD0691,2025-11-21,CUST0108,Rahul,customer690@gmail.com,Keyboard,Electronics,3.0,,0.0,North,Credit Card,Cancelled,Ravi,50,Internal note 690,Remove this
+ORD0692,2025-11-22,CUST0182,Anita,,Mouse,Accessories,9.0,2500.0,0.05,East,Debit Card,Returned,Neha,176,Internal note 691,Remove this
+ORD0693,2025-11-23,CUST0167,Rahul,customer692@gmail.com,Keyboard,Electronics,5.0,2500.0,0.2,North,Debit Card,Cancelled,Meena,118,Internal note 692,Remove this
+ORD0694,2025-11-24,CUST0091,Anita,customer693@gmail.com,Headphones,Electronics,6.0,500.0,0.0,West,Debit Card,Cancelled,Meena,232,Internal note 693,Remove this
+ORD0695,2025-11-25,CUST0090,Sneha,customer694@gmail.com,Mouse,Electronics,3.0,1500.0,0.0,East,Credit Card,Pending,Meena,114,Internal note 694,Remove this
+ORD0696,2025-11-26,CUST0019,David,customer695@gmail.com,Monitor,Electronics,5.0,1000.0,,East,Cash,Pending,Ravi,196,Internal note 695,Remove this
+ORD0697,2025-11-27,CUST0039,Kiran,customer696@gmail.com,Mobile,Electronics,8.0,500.0,0.05,South,Cash,Returned,Meena,101,Internal note 696,Remove this
+ORD0698,2025-11-28,CUST0126,Kiran,customer697@gmail.com,Headphones,Electronics,6.0,1500.0,0.1,North,Cash,Cancelled,Ravi,38,Internal note 697,Remove this
+ORD0699,2025-11-29,CUST0195,Amit,customer698@gmail.com,Monitor,Accessories,4.0,2000.0,0.05,West,UPI,Returned,Ravi,287,Internal note 698,Remove this
+ORD0700,2025-11-30,CUST0173,Kiran,customer699@gmail.com,Keyboard,Electronics,2.0,2500.0,0.15,West,UPI,Returned,Ravi,267,Internal note 699,Remove this
+ORD0701,2025-12-01,CUST0141,Anita,customer700@gmail.com,Mouse,Electronics,9.0,5000.0,0.1,East,UPI,Cancelled,Neha,49,Internal note 700,Remove this
+ORD0702,2025-12-02,CUST0126,John,customer701@gmail.com,Mobile,Electronics,1.0,1000.0,0.1,South,Credit Card,Returned,Ravi,262,Internal note 701,Remove this
+ORD0703,2025-12-03,CUST0058,Rahul,customer702@gmail.com,Headphones,Electronics,1.0,5000.0,0.2,East,Debit Card,Cancelled,Arjun,250,Internal note 702,Remove this
+ORD0704,2025-12-04,CUST0148,Anita,customer703@gmail.com,Monitor,Electronics,4.0,2500.0,0.1,East,Debit Card,Cancelled,Meena,46,Internal note 703,Remove this
+ORD0705,2025-12-05,CUST0200,John,customer704@gmail.com,Monitor,Accessories,7.0,5000.0,0.05,East,Credit Card,Cancelled,Neha,118,Internal note 704,Remove this
+ORD0706,2025-12-06,CUST0061,David,customer705@gmail.com,Mobile,Electronics,1.0,2000.0,0.2,East,Credit Card,Cancelled,Meena,225,Internal note 705,Remove this
+ORD0707,2025-12-07,CUST0127,Kiran,customer706@gmail.com,Keyboard,Accessories,9.0,1500.0,0.1,West,Cash,Completed,Ravi,113,Internal note 706,Remove this
+ORD0708,2025-12-08,CUST0105,David,customer707@gmail.com,Mobile,Electronics,4.0,2000.0,0.1,West,Cash,Cancelled,Neha,116,Internal note 707,Remove this
+ORD0709,2025-12-09,CUST0167,Kiran,customer708@gmail.com,Monitor,Accessories,3.0,5000.0,0.15,,UPI,Pending,Arjun,183,Internal note 708,Remove this
+ORD0710,2025-12-10,CUST0001,Rahul,customer709@gmail.com,Laptop,Electronics,1.0,2000.0,0.1,East,UPI,Pending,Ravi,257,Internal note 709,Remove this
+ORD0711,2025-12-11,CUST0131,Priya,customer710@gmail.com,Headphones,Electronics,4.0,2500.0,0.0,South,Credit Card,Pending,Meena,293,Internal note 710,Remove this
+ORD0712,2025-12-12,CUST0092,Rahul,customer711@gmail.com,Mobile,Accessories,9.0,1000.0,0.2,East,UPI,Cancelled,Arjun,252,Internal note 711,Remove this
+ORD0713,2025-12-13,CUST0190,Sneha,customer712@gmail.com,Monitor,Electronics,6.0,2000.0,0.0,West,Debit Card,Pending,Ravi,150,Internal note 712,Remove this
+ORD0714,2025-12-14,CUST0191,Anita,customer713@gmail.com,Keyboard,Electronics,6.0,2500.0,0.2,North,Credit Card,Completed,Arjun,202,Internal note 713,Remove this
+ORD0715,2025-12-15,CUST0113,Amit,customer714@gmail.com,Monitor,Electronics,1.0,1000.0,0.15,West,Credit Card,Returned,Ravi,33,Internal note 714,Remove this
+ORD0716,2025-12-16,CUST0153,Priya,customer715@gmail.com,Keyboard,Electronics,2.0,,0.1,South,Debit Card,Cancelled,Neha,157,Internal note 715,Remove this
+ORD0717,2025-12-17,CUST0056,Rahul,customer716@gmail.com,Mobile,Accessories,6.0,5000.0,0.1,West,Cash,Pending,Ravi,139,Internal note 716,Remove this
+ORD0718,2025-12-18,CUST0161,John,customer717@gmail.com,Keyboard,Accessories,2.0,1500.0,0.1,North,Cash,Completed,Neha,66,Internal note 717,Remove this
+ORD0719,2025-12-19,CUST0166,Priya,customer718@gmail.com,Mouse,Electronics,3.0,500.0,0.2,East,Debit Card,Returned,Ravi,100,Internal note 718,Remove this
+ORD0720,2025-12-20,CUST0117,Anita,customer719@gmail.com,Mouse,Accessories,4.0,2500.0,0.1,North,Debit Card,Completed,Ravi,60,Internal note 719,Remove this
+ORD0721,2025-12-21,CUST0134,Kiran,customer720@gmail.com,Mouse,Accessories,5.0,1000.0,0.0,East,UPI,Pending,Meena,297,Internal note 720,Remove this
+ORD0722,2025-12-22,CUST0058,Priya,customer721@gmail.com,Laptop,Electronics,9.0,2000.0,0.1,East,Credit Card,Completed,Arjun,40,Internal note 721,Remove this
+ORD0723,2025-12-23,CUST0044,Kiran,customer722@gmail.com,Mobile,Electronics,4.0,1500.0,0.15,West,UPI,Returned,Arjun,61,Internal note 722,Remove this
+ORD0724,2025-12-24,CUST0173,Anita,customer723@gmail.com,Monitor,Electronics,9.0,1000.0,0.0,West,Debit Card,Pending,Arjun,86,Internal note 723,Remove this
+ORD0725,2025-12-25,CUST0160,Rahul,customer724@gmail.com,Monitor,Electronics,3.0,2500.0,0.1,West,UPI,Returned,Ravi,195,Internal note 724,Remove this
+ORD0726,2025-12-26,CUST0173,Anita,customer725@gmail.com,Laptop,Electronics,8.0,500.0,0.1,South,Debit Card,Completed,Ravi,217,Internal note 725,Remove this
+ORD0727,2025-12-27,CUST0061,Priya,customer726@gmail.com,Keyboard,Electronics,1.0,1500.0,0.05,West,UPI,Cancelled,Ravi,48,Internal note 726,Remove this
+ORD0728,2025-12-28,CUST0047,John,customer727@gmail.com,Laptop,Electronics,9.0,5000.0,0.2,South,UPI,Cancelled,Neha,145,Internal note 727,Remove this
+ORD0729,2025-12-29,CUST0149,David,customer728@gmail.com,Keyboard,Electronics,9.0,1000.0,0.0,West,Cash,Cancelled,Neha,213,Internal note 728,Remove this
+ORD0730,2025-12-30,CUST0080,Priya,customer729@gmail.com,Keyboard,Electronics,2.0,5000.0,0.05,East,Debit Card,Cancelled,Meena,299,Internal note 729,Remove this
+ORD0731,2025-12-31,CUST0118,Anita,customer730@gmail.com,Headphones,Electronics,4.0,1000.0,0.15,South,UPI,Returned,Ravi,62,Internal note 730,Remove this
+ORD0732,2026-01-01,CUST0164,David,customer731@gmail.com,Monitor,Electronics,8.0,1000.0,0.2,North,Credit Card,Cancelled,Arjun,39,Internal note 731,Remove this
+ORD0733,2026-01-02,CUST0147,Anita,customer732@gmail.com,Mouse,Electronics,7.0,2500.0,0.0,South,UPI,Returned,Arjun,109,Internal note 732,Remove this
+ORD0734,2026-01-03,CUST0020,John,customer733@gmail.com,Keyboard,Electronics,1.0,2500.0,0.1,South,UPI,Pending,Meena,221,Internal note 733,Remove this
+ORD0735,2026-01-04,CUST0185,Anita,customer734@gmail.com,Headphones,Electronics,5.0,2500.0,0.0,North,Credit Card,Cancelled,Arjun,219,Internal note 734,Remove this
+ORD0736,2026-01-05,CUST0146,Rahul,customer735@gmail.com,Monitor,Electronics,7.0,2000.0,0.1,South,Debit Card,Returned,Meena,97,Internal note 735,Remove this
+ORD0737,2026-01-06,CUST0047,Amit,customer736@gmail.com,Mouse,Accessories,4.0,1000.0,0.2,East,Cash,Cancelled,Ravi,154,Internal note 736,Remove this
+ORD0738,2026-01-07,CUST0049,Kiran,customer737@gmail.com,Keyboard,Electronics,1.0,1500.0,0.1,West,Cash,Cancelled,Arjun,88,Internal note 737,Remove this
+ORD0739,2026-01-08,CUST0014,Kiran,customer738@gmail.com,Keyboard,Electronics,9.0,5000.0,0.15,North,Cash,Cancelled,Ravi,126,Internal note 738,Remove this
+ORD0740,2026-01-09,CUST0143,,customer739@gmail.com,Laptop,Electronics,5.0,2500.0,0.1,West,Credit Card,Returned,Neha,178,Internal note 739,Remove this
+ORD0741,2026-01-10,CUST0159,Amit,customer740@gmail.com,Laptop,Electronics,2.0,2500.0,0.15,East,UPI,Completed,Arjun,294,Internal note 740,Remove this
+ORD0742,2026-01-11,CUST0001,Anita,customer741@gmail.com,Monitor,Accessories,8.0,5000.0,0.2,North,Debit Card,Cancelled,Neha,38,Internal note 741,Remove this
+ORD0743,2026-01-12,CUST0117,John,customer742@gmail.com,Mouse,Electronics,2.0,5000.0,0.2,West,UPI,Cancelled,Arjun,37,Internal note 742,Remove this
+ORD0744,2026-01-13,CUST0054,Priya,customer743@gmail.com,Keyboard,Electronics,3.0,1000.0,0.0,West,Cash,Pending,Ravi,237,Internal note 743,Remove this
+ORD0745,2026-01-14,CUST0118,Anita,customer744@gmail.com,Monitor,Electronics,1.0,2500.0,0.15,East,UPI,Completed,Meena,154,Internal note 744,Remove this
+ORD0746,2026-01-15,CUST0003,David,customer745@gmail.com,Monitor,Electronics,2.0,5000.0,0.15,West,Credit Card,Returned,Ravi,152,Internal note 745,Remove this
+ORD0747,2026-01-16,CUST0144,Sneha,customer746@gmail.com,Mobile,Electronics,7.0,2000.0,0.05,East,Credit Card,Pending,Ravi,62,Internal note 746,Remove this
+ORD0748,2026-01-17,CUST0185,Anita,customer747@gmail.com,Laptop,Electronics,,2000.0,0.05,South,Debit Card,Cancelled,Ravi,30,Internal note 747,Remove this
+ORD0749,2026-01-18,CUST0012,Amit,customer748@gmail.com,Mouse,Electronics,6.0,2500.0,0.05,East,Debit Card,Pending,Arjun,233,Internal note 748,Remove this
+ORD0750,2026-01-19,CUST0074,Priya,customer749@gmail.com,Keyboard,Electronics,3.0,5000.0,0.1,South,Cash,Pending,Meena,35,Internal note 749,Remove this
+ORD0751,2026-01-20,CUST0016,Amit,customer750@gmail.com,Monitor,Electronics,4.0,1000.0,0.05,North,Debit Card,Cancelled,Neha,34,Internal note 750,Remove this
+ORD0752,2026-01-21,CUST0200,Priya,customer751@gmail.com,Keyboard,Accessories,8.0,1000.0,0.15,West,UPI,Completed,Ravi,109,Internal note 751,Remove this
+ORD0753,2026-01-22,CUST0102,Anita,customer752@gmail.com,Mobile,Electronics,3.0,1000.0,0.1,East,Credit Card,Completed,Arjun,206,Internal note 752,Remove this
+ORD0754,2026-01-23,CUST0152,Rahul,customer753@gmail.com,Mouse,Accessories,6.0,500.0,0.2,East,Credit Card,Pending,Neha,165,Internal note 753,Remove this
+ORD0755,2026-01-24,CUST0156,David,customer754@gmail.com,Monitor,Electronics,1.0,2500.0,0.0,West,Credit Card,Cancelled,Ravi,54,Internal note 754,Remove this
+ORD0756,2026-01-25,CUST0117,Anita,customer755@gmail.com,Keyboard,Electronics,7.0,1000.0,0.05,West,Debit Card,Returned,Neha,212,Internal note 755,Remove this
+ORD0757,2026-01-26,CUST0008,Kiran,customer756@gmail.com,Laptop,Electronics,8.0,2000.0,0.2,North,Credit Card,Pending,Ravi,197,Internal note 756,Remove this
+ORD0758,2026-01-27,CUST0122,Amit,customer757@gmail.com,Mobile,Accessories,8.0,5000.0,0.15,North,Credit Card,Returned,Neha,207,Internal note 757,Remove this
+ORD0759,2026-01-28,CUST0092,Sneha,customer758@gmail.com,Mouse,Electronics,3.0,1500.0,0.0,East,Credit Card,Pending,Neha,124,Internal note 758,Remove this
+ORD0760,2026-01-29,CUST0164,Sneha,customer759@gmail.com,Mobile,Accessories,1.0,1500.0,0.2,North,Cash,Pending,Meena,62,Internal note 759,Remove this
+ORD0761,2026-01-30,CUST0090,John,customer760@gmail.com,Laptop,Electronics,9.0,1000.0,0.0,South,Cash,Cancelled,Meena,140,Internal note 760,Remove this
+ORD0762,2026-01-31,CUST0136,Priya,customer761@gmail.com,Mouse,Electronics,6.0,1500.0,0.05,North,Debit Card,Cancelled,Ravi,175,Internal note 761,Remove this
+ORD0763,2026-02-01,CUST0186,Amit,customer762@gmail.com,Mobile,Electronics,9.0,1500.0,0.15,North,Credit Card,Returned,Arjun,260,Internal note 762,Remove this
+ORD0764,2026-02-02,CUST0060,John,,Headphones,Electronics,7.0,500.0,0.0,East,Debit Card,Returned,Meena,67,Internal note 763,Remove this
+ORD0765,2026-02-03,CUST0178,Amit,customer764@gmail.com,Laptop,Electronics,1.0,2000.0,0.2,South,Credit Card,Completed,Neha,164,Internal note 764,Remove this
+ORD0766,2026-02-04,CUST0028,Kiran,customer765@gmail.com,Laptop,Accessories,1.0,2000.0,0.05,North,Credit Card,Cancelled,Meena,264,Internal note 765,Remove this
+ORD0767,2026-02-05,CUST0101,Priya,customer766@gmail.com,Laptop,Accessories,6.0,500.0,0.05,South,Credit Card,Pending,Meena,189,Internal note 766,Remove this
+ORD0768,2026-02-06,CUST0041,Anita,customer767@gmail.com,Headphones,Accessories,5.0,500.0,0.2,South,Debit Card,Pending,Ravi,67,Internal note 767,Remove this
+ORD0769,2026-02-07,CUST0192,Anita,customer768@gmail.com,Headphones,Accessories,,1500.0,0.2,South,Debit Card,Completed,Meena,179,Internal note 768,Remove this
+ORD0770,2026-02-08,CUST0155,Sneha,customer769@gmail.com,Keyboard,Electronics,2.0,2500.0,0.0,West,Credit Card,Cancelled,Meena,58,Internal note 769,Remove this
+ORD0771,2026-02-09,CUST0191,Anita,customer770@gmail.com,Monitor,Electronics,8.0,5000.0,0.1,West,UPI,Pending,Neha,173,Internal note 770,Remove this
+ORD0772,2026-02-10,CUST0145,Anita,customer771@gmail.com,Mobile,Accessories,5.0,5000.0,0.05,West,Debit Card,Completed,Meena,105,Internal note 771,Remove this
+ORD0773,2026-02-11,CUST0161,Kiran,customer772@gmail.com,Keyboard,Electronics,2.0,1500.0,0.0,West,Cash,Completed,Neha,174,Internal note 772,Remove this
+ORD0774,2026-02-12,CUST0157,Rahul,customer773@gmail.com,Mobile,Electronics,6.0,5000.0,0.2,East,Debit Card,Pending,Meena,258,Internal note 773,Remove this
+ORD0775,2026-02-13,CUST0141,Sneha,customer774@gmail.com,Monitor,Electronics,8.0,500.0,0.0,North,Credit Card,Pending,Meena,93,Internal note 774,Remove this
+ORD0776,2026-02-14,CUST0046,John,customer775@gmail.com,Headphones,Electronics,4.0,2000.0,0.2,West,UPI,Returned,Arjun,298,Internal note 775,Remove this
+ORD0777,2026-02-15,CUST0035,David,customer776@gmail.com,Monitor,Electronics,2.0,5000.0,0.15,East,Credit Card,Cancelled,Meena,213,Internal note 776,Remove this
+ORD0778,2026-02-16,CUST0134,Rahul,customer777@gmail.com,Headphones,Accessories,5.0,1500.0,0.2,North,Cash,Returned,Neha,290,Internal note 777,Remove this
+ORD0779,2026-02-17,CUST0082,John,,Monitor,Electronics,2.0,2500.0,0.2,West,Debit Card,Completed,Neha,297,Internal note 778,Remove this
+ORD0780,2026-02-18,CUST0115,Priya,customer779@gmail.com,Keyboard,Electronics,2.0,1500.0,0.2,North,Debit Card,Pending,Ravi,198,Internal note 779,Remove this
+ORD0781,2026-02-19,CUST0197,Rahul,customer780@gmail.com,Mouse,Electronics,6.0,1000.0,0.1,West,Credit Card,Returned,Ravi,288,Internal note 780,Remove this
+ORD0782,2026-02-20,CUST0047,Kiran,customer781@gmail.com,Keyboard,Electronics,9.0,1500.0,0.2,East,Credit Card,Completed,Arjun,256,Internal note 781,Remove this
+ORD0783,2026-02-21,CUST0153,John,customer782@gmail.com,Mobile,Accessories,4.0,500.0,0.05,South,Cash,Cancelled,Neha,62,Internal note 782,Remove this
+ORD0784,2026-02-22,CUST0194,Priya,customer783@gmail.com,Keyboard,Electronics,6.0,2000.0,0.05,South,UPI,Pending,Neha,243,Internal note 783,Remove this
+ORD0785,2026-02-23,CUST0010,Sneha,customer784@gmail.com,Laptop,Electronics,7.0,2000.0,0.0,North,Cash,Returned,Neha,79,Internal note 784,Remove this
+ORD0786,2026-02-24,CUST0056,David,customer785@gmail.com,Mobile,Electronics,6.0,5000.0,0.1,East,UPI,Cancelled,Arjun,239,Internal note 785,Remove this
+ORD0787,2026-02-25,CUST0030,Priya,customer786@gmail.com,Monitor,Accessories,8.0,500.0,0.0,South,Debit Card,Returned,Neha,58,Internal note 786,Remove this
+ORD0788,2026-02-26,CUST0109,Anita,customer787@gmail.com,Mobile,Accessories,4.0,1000.0,0.05,West,UPI,Completed,Ravi,68,Internal note 787,Remove this
+ORD0789,2026-02-27,CUST0005,Amit,customer788@gmail.com,Mouse,Electronics,1.0,500.0,0.05,South,UPI,Cancelled,Arjun,129,Internal note 788,Remove this
+ORD0790,2026-02-28,CUST0119,Priya,customer789@gmail.com,Headphones,Electronics,7.0,1500.0,0.15,North,Debit Card,Returned,Ravi,202,Internal note 789,Remove this
+ORD0791,2026-03-01,CUST0033,Priya,customer790@gmail.com,Monitor,Electronics,3.0,500.0,0.2,North,Debit Card,Cancelled,Ravi,46,Internal note 790,Remove this
+ORD0792,2026-03-02,CUST0118,David,customer791@gmail.com,Mobile,Accessories,6.0,500.0,0.05,East,Debit Card,Completed,Arjun,85,Internal note 791,Remove this
+ORD0793,2026-03-03,CUST0065,Amit,customer792@gmail.com,Monitor,Accessories,2.0,1000.0,0.0,North,Cash,Cancelled,Meena,255,Internal note 792,Remove this
+ORD0794,2026-03-04,CUST0146,,customer793@gmail.com,Monitor,Accessories,9.0,1500.0,0.0,South,Debit Card,Returned,Meena,75,Internal note 793,Remove this
+ORD0795,2026-03-05,CUST0177,John,customer794@gmail.com,Monitor,Electronics,1.0,2500.0,0.2,South,Credit Card,Completed,Ravi,96,Internal note 794,Remove this
+ORD0796,2026-03-06,CUST0011,,customer795@gmail.com,Headphones,Accessories,6.0,2500.0,0.2,South,Debit Card,Pending,Meena,226,Internal note 795,Remove this
+ORD0797,2026-03-07,CUST0085,Priya,customer796@gmail.com,Keyboard,Electronics,6.0,2000.0,0.15,South,Debit Card,Returned,Neha,171,Internal note 796,Remove this
+ORD0798,2026-03-08,CUST0026,Kiran,customer797@gmail.com,Monitor,Electronics,5.0,5000.0,0.1,East,Debit Card,Returned,Arjun,52,Internal note 797,Remove this
+ORD0799,2026-03-09,CUST0063,Kiran,customer798@gmail.com,Laptop,Electronics,5.0,500.0,0.0,West,UPI,Completed,Ravi,123,Internal note 798,Remove this
+ORD0800,2026-03-10,CUST0086,Amit,customer799@gmail.com,Mouse,Electronics,1.0,,0.2,West,Cash,Completed,Neha,271,Internal note 799,Remove this
+ORD0801,2026-03-11,CUST0059,Amit,customer800@gmail.com,Headphones,Accessories,5.0,1000.0,0.0,East,Debit Card,Pending,Meena,266,Internal note 800,Remove this
+ORD0802,2026-03-12,CUST0027,Anita,customer801@gmail.com,Mobile,Electronics,2.0,2500.0,0.2,North,Cash,Returned,Neha,83,Internal note 801,Remove this
+ORD0803,2026-03-13,CUST0177,David,customer802@gmail.com,Headphones,Electronics,7.0,500.0,0.05,,Credit Card,Completed,Meena,167,Internal note 802,Remove this
+ORD0804,2026-03-14,CUST0161,Sneha,customer803@gmail.com,Mobile,Accessories,3.0,1000.0,0.0,North,Credit Card,Pending,Ravi,70,Internal note 803,Remove this
+ORD0805,2026-03-15,CUST0098,John,customer804@gmail.com,Headphones,Electronics,4.0,5000.0,0.05,West,Debit Card,Pending,Neha,127,Internal note 804,Remove this
+ORD0806,2026-03-16,CUST0105,David,customer805@gmail.com,Mobile,Accessories,3.0,1000.0,0.0,North,Credit Card,Completed,Arjun,212,Internal note 805,Remove this
+ORD0807,2026-03-17,CUST0099,Rahul,customer806@gmail.com,Monitor,Electronics,3.0,500.0,0.1,East,Cash,Returned,Ravi,157,Internal note 806,Remove this
+ORD0808,2026-03-18,CUST0129,John,customer807@gmail.com,Keyboard,Accessories,4.0,5000.0,0.15,South,UPI,Cancelled,Neha,258,Internal note 807,Remove this
+ORD0809,2026-03-19,CUST0149,David,customer808@gmail.com,Mobile,Accessories,5.0,1000.0,0.05,North,Debit Card,Cancelled,Neha,115,Internal note 808,Remove this
+ORD0810,2026-03-20,CUST0055,John,customer809@gmail.com,Mobile,Electronics,1.0,5000.0,0.2,South,Credit Card,Pending,Meena,285,Internal note 809,Remove this
+ORD0811,2026-03-21,CUST0006,Sneha,customer810@gmail.com,Laptop,Electronics,4.0,500.0,0.1,North,Cash,Cancelled,Ravi,238,Internal note 810,Remove this
+ORD0812,2026-03-22,CUST0197,Rahul,customer811@gmail.com,Mobile,Accessories,8.0,500.0,0.0,North,Cash,Cancelled,Ravi,244,Internal note 811,Remove this
+ORD0813,2026-03-23,CUST0095,Kiran,customer812@gmail.com,Laptop,Electronics,7.0,5000.0,,North,Credit Card,Completed,Ravi,129,Internal note 812,Remove this
+ORD0814,2026-03-24,CUST0133,Kiran,customer813@gmail.com,Mouse,Electronics,9.0,1500.0,0.0,North,Cash,Pending,Ravi,78,Internal note 813,Remove this
+ORD0815,2026-03-25,CUST0102,Sneha,customer814@gmail.com,Monitor,Electronics,5.0,2000.0,0.0,North,Cash,Returned,Meena,230,Internal note 814,Remove this
+ORD0816,2026-03-26,CUST0003,Anita,customer815@gmail.com,Laptop,Electronics,4.0,1000.0,0.0,South,Debit Card,Pending,Arjun,287,Internal note 815,Remove this
+ORD0817,2026-03-27,CUST0181,Rahul,customer816@gmail.com,Keyboard,Electronics,8.0,1000.0,0.15,North,Cash,Completed,Ravi,207,Internal note 816,Remove this
+ORD0818,2026-03-28,CUST0023,Priya,customer817@gmail.com,Monitor,Electronics,9.0,1500.0,0.15,,Credit Card,Cancelled,Meena,274,Internal note 817,Remove this
+ORD0819,2026-03-29,CUST0053,David,customer818@gmail.com,Laptop,Accessories,7.0,1500.0,0.2,East,Debit Card,Returned,Arjun,152,Internal note 818,Remove this
+ORD0820,2026-03-30,CUST0165,Rahul,customer819@gmail.com,Monitor,Electronics,7.0,1500.0,0.05,West,Credit Card,Pending,Arjun,200,Internal note 819,Remove this
+ORD0821,2026-03-31,CUST0083,Anita,customer820@gmail.com,Monitor,Electronics,5.0,2500.0,0.1,North,UPI,Cancelled,Meena,165,Internal note 820,Remove this
+ORD0822,2026-04-01,CUST0145,Anita,customer821@gmail.com,Monitor,Accessories,4.0,2500.0,0.1,West,Credit Card,Pending,Ravi,88,Internal note 821,Remove this
+ORD0823,2026-04-02,CUST0085,Sneha,customer822@gmail.com,Mouse,Electronics,1.0,5000.0,0.1,South,Credit Card,Returned,Arjun,222,Internal note 822,Remove this
+ORD0824,2026-04-03,CUST0078,John,customer823@gmail.com,Keyboard,Electronics,7.0,2500.0,0.0,East,Debit Card,Pending,Ravi,297,Internal note 823,Remove this
+ORD0825,2026-04-04,CUST0110,Rahul,customer824@gmail.com,Headphones,Electronics,1.0,500.0,0.15,East,Cash,Pending,Ravi,289,Internal note 824,Remove this
+ORD0826,2026-04-05,CUST0001,David,customer825@gmail.com,Headphones,Electronics,1.0,5000.0,0.05,East,Credit Card,Pending,Neha,124,Internal note 825,Remove this
+ORD0827,2026-04-06,CUST0051,Rahul,customer826@gmail.com,Laptop,Electronics,5.0,1000.0,0.0,West,Debit Card,Cancelled,Ravi,154,Internal note 826,Remove this
+ORD0828,2026-04-07,CUST0173,Amit,customer827@gmail.com,Monitor,Electronics,9.0,2000.0,0.15,South,UPI,Returned,Neha,70,Internal note 827,Remove this
+ORD0829,2026-04-08,CUST0004,John,customer828@gmail.com,Laptop,Accessories,6.0,500.0,0.15,North,Debit Card,Returned,Arjun,283,Internal note 828,Remove this
+ORD0830,2026-04-09,CUST0190,David,customer829@gmail.com,Mouse,Electronics,3.0,1000.0,0.05,North,Debit Card,Cancelled,Meena,36,Internal note 829,Remove this
+ORD0831,2026-04-10,CUST0193,Kiran,customer830@gmail.com,Mouse,Accessories,3.0,1000.0,0.05,South,Cash,Cancelled,Neha,245,Internal note 830,Remove this
+ORD0832,2026-04-11,CUST0113,David,customer831@gmail.com,Mobile,Electronics,7.0,5000.0,0.05,West,Credit Card,Cancelled,Meena,98,Internal note 831,Remove this
+ORD0833,2026-04-12,CUST0032,Priya,customer832@gmail.com,Mouse,Accessories,6.0,1500.0,0.0,North,UPI,Completed,Arjun,98,Internal note 832,Remove this
+ORD0834,2026-04-13,CUST0034,Sneha,customer833@gmail.com,Mobile,Electronics,9.0,1500.0,0.2,South,Debit Card,Pending,Ravi,110,Internal note 833,Remove this
+ORD0835,2026-04-14,CUST0092,Priya,customer834@gmail.com,Keyboard,Electronics,6.0,500.0,0.05,North,Credit Card,Pending,Arjun,59,Internal note 834,Remove this
+ORD0836,2026-04-15,CUST0095,David,customer835@gmail.com,Laptop,Electronics,5.0,1500.0,0.2,East,Credit Card,Returned,Meena,102,Internal note 835,Remove this
+ORD0837,2026-04-16,CUST0072,John,customer836@gmail.com,Keyboard,Electronics,7.0,1000.0,,North,Debit Card,Pending,Arjun,291,Internal note 836,Remove this
+ORD0838,2026-04-17,CUST0039,Rahul,customer837@gmail.com,Mouse,Electronics,1.0,1500.0,,West,Credit Card,Completed,Ravi,118,Internal note 837,Remove this
+ORD0839,2026-04-18,CUST0154,Kiran,customer838@gmail.com,Keyboard,Accessories,7.0,2500.0,0.1,South,Debit Card,Cancelled,Arjun,237,Internal note 838,Remove this
+ORD0840,2026-04-19,CUST0162,Rahul,customer839@gmail.com,Keyboard,Accessories,3.0,1500.0,0.2,,Debit Card,Returned,Ravi,242,Internal note 839,Remove this
+ORD0841,2026-04-20,CUST0182,John,customer840@gmail.com,Keyboard,Accessories,9.0,1000.0,0.05,South,Debit Card,Returned,Neha,295,Internal note 840,Remove this
+ORD0842,2026-04-21,CUST0118,David,customer841@gmail.com,Mouse,Accessories,6.0,5000.0,0.0,East,UPI,Pending,Meena,236,Internal note 841,Remove this
+ORD0843,2026-04-22,CUST0003,Anita,customer842@gmail.com,Monitor,Electronics,9.0,500.0,0.05,South,Debit Card,Returned,Ravi,106,Internal note 842,Remove this
+ORD0844,2026-04-23,CUST0123,Rahul,customer843@gmail.com,Keyboard,Electronics,,2000.0,0.1,North,Cash,Cancelled,Ravi,76,Internal note 843,Remove this
+ORD0845,2026-04-24,CUST0050,Anita,customer844@gmail.com,Mobile,Electronics,7.0,,0.05,North,Credit Card,Returned,Arjun,139,Internal note 844,Remove this
+ORD0846,2026-04-25,CUST0012,Rahul,customer845@gmail.com,Mouse,Electronics,4.0,1000.0,0.05,East,UPI,Cancelled,Neha,229,Internal note 845,Remove this
+ORD0847,2026-04-26,CUST0193,Rahul,customer846@gmail.com,Keyboard,Electronics,7.0,2000.0,0.05,South,Credit Card,Completed,Ravi,239,Internal note 846,Remove this
+ORD0848,2026-04-27,CUST0054,Kiran,customer847@gmail.com,Monitor,Electronics,1.0,2000.0,0.15,East,UPI,Completed,Neha,183,Internal note 847,Remove this
+ORD0849,2026-04-28,CUST0133,Sneha,customer848@gmail.com,Mouse,Electronics,7.0,2500.0,0.1,North,Cash,Cancelled,Neha,39,Internal note 848,Remove this
+ORD0850,2026-04-29,CUST0057,Sneha,customer849@gmail.com,Headphones,Accessories,8.0,2000.0,0.05,West,UPI,Pending,Arjun,186,Internal note 849,Remove this
+ORD0851,2026-04-30,CUST0145,Amit,customer850@gmail.com,Monitor,Electronics,5.0,5000.0,0.05,East,UPI,Returned,Ravi,290,Internal note 850,Remove this
+ORD0852,2026-05-01,CUST0112,Priya,customer851@gmail.com,Mobile,Electronics,2.0,1000.0,0.05,West,UPI,Pending,Arjun,106,Internal note 851,Remove this
+ORD0853,2026-05-02,CUST0047,John,customer852@gmail.com,Keyboard,Accessories,5.0,1000.0,0.0,West,Credit Card,Returned,Meena,286,Internal note 852,Remove this
+ORD0854,2026-05-03,CUST0151,John,customer853@gmail.com,Headphones,Electronics,6.0,1500.0,0.15,South,Debit Card,Completed,Meena,160,Internal note 853,Remove this
+ORD0855,2026-05-04,CUST0085,John,customer854@gmail.com,Headphones,Electronics,2.0,1500.0,0.0,East,Credit Card,Completed,Ravi,96,Internal note 854,Remove this
+ORD0856,2026-05-05,CUST0142,Amit,customer855@gmail.com,Mouse,Accessories,6.0,,0.15,West,Debit Card,Completed,Neha,257,Internal note 855,Remove this
+ORD0857,2026-05-06,CUST0066,Sneha,customer856@gmail.com,Headphones,Electronics,6.0,5000.0,0.05,West,Credit Card,Returned,Ravi,192,Internal note 856,Remove this
+ORD0858,2026-05-07,CUST0075,David,customer857@gmail.com,Mobile,Electronics,1.0,2000.0,0.1,South,Cash,Completed,Ravi,44,Internal note 857,Remove this
+ORD0859,2026-05-08,CUST0179,Anita,customer858@gmail.com,Mobile,Electronics,1.0,2000.0,0.2,South,Cash,Completed,Meena,261,Internal note 858,Remove this
+ORD0860,2026-05-09,CUST0103,Kiran,customer859@gmail.com,Laptop,Electronics,3.0,2500.0,0.2,North,UPI,Completed,Meena,224,Internal note 859,Remove this
+ORD0861,2026-05-10,CUST0166,Anita,customer860@gmail.com,Mobile,Electronics,3.0,5000.0,0.05,West,Cash,Completed,Neha,59,Internal note 860,Remove this
+ORD0862,2026-05-11,CUST0192,David,customer861@gmail.com,Monitor,Electronics,4.0,1500.0,0.0,North,UPI,Pending,Neha,249,Internal note 861,Remove this
+ORD0863,2026-05-12,CUST0038,Kiran,customer862@gmail.com,Headphones,Electronics,2.0,500.0,0.1,West,Debit Card,Completed,Ravi,176,Internal note 862,Remove this
+ORD0864,2026-05-13,CUST0050,Amit,customer863@gmail.com,Mobile,Electronics,,2500.0,0.15,North,Cash,Completed,Arjun,288,Internal note 863,Remove this
+ORD0865,2026-05-14,CUST0098,David,customer864@gmail.com,Mouse,Accessories,7.0,500.0,0.05,South,Debit Card,Pending,Ravi,172,Internal note 864,Remove this
+ORD0866,2026-05-15,CUST0082,John,,Laptop,Accessories,7.0,2000.0,0.1,East,Credit Card,Pending,Neha,264,Internal note 865,Remove this
+ORD0867,2026-05-16,CUST0030,Priya,customer866@gmail.com,Headphones,Electronics,6.0,2500.0,0.1,South,Debit Card,Returned,Arjun,144,Internal note 866,Remove this
+ORD0868,2026-05-17,CUST0079,Rahul,customer867@gmail.com,Laptop,Electronics,3.0,2500.0,0.15,North,Credit Card,Cancelled,Meena,119,Internal note 867,Remove this
+ORD0869,2026-05-18,CUST0091,Anita,customer868@gmail.com,Headphones,Electronics,6.0,1000.0,0.1,North,Debit Card,Completed,Neha,237,Internal note 868,Remove this
+ORD0870,2026-05-19,CUST0179,Sneha,customer869@gmail.com,Mouse,Electronics,8.0,2000.0,0.0,East,Debit Card,Completed,Neha,193,Internal note 869,Remove this
+ORD0871,2026-05-20,CUST0191,Sneha,customer870@gmail.com,Laptop,Electronics,8.0,2000.0,0.0,West,Cash,Completed,Arjun,113,Internal note 870,Remove this
+ORD0872,2026-05-21,CUST0052,Amit,customer871@gmail.com,Keyboard,Accessories,9.0,5000.0,0.0,North,Debit Card,Returned,Neha,106,Internal note 871,Remove this
+ORD0873,2026-05-22,CUST0166,Kiran,customer872@gmail.com,Monitor,Electronics,1.0,2500.0,0.1,North,Cash,Completed,Neha,190,Internal note 872,Remove this
+ORD0874,2026-05-23,CUST0079,Sneha,customer873@gmail.com,Monitor,Electronics,1.0,2000.0,0.0,North,Cash,Cancelled,Neha,34,Internal note 873,Remove this
+ORD0875,2026-05-24,CUST0030,John,customer874@gmail.com,Headphones,Electronics,3.0,2500.0,0.15,East,UPI,Pending,Neha,107,Internal note 874,Remove this
+ORD0876,2026-05-25,CUST0106,Anita,customer875@gmail.com,Keyboard,Accessories,3.0,5000.0,0.1,South,UPI,Returned,Neha,120,Internal note 875,Remove this
+ORD0877,2026-05-26,CUST0051,David,customer876@gmail.com,Laptop,Electronics,8.0,5000.0,,North,Credit Card,Pending,Neha,116,Internal note 876,Remove this
+ORD0878,2026-05-27,CUST0081,John,customer877@gmail.com,Keyboard,Accessories,1.0,1000.0,0.1,East,Debit Card,Completed,Neha,299,Internal note 877,Remove this
+ORD0879,2026-05-28,CUST0133,Amit,customer878@gmail.com,Keyboard,Accessories,2.0,2500.0,0.15,North,Credit Card,Completed,Neha,133,Internal note 878,Remove this
+ORD0880,2026-05-29,CUST0029,John,customer879@gmail.com,Laptop,Electronics,2.0,2000.0,0.2,West,Debit Card,Completed,Meena,204,Internal note 879,Remove this
+ORD0881,2026-05-30,CUST0132,David,customer880@gmail.com,Mouse,Electronics,3.0,2000.0,0.1,East,UPI,Cancelled,Neha,83,Internal note 880,Remove this
+ORD0882,2026-05-31,CUST0138,Priya,customer881@gmail.com,Keyboard,Electronics,6.0,2500.0,0.0,North,UPI,Cancelled,Meena,240,Internal note 881,Remove this
+ORD0883,2026-06-01,CUST0184,Amit,customer882@gmail.com,Keyboard,Electronics,1.0,2500.0,0.05,,Debit Card,Returned,Meena,124,Internal note 882,Remove this
+ORD0884,2026-06-02,CUST0145,Priya,customer883@gmail.com,Mouse,Accessories,2.0,2500.0,0.05,North,Debit Card,Pending,Ravi,252,Internal note 883,Remove this
+ORD0885,2026-06-03,CUST0074,Rahul,customer884@gmail.com,Keyboard,Electronics,1.0,1500.0,0.0,South,UPI,Completed,Ravi,38,Internal note 884,Remove this
+ORD0886,2026-06-04,CUST0017,Priya,customer885@gmail.com,Keyboard,Accessories,5.0,2000.0,0.05,North,UPI,Completed,Meena,82,Internal note 885,Remove this
+ORD0887,2026-06-05,CUST0084,Rahul,customer886@gmail.com,Keyboard,Electronics,7.0,5000.0,0.05,East,Credit Card,Completed,Meena,106,Internal note 886,Remove this
+ORD0888,2026-06-06,CUST0069,Rahul,,Monitor,Electronics,8.0,2000.0,0.0,West,UPI,Completed,Neha,235,Internal note 887,Remove this
+ORD0889,2026-06-07,CUST0034,Priya,customer888@gmail.com,Mobile,Electronics,1.0,1500.0,0.0,West,Debit Card,Cancelled,Ravi,141,Internal note 888,Remove this
+ORD0890,2026-06-08,CUST0006,Amit,customer889@gmail.com,Mouse,Electronics,7.0,2500.0,0.1,West,Credit Card,Pending,Arjun,194,Internal note 889,Remove this
+ORD0891,2026-06-09,CUST0053,Kiran,customer890@gmail.com,Keyboard,Accessories,5.0,1000.0,0.1,North,Debit Card,Pending,Ravi,56,Internal note 890,Remove this
+ORD0892,2026-06-10,CUST0194,David,customer891@gmail.com,Monitor,Electronics,1.0,2500.0,0.0,South,Cash,Returned,Meena,99,Internal note 891,Remove this
+ORD0893,2026-06-11,CUST0126,John,customer892@gmail.com,Mouse,Accessories,3.0,2500.0,0.15,North,Credit Card,Cancelled,Meena,247,Internal note 892,Remove this
+ORD0894,2026-06-12,CUST0043,John,customer893@gmail.com,Headphones,Accessories,7.0,1500.0,0.05,West,Debit Card,Completed,Neha,218,Internal note 893,Remove this
+ORD0895,2026-06-13,CUST0115,David,customer894@gmail.com,Headphones,Electronics,1.0,2000.0,0.1,East,UPI,Pending,Neha,153,Internal note 894,Remove this
+ORD0896,2026-06-14,CUST0111,Anita,customer895@gmail.com,Keyboard,Electronics,7.0,2500.0,0.05,West,Cash,Pending,Ravi,48,Internal note 895,Remove this
+ORD0897,2026-06-15,CUST0151,Anita,customer896@gmail.com,Monitor,Accessories,5.0,2000.0,0.2,East,Debit Card,Cancelled,Neha,286,Internal note 896,Remove this
+ORD0898,2026-06-16,CUST0183,Rahul,customer897@gmail.com,Monitor,Electronics,1.0,500.0,0.0,South,Credit Card,Returned,Arjun,51,Internal note 897,Remove this
+ORD0899,2026-06-17,CUST0080,Rahul,customer898@gmail.com,Mouse,Accessories,1.0,5000.0,0.15,East,Debit Card,Returned,Arjun,69,Internal note 898,Remove this
+ORD0900,2026-06-18,CUST0095,Amit,customer899@gmail.com,Mouse,Accessories,1.0,2000.0,0.2,North,Cash,Completed,Neha,67,Internal note 899,Remove this
+ORD0901,2026-06-19,CUST0118,Sneha,customer900@gmail.com,Monitor,Electronics,9.0,1000.0,0.2,North,Credit Card,Returned,Arjun,77,Internal note 900,Remove this
+ORD0902,2026-06-20,CUST0144,Priya,customer901@gmail.com,Mouse,Electronics,3.0,5000.0,0.2,North,Cash,Pending,Arjun,212,Internal note 901,Remove this
+ORD0903,2026-06-21,CUST0008,Rahul,customer902@gmail.com,Monitor,Electronics,5.0,1000.0,0.0,East,Debit Card,Returned,Ravi,104,Internal note 902,Remove this
+ORD0904,2026-06-22,CUST0132,John,customer903@gmail.com,Mobile,Electronics,9.0,2500.0,0.1,North,UPI,Completed,Arjun,238,Internal note 903,Remove this
+ORD0905,2026-06-23,CUST0104,,customer904@gmail.com,Monitor,Accessories,6.0,5000.0,0.0,North,UPI,Pending,Meena,212,Internal note 904,Remove this
+ORD0906,2026-06-24,CUST0132,Priya,customer905@gmail.com,Headphones,Accessories,9.0,2000.0,0.1,North,Debit Card,Returned,Meena,136,Internal note 905,Remove this
+ORD0907,2026-06-25,CUST0184,Amit,customer906@gmail.com,Mouse,Electronics,8.0,5000.0,0.2,South,Debit Card,Returned,Ravi,217,Internal note 906,Remove this
+ORD0908,2026-06-26,CUST0025,Priya,customer907@gmail.com,Monitor,Accessories,8.0,2500.0,0.2,East,Debit Card,Cancelled,Neha,293,Internal note 907,Remove this
+ORD0909,2026-06-27,CUST0195,Priya,customer908@gmail.com,Monitor,Electronics,1.0,1500.0,0.15,East,Credit Card,Completed,Ravi,115,Internal note 908,Remove this
+ORD0910,2026-06-28,CUST0096,David,customer909@gmail.com,Mouse,Electronics,9.0,1000.0,0.1,West,Cash,Returned,Neha,166,Internal note 909,Remove this
+ORD0911,2026-06-29,CUST0195,Rahul,customer910@gmail.com,Mobile,Accessories,6.0,2500.0,0.2,East,Cash,Cancelled,Neha,124,Internal note 910,Remove this
+ORD0912,2026-06-30,CUST0155,Kiran,customer911@gmail.com,Mobile,Electronics,9.0,1500.0,0.05,South,Cash,Pending,Neha,274,Internal note 911,Remove this
+ORD0913,2026-07-01,CUST0093,Amit,customer912@gmail.com,Mouse,Electronics,3.0,5000.0,0.15,East,Debit Card,Cancelled,Neha,119,Internal note 912,Remove this
+ORD0914,2026-07-02,CUST0160,Kiran,customer913@gmail.com,Laptop,Electronics,3.0,5000.0,0.0,South,Cash,Cancelled,Neha,88,Internal note 913,Remove this
+ORD0915,2026-07-03,CUST0178,Amit,customer914@gmail.com,Mouse,Accessories,6.0,2500.0,0.15,South,Debit Card,Returned,Ravi,57,Internal note 914,Remove this
+ORD0916,2026-07-04,CUST0061,David,customer915@gmail.com,Mouse,Accessories,9.0,2000.0,0.05,East,Credit Card,Returned,Neha,101,Internal note 915,Remove this
+ORD0917,2026-07-05,CUST0122,John,customer916@gmail.com,Mobile,Electronics,7.0,5000.0,0.1,West,UPI,Returned,Arjun,299,Internal note 916,Remove this
+ORD0918,2026-07-06,CUST0051,Kiran,customer917@gmail.com,Mobile,Electronics,3.0,2000.0,0.0,North,Debit Card,Cancelled,Arjun,53,Internal note 917,Remove this
+ORD0919,2026-07-07,CUST0147,John,customer918@gmail.com,Mouse,Electronics,3.0,2000.0,0.0,North,Debit Card,Pending,Neha,141,Internal note 918,Remove this
+ORD0920,2026-07-08,CUST0021,Anita,customer919@gmail.com,Mouse,Electronics,2.0,2000.0,0.1,East,UPI,Completed,Arjun,85,Internal note 919,Remove this
+ORD0921,2026-07-09,CUST0005,Rahul,customer920@gmail.com,Mouse,Electronics,9.0,500.0,0.15,East,UPI,Cancelled,Meena,252,Internal note 920,Remove this
+ORD0922,2026-07-10,CUST0092,Rahul,customer921@gmail.com,Mobile,Electronics,3.0,1500.0,0.2,South,Credit Card,Returned,Ravi,149,Internal note 921,Remove this
+ORD0923,2026-07-11,CUST0170,Sneha,customer922@gmail.com,Mouse,Accessories,5.0,1500.0,0.15,East,Cash,Completed,Ravi,208,Internal note 922,Remove this
+ORD0924,2026-07-12,CUST0061,David,customer923@gmail.com,Mouse,Electronics,9.0,5000.0,0.05,South,Debit Card,Pending,Neha,218,Internal note 923,Remove this
+ORD0925,2026-07-13,CUST0022,John,customer924@gmail.com,Keyboard,Electronics,8.0,5000.0,0.2,West,Cash,Completed,Neha,95,Internal note 924,Remove this
+ORD0926,2026-07-14,CUST0149,Priya,customer925@gmail.com,Laptop,Accessories,2.0,2000.0,0.15,East,Debit Card,Returned,Meena,278,Internal note 925,Remove this
+ORD0927,2026-07-15,CUST0070,Amit,customer926@gmail.com,Headphones,Electronics,3.0,500.0,0.1,North,Credit Card,Cancelled,Neha,105,Internal note 926,Remove this
+ORD0928,2026-07-16,CUST0001,Rahul,customer927@gmail.com,Laptop,Electronics,2.0,2000.0,0.05,North,UPI,Cancelled,Arjun,166,Internal note 927,Remove this
+ORD0929,2026-07-17,CUST0133,Kiran,customer928@gmail.com,Keyboard,Electronics,8.0,500.0,0.05,East,Credit Card,Returned,Meena,193,Internal note 928,Remove this
+ORD0930,2026-07-18,CUST0012,Amit,customer929@gmail.com,Headphones,Electronics,6.0,2000.0,0.05,South,UPI,Cancelled,Arjun,262,Internal note 929,Remove this
+ORD0931,2026-07-19,CUST0090,Amit,customer930@gmail.com,Mouse,Electronics,6.0,1000.0,0.2,North,Cash,Returned,Ravi,284,Internal note 930,Remove this
+ORD0932,2026-07-20,CUST0046,Sneha,,Keyboard,Accessories,9.0,1000.0,0.0,South,Cash,Cancelled,Arjun,199,Internal note 931,Remove this
+ORD0933,2026-07-21,CUST0034,John,customer932@gmail.com,Mouse,Electronics,8.0,2500.0,0.2,East,Credit Card,Cancelled,Ravi,203,Internal note 932,Remove this
+ORD0934,2026-07-22,CUST0177,Rahul,customer933@gmail.com,Mobile,Accessories,4.0,2000.0,0.15,East,UPI,Cancelled,Arjun,47,Internal note 933,Remove this
+ORD0935,2026-07-23,CUST0078,Amit,customer934@gmail.com,Monitor,Electronics,4.0,5000.0,0.0,North,Credit Card,Pending,Ravi,99,Internal note 934,Remove this
+ORD0936,2026-07-24,CUST0045,Rahul,customer935@gmail.com,Keyboard,Electronics,9.0,1500.0,0.15,East,UPI,Pending,Neha,145,Internal note 935,Remove this
+ORD0937,2026-07-25,CUST0155,Priya,customer936@gmail.com,Mobile,Electronics,1.0,2500.0,0.0,West,UPI,Returned,Arjun,109,Internal note 936,Remove this
+ORD0938,2026-07-26,CUST0073,Sneha,customer937@gmail.com,Keyboard,Electronics,2.0,5000.0,0.2,West,Cash,Pending,Ravi,44,Internal note 937,Remove this
+ORD0939,2026-07-27,CUST0026,Priya,customer938@gmail.com,Keyboard,Electronics,2.0,1000.0,0.05,North,Cash,Returned,Arjun,205,Internal note 938,Remove this
+ORD0940,2026-07-28,CUST0047,Rahul,customer939@gmail.com,Mobile,Accessories,6.0,2000.0,0.1,West,UPI,Completed,Meena,298,Internal note 939,Remove this
+ORD0941,2026-07-29,CUST0121,Anita,customer940@gmail.com,Headphones,Accessories,4.0,2500.0,0.05,South,UPI,Completed,Neha,148,Internal note 940,Remove this
+ORD0942,2026-07-30,CUST0056,Kiran,customer941@gmail.com,Laptop,Electronics,3.0,2000.0,0.2,North,UPI,Pending,Ravi,217,Internal note 941,Remove this
+ORD0943,2026-07-31,CUST0094,Rahul,customer942@gmail.com,Mouse,Electronics,3.0,1000.0,0.0,North,Cash,Completed,Meena,86,Internal note 942,Remove this
+ORD0944,2026-08-01,CUST0107,John,customer943@gmail.com,Keyboard,Accessories,,2500.0,0.05,South,Cash,Completed,Arjun,228,Internal note 943,Remove this
+ORD0945,2026-08-02,CUST0063,Amit,customer944@gmail.com,Mouse,Electronics,6.0,1000.0,0.2,West,Debit Card,Cancelled,Meena,46,Internal note 944,Remove this
+ORD0946,2026-08-03,CUST0048,Amit,customer945@gmail.com,Monitor,Electronics,8.0,500.0,,West,UPI,Cancelled,Arjun,84,Internal note 945,Remove this
+ORD0947,2026-08-04,CUST0061,Priya,customer946@gmail.com,Mobile,Accessories,7.0,1000.0,0.1,West,Debit Card,Returned,Neha,298,Internal note 946,Remove this
+ORD0948,2026-08-05,CUST0081,Kiran,customer947@gmail.com,Mouse,Electronics,4.0,2000.0,0.05,North,UPI,Completed,Meena,116,Internal note 947,Remove this
+ORD0949,2026-08-06,CUST0026,Sneha,customer948@gmail.com,Mobile,Electronics,4.0,1500.0,0.0,North,Cash,Returned,Neha,58,Internal note 948,Remove this
+ORD0950,2026-08-07,CUST0036,Anita,customer949@gmail.com,Mouse,Electronics,2.0,1000.0,0.15,West,Debit Card,Returned,Ravi,51,Internal note 949,Remove this
+ORD0951,2026-08-08,CUST0001,David,customer950@gmail.com,Laptop,Electronics,1.0,5000.0,0.2,East,Debit Card,Completed,Arjun,77,Internal note 950,Remove this
+ORD0952,2026-08-09,CUST0008,Kiran,customer951@gmail.com,Laptop,Electronics,9.0,1500.0,0.1,West,Credit Card,Pending,Arjun,34,Internal note 951,Remove this
+ORD0953,2026-08-10,CUST0113,Amit,customer952@gmail.com,Laptop,Electronics,2.0,500.0,0.0,South,UPI,Completed,Neha,279,Internal note 952,Remove this
+ORD0954,2026-08-11,CUST0099,John,customer953@gmail.com,Laptop,Electronics,8.0,2500.0,0.2,North,Cash,Cancelled,Neha,192,Internal note 953,Remove this
+ORD0955,2026-08-12,CUST0180,Kiran,customer954@gmail.com,Laptop,Electronics,9.0,2500.0,0.2,South,Credit Card,Completed,Ravi,231,Internal note 954,Remove this
+ORD0956,2026-08-13,CUST0047,Priya,customer955@gmail.com,Laptop,Electronics,4.0,1500.0,0.05,South,Credit Card,Pending,Meena,130,Internal note 955,Remove this
+ORD0957,2026-08-14,CUST0127,Priya,customer956@gmail.com,Mobile,Electronics,8.0,2500.0,0.05,North,UPI,Returned,Arjun,100,Internal note 956,Remove this
+ORD0958,2026-08-15,CUST0056,,customer957@gmail.com,Keyboard,Electronics,9.0,1000.0,0.0,East,Credit Card,Returned,Arjun,192,Internal note 957,Remove this
+ORD0959,2026-08-16,CUST0014,John,customer958@gmail.com,Mouse,Accessories,5.0,1500.0,0.2,West,UPI,Cancelled,Ravi,202,Internal note 958,Remove this
+ORD0960,2026-08-17,CUST0028,Sneha,customer959@gmail.com,Laptop,Electronics,7.0,2000.0,0.05,South,Credit Card,Cancelled,Ravi,170,Internal note 959,Remove this
+ORD0961,2026-08-18,CUST0078,Kiran,customer960@gmail.com,Mobile,Electronics,4.0,1000.0,0.1,North,UPI,Cancelled,Neha,167,Internal note 960,Remove this
+ORD0962,2026-08-19,CUST0130,John,customer961@gmail.com,Mobile,Electronics,1.0,1000.0,0.1,South,Cash,Returned,Neha,95,Internal note 961,Remove this
+ORD0963,2026-08-20,CUST0109,Sneha,customer962@gmail.com,Mobile,Electronics,3.0,1000.0,0.2,West,UPI,Cancelled,Meena,227,Internal note 962,Remove this
+ORD0964,2026-08-21,CUST0154,John,customer963@gmail.com,Keyboard,Electronics,5.0,2000.0,0.05,East,UPI,Completed,Ravi,257,Internal note 963,Remove this
+ORD0965,2026-08-22,CUST0014,John,customer964@gmail.com,Mouse,Accessories,3.0,500.0,0.0,East,Debit Card,Returned,Meena,201,Internal note 964,Remove this
+ORD0966,2026-08-23,CUST0187,Rahul,customer965@gmail.com,Keyboard,Accessories,7.0,5000.0,0.0,East,Cash,Pending,Ravi,69,Internal note 965,Remove this
+ORD0967,2026-08-24,CUST0056,Priya,customer966@gmail.com,Headphones,Electronics,9.0,2500.0,0.0,North,Cash,Returned,Arjun,36,Internal note 966,Remove this
+ORD0968,2026-08-25,CUST0115,Kiran,customer967@gmail.com,Mobile,Accessories,6.0,1500.0,0.1,North,Cash,Completed,Ravi,203,Internal note 967,Remove this
+ORD0969,2026-08-26,CUST0007,John,customer968@gmail.com,Headphones,Electronics,1.0,500.0,0.05,East,Credit Card,Completed,Ravi,180,Internal note 968,Remove this
+ORD0970,2026-08-27,CUST0003,Kiran,customer969@gmail.com,Monitor,Electronics,7.0,1500.0,0.05,West,Debit Card,Cancelled,Arjun,240,Internal note 969,Remove this
+ORD0971,2026-08-28,CUST0111,David,customer970@gmail.com,Laptop,Electronics,3.0,2500.0,0.1,West,Cash,Returned,Ravi,115,Internal note 970,Remove this
+ORD0972,2026-08-29,CUST0151,John,customer971@gmail.com,Laptop,Electronics,5.0,2000.0,0.0,North,Credit Card,Returned,Meena,282,Internal note 971,Remove this
+ORD0973,2026-08-30,CUST0107,Amit,customer972@gmail.com,Keyboard,Electronics,4.0,1000.0,0.0,East,Credit Card,Returned,Neha,50,Internal note 972,Remove this
+ORD0974,2026-08-31,CUST0018,Priya,customer973@gmail.com,Mouse,Electronics,5.0,1000.0,0.2,West,Credit Card,Pending,Neha,286,Internal note 973,Remove this
+ORD0975,2026-09-01,CUST0038,Amit,customer974@gmail.com,Headphones,Electronics,5.0,2000.0,0.15,West,Debit Card,Cancelled,Meena,62,Internal note 974,Remove this
+ORD0976,2026-09-02,CUST0115,Kiran,customer975@gmail.com,Mouse,Accessories,6.0,500.0,0.05,West,Credit Card,Completed,Arjun,289,Internal note 975,Remove this
+ORD0977,2026-09-03,CUST0015,Kiran,customer976@gmail.com,Keyboard,Electronics,6.0,500.0,0.05,North,Debit Card,Completed,Ravi,263,Internal note 976,Remove this
+ORD0978,2026-09-04,CUST0192,Priya,customer977@gmail.com,Laptop,Electronics,8.0,1500.0,0.05,East,UPI,Cancelled,Meena,32,Internal note 977,Remove this
+ORD0979,2026-09-05,CUST0119,Kiran,customer978@gmail.com,Mouse,Electronics,8.0,2000.0,0.15,South,Credit Card,Completed,Neha,256,Internal note 978,Remove this
+ORD0980,2026-09-06,CUST0028,Amit,customer979@gmail.com,Mouse,Electronics,9.0,500.0,0.2,East,Cash,Completed,Neha,99,Internal note 979,Remove this
+ORD0981,2026-09-07,CUST0039,John,customer980@gmail.com,Laptop,Accessories,8.0,2000.0,0.15,East,Credit Card,Cancelled,Meena,283,Internal note 980,Remove this
+ORD0982,2026-09-08,CUST0185,John,customer981@gmail.com,Headphones,Electronics,2.0,2500.0,0.0,North,UPI,Completed,Neha,173,Internal note 981,Remove this
+ORD0983,2026-09-09,CUST0017,Rahul,customer982@gmail.com,Laptop,Accessories,1.0,1000.0,0.0,West,UPI,Returned,Meena,53,Internal note 982,Remove this
+ORD0984,2026-09-10,CUST0086,David,customer983@gmail.com,Mouse,Electronics,2.0,1000.0,0.05,West,Credit Card,Pending,Neha,263,Internal note 983,Remove this
+ORD0985,2026-09-11,CUST0126,Kiran,customer984@gmail.com,Headphones,Electronics,2.0,1000.0,0.1,North,UPI,Cancelled,Meena,204,Internal note 984,Remove this
+ORD0986,2026-09-12,CUST0044,Amit,customer985@gmail.com,Headphones,Accessories,3.0,2000.0,0.05,North,Debit Card,Pending,Ravi,188,Internal note 985,Remove this
+ORD0987,2026-09-13,CUST0025,Kiran,customer986@gmail.com,Laptop,Electronics,7.0,2000.0,0.1,North,Debit Card,Completed,Ravi,47,Internal note 986,Remove this
+ORD0988,2026-09-14,CUST0145,Kiran,customer987@gmail.com,Mouse,Accessories,2.0,1500.0,0.15,North,Credit Card,Completed,Ravi,73,Internal note 987,Remove this
+ORD0989,2026-09-15,CUST0013,Sneha,customer988@gmail.com,Keyboard,Electronics,1.0,1000.0,0.0,North,Debit Card,Returned,Ravi,184,Internal note 988,Remove this
+ORD0990,2026-09-16,CUST0025,Rahul,customer989@gmail.com,Mouse,Electronics,6.0,1500.0,0.1,South,Debit Card,Cancelled,Neha,260,Internal note 989,Remove this
+ORD0991,2026-09-17,CUST0068,Amit,customer990@gmail.com,Mobile,Electronics,9.0,1000.0,0.15,East,Cash,Completed,Arjun,254,Internal note 990,Remove this
+ORD0992,2026-09-18,CUST0138,Amit,customer991@gmail.com,Monitor,Electronics,3.0,1500.0,0.0,East,Credit Card,Cancelled,Meena,246,Internal note 991,Remove this
+ORD0993,2026-09-19,CUST0067,Kiran,customer992@gmail.com,Keyboard,Electronics,6.0,1500.0,0.1,East,UPI,Cancelled,Arjun,85,Internal note 992,Remove this
+ORD0994,2026-09-20,CUST0109,Rahul,customer993@gmail.com,Headphones,Accessories,3.0,2500.0,0.05,West,Credit Card,Cancelled,Neha,60,Internal note 993,Remove this
+ORD0995,2026-09-21,CUST0146,John,customer994@gmail.com,Keyboard,Accessories,1.0,1500.0,0.05,South,Debit Card,Cancelled,Neha,88,Internal note 994,Remove this
+ORD0996,2026-09-22,CUST0111,Amit,customer995@gmail.com,Headphones,Accessories,5.0,2000.0,0.05,East,Cash,Cancelled,Arjun,264,Internal note 995,Remove this
+ORD0997,2026-09-23,CUST0111,John,customer996@gmail.com,Headphones,Electronics,4.0,1500.0,0.15,West,Credit Card,Pending,Arjun,136,Internal note 996,Remove this
+ORD0998,2026-09-24,CUST0034,Rahul,customer997@gmail.com,Keyboard,Electronics,,1000.0,0.05,South,Credit Card,Returned,Neha,220,Internal note 997,Remove this
+ORD0999,2026-09-25,CUST0111,John,customer998@gmail.com,Headphones,Electronics,6.0,1500.0,0.2,South,Debit Card,Cancelled,Neha,47,Internal note 998,Remove this
+ORD1000,2026-09-26,CUST0008,Priya,customer999@gmail.com,Headphones,Accessories,7.0,500.0,0.0,West,Debit Card,Pending,Meena,255,Internal note 999,Remove this
+ORD0522,2025-06-05,CUST0085,David,customer521@gmail.com,Monitor,Accessories,9.0,2000.0,0.0,West,Credit Card,Pending,Neha,114,Internal note 521,Remove this
+ORD0738,2026-01-07,CUST0049,Kiran,customer737@gmail.com,Keyboard,Electronics,1.0,1500.0,0.1,West,Cash,Cancelled,Arjun,88,Internal note 737,Remove this
+ORD0741,2026-01-10,CUST0159,Amit,customer740@gmail.com,Laptop,Electronics,2.0,2500.0,0.15,East,UPI,Completed,Arjun,294,Internal note 740,Remove this
+ORD0661,2025-10-22,CUST0186,Kiran,customer660@gmail.com,Mobile,Accessories,9.0,500.0,0.15,East,Cash,Cancelled,Neha,151,Internal note 660,Remove this
+ORD0412,2025-02-15,CUST0153,Priya,customer411@gmail.com,Monitor,Electronics,4.0,1500.0,0.15,East,UPI,Cancelled,Arjun,50,Internal note 411,Remove this
+ORD0679,2025-11-09,CUST0109,David,customer678@gmail.com,Keyboard,Electronics,2.0,2000.0,0.05,East,Cash,Pending,Neha,247,Internal note 678,Remove this
+ORD0627,2025-09-18,CUST0009,Amit,customer626@gmail.com,Mobile,Accessories,6.0,2500.0,0.05,West,UPI,Returned,Neha,190,Internal note 626,Remove this
+ORD0514,2025-05-28,CUST0029,Anita,customer513@gmail.com,Laptop,Electronics,5.0,1500.0,0.05,North,Credit Card,Cancelled,Meena,202,Internal note 513,Remove this
+ORD0860,2026-05-09,CUST0103,Kiran,customer859@gmail.com,Laptop,Electronics,3.0,2500.0,0.2,North,UPI,Completed,Meena,224,Internal note 859,Remove this
+ORD0137,2024-05-16,CUST0131,Amit,customer136@gmail.com,Mobile,Accessories,1.0,2500.0,0.1,North,UPI,Cancelled,Arjun,140,Internal note 136,Remove this
+ORD0812,2026-03-22,CUST0197,Rahul,customer811@gmail.com,Mobile,Accessories,8.0,500.0,0.0,North,Cash,Cancelled,Ravi,244,Internal note 811,Remove this
+ORD0077,2024-03-17,CUST0106,Sneha,customer76@gmail.com,Headphones,Accessories,2.0,1500.0,0.2,East,Debit Card,Pending,Neha,273,Internal note 76,Remove this
+ORD0637,2025-09-28,CUST0099,,customer636@gmail.com,Headphones,Electronics,7.0,1000.0,0.05,West,UPI,Completed,Ravi,103,Internal note 636,Remove this
+ORD0974,2026-08-31,CUST0018,Priya,customer973@gmail.com,Mouse,Electronics,5.0,1000.0,0.2,West,Credit Card,Pending,Neha,286,Internal note 973,Remove this
+ORD0939,2026-07-27,CUST0026,Priya,customer938@gmail.com,Keyboard,Electronics,2.0,1000.0,0.05,North,Cash,Returned,Arjun,205,Internal note 938,Remove this

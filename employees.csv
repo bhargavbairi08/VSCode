@@ -1,0 +1,16 @@
+EmployeeID,Name,Department,Age,Salary,City,Experience,JoiningDate
+101,Ravi,IT,25,50000,Hyderabad,2,15-01-2022
+102,Priya,HR,28,60000,Chennai,4,10-05-2020
+103,Arun,IT,,55000,Mumbai,3,20-03-2021
+104,Sneha,Finance,30,,Delhi,5,12-08-2019
+105,,IT,26,52000,Hyderabad,2,18-06-2022
+106,Kiran,HR,29,61000,,4,25-09-2020
+107,Anjali,Finance,31,70000,Delhi,,30-11-2018
+108,Ravi,IT,25,50000,Hyderabad,2,15-01-2022
+109,Vikram,Sales,27,45000,Bangalore,3,
+110,Meena,Sales,,47000,Bangalore,2,14-07-2021
+111,Suresh,IT,24,48000,Hyderabad,1,11-02-2023
+112,Pooja,HR,28,,Chennai,4,10-05-2020
+113,Arun,IT,27,55000,Mumbai,3,20-03-2021
+114,Nisha,Finance,32,72000,Delhi,6,05-01-2018
+115,Rahul,Sales,29,46000,,3,20-12-2020
